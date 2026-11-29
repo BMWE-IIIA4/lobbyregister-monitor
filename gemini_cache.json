@@ -43518,5 +43518,18 @@
     "abweichung": false,
     "abweichung_hinweis": "",
     "geprueft_am": "2026-11-28"
+  },
+  "SG2611270036": {
+    "relevant": true,
+    "relevanz_grund": "Das Dokument behandelt die energiewirtschaftliche Umsetzung und regulatorische Rahmenbedingungen für die Stromversorgung von Rechenzentren mit Erneuerbaren Energien, was direkt in die Zuständigkeit der Unterabteilung IIIA (Erneuerbare Energien, Strommarkt) fällt.",
+    "zusammenfassung": "Der <b>Bundesverband Erneuerbare Energie e.V.</b> <b>analysiert</b> drei Realisierungspfade für eine 100-prozentige Stromversorgung von Rechenzentren aus Erneuerbaren Energien. Die <b>bilanzielle Vergrünung</b> über Herkunftsnachweise wird aufgrund europäischer Marktüberschüsse als unproblematisch eingestuft, sofern keine restriktiven Änderungen am GHG Protocol erfolgen. Die <b>physische Beschaffung</b> über Power Purchase Agreements (PPAs) ermöglicht einen förderfreien Ausbau, erfordert jedoch eine Anpassung des <b>Doppelvermarktungsverbots</b> nach § 80 EEG. Die <b>Direktbelieferung</b> außerhalb des öffentlichen Netzes wird als betriebswirtschaftlich vorteilhaft bewertet, bedarf aber einer Anpassung der Kriterien zur räumlichen Nähe im EEG. Der Verband <b>schlägt vor</b>, regulatorische Hürden abzubauen, um die Wirtschaftlichkeit des Grünstrombezugs zu verbessern. Eine künstliche Verteuerung der Strompreise für Dritte durch diese Modelle wird nicht erwartet.",
+    "quelle": "pdf_text",
+    "hauptgegenstand": "100% Erneuerbare-Energien-Stromversorgung für Rechenzentren",
+    "bezug": "kern",
+    "hauptgesetz": "EEG",
+    "thema_kurz": "Grünstromversorgung Rechenzentren",
+    "abweichung": false,
+    "abweichung_hinweis": "",
+    "geprueft_am": "2026-11-29"
   }
 }

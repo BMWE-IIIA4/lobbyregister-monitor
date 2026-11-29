@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T09:47:56.714702+01:00",
-  "newly_added": 53,
+  "generated_at": "2026-11-29T09:32:23.716565+01:00",
+  "newly_added": 0,
   "statements": [
     {
       "register_number": "R002309",
@@ -36,7 +36,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die Transformation der Gasverteilernetze und die Integration von Biomethan, was direkt mit der Gasnetztransformation und den regulatorischen Rahmenbedingungen für Gasverteilernetze im EnWG korrespondiert.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002833",
@@ -75,7 +75,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt die Digitalisierung des Verteilnetzbetriebs und die Integration von Energiespeichern, was zentrale Aspekte der Stromnetzregulierung und der Energiewende darstellt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002833",
@@ -119,7 +119,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert zentrale Themen der Unterabteilung IIIA, insbesondere Strommarktdesign, Flexibilisierung, Netzentgelte, Versorgungssicherheit und die Rolle von Energiespeichern im Stromsystem.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000888",
@@ -154,7 +154,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt die Weiterentwicklung des Wärmeplanungsgesetzes (WPG), welches ein zentrales Instrument der Wärmewende und damit der Energiepolitik des BMWE darstellt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002168",
@@ -190,7 +190,38 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument befasst sich direkt mit dem Redispatch-Vorbehalt im Netzanschlusspaket, einem zentralen Thema der Unterabteilung IIIA (Strommarktregulierung/Netzanschluss).",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
+    },
+    {
+      "register_number": "R002168",
+      "org_name": "Bundesverband Erneuerbare Energie e.V. (BEE)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002168/89366",
+      "regulatory_project_title": "100% Versorgung von Rechenzentren mit EE Strom und dessen Auswirkungen",
+      "sending_date": "2026-11-24",
+      "upload_date": "2026-11-27",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/53/12/878126/Stellungnahme-Gutachten-SG2611270036.pdf",
+      "pdf_pages": 5,
+      "sg_number": "SG2611270036",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2611270036",
+      "summary": "Der <b>Bundesverband Erneuerbare Energie e.V.</b> <b>analysiert</b> drei Realisierungspfade für eine 100-prozentige Stromversorgung von Rechenzentren aus Erneuerbaren Energien. Die <b>bilanzielle Vergrünung</b> über Herkunftsnachweise wird aufgrund europäischer Marktüberschüsse als unproblematisch eingestuft, sofern keine restriktiven Änderungen am GHG Protocol erfolgen. Die <b>physische Beschaffung</b> über Power Purchase Agreements (PPAs) ermöglicht einen förderfreien Ausbau, erfordert jedoch eine Anpassung des <b>Doppelvermarktungsverbots</b> nach § 80 EEG. Die <b>Direktbelieferung</b> außerhalb des öffentlichen Netzes wird als betriebswirtschaftlich vorteilhaft bewertet, bedarf aber einer Anpassung der Kriterien zur räumlichen Nähe im EEG. Der Verband <b>schlägt vor</b>, regulatorische Hürden abzubauen, um die Wirtschaftlichkeit des Grünstrombezugs zu verbessern. Eine künstliche Verteuerung der Strompreise für Dritte durch diese Modelle wird nicht erwartet.",
+      "register_description": "Das Ziel des Verbandes ist es, über mögliche Realisierungspfade und Kostenwirkungen für eine 100% Stromversorgung von Rechenzentren aus Erneuerbaren Energien aufzulären und dessen Auswirkungen darzustellen.",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_status": "processed",
+      "gemini_relevanz": "Das Dokument behandelt die energiewirtschaftliche Umsetzung und regulatorische Rahmenbedingungen für die Stromversorgung von Rechenzentren mit Erneuerbaren Energien, was direkt in die Zuständigkeit der Unterabteilung IIIA (Erneuerbare Energien, Strommarkt) fällt.",
+      "summary_quelle": "pdf_text"
     },
     {
       "register_number": "R002949",
@@ -217,35 +248,6 @@
         }
       ],
       "priority": 3,
-      "gemini_status": "pending"
-    },
-    {
-      "register_number": "R002168",
-      "org_name": "Bundesverband Erneuerbare Energie e.V. (BEE)",
-      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002168/89366",
-      "regulatory_project_title": "100% Versorgung von Rechenzentren mit EE Strom und dessen Auswirkungen",
-      "sending_date": "2026-11-24",
-      "upload_date": "2026-11-27",
-      "pdf_url": "https://www.lobbyregister.bundestag.de/media/53/12/878126/Stellungnahme-Gutachten-SG2611270036.pdf",
-      "pdf_pages": 5,
-      "sg_number": "SG2611270036",
-      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2611270036",
-      "summary": "Das Ziel des Verbandes ist es, über mögliche Realisierungspfade und Kostenwirkungen für eine 100% Stromversorgung von Rechenzentren aus Erneuerbaren Energien aufzulären und dessen Auswirkungen darzustellen.",
-      "register_description": "Das Ziel des Verbandes ist es, über mögliche Realisierungspfade und Kostenwirkungen für eine 100% Stromversorgung von Rechenzentren aus Erneuerbaren Energien aufzulären und dessen Auswirkungen darzustellen.",
-      "recipients": [
-        "Bundestag"
-      ],
-      "fields": [
-        {
-          "code": "FOI_ENERGY_RENEWABLE",
-          "label": "Erneuerbare Energie"
-        },
-        {
-          "code": "FOI_ENERGY_OVERALL",
-          "label": "Energie (allgemein)"
-        }
-      ],
-      "priority": 1,
       "gemini_status": "pending"
     },
     {
@@ -512,7 +514,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument nimmt direkt Stellung zur EEG-Novelle und adressiert spezifisch die Ausschreibungsbedingungen für Windenergie an Land, was unter das Themenfeld 'Erneuerbare Energien (national)' fällt.",
       "summary_quelle": "pdf_scan",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001242",
@@ -2801,7 +2803,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert zentrale Themen der Unterabteilung IIIA, insbesondere die EU-Energiearchitektur, die Erneuerbare-Energien-Richtlinie (RED), RFNBO-Ziele und die Ausrichtung der Netzinfrastruktur.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001103",
@@ -2828,7 +2830,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument adressiert die Finanzierung der Energiewende, den Ausbau erneuerbarer Energien und die Dekarbonisierung, was zentrale Themen der Unterabteilung IIIA sind.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001103",
@@ -2855,7 +2857,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument adressiert die Finanzierung des Klima- und Transformationsfonds (KTF) und die Verwendung von Einnahmen aus der CO2-Bepreisung, was direkt die Themenfelder Klimaschutz, Energiepreise und industrielle Dekarbonisierung berührt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R004211",
@@ -3145,7 +3147,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument adressiert die EU-Klimapolitik und die Weiterentwicklung des EU-Emissionshandels (ETS I), was direkt unter die Themenfelder der Unterabteilung IIIA (EU-Klimapolitik, EU-Klimagesetz, Fit for 55) fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001103",
@@ -3178,7 +3180,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die EU-Energiepolitik und die Dekarbonisierung der Energieerzeugung, da es um die Umsetzung der EU-Methanverordnung und deren Auswirkungen auf Importvorgaben für Öl- und Gaslieferketten geht.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001103",
@@ -3207,7 +3209,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument adressiert die EU-Klimapolitik und die Ausgestaltung des Emissionshandels (ETS 1), was direkt unter die Themenfelder der Unterabteilung IIIA (EU-Klimapolitik/Fit for 55) fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001103",
@@ -3253,7 +3255,7 @@
       "abweichung": true,
       "abweichung_hinweis": "Das Dokument befasst sich mit der EEG-Finanzierung (CfDs) und der Förderung kleiner Wasserkraftanlagen, nicht mit dem Netzanschlusspaket.",
       "abweichung_thema": "EEG-Finanzierung und Wasserkraft",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000981",
@@ -6022,7 +6024,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument befasst sich direkt mit der Ausgestaltung einer Grüngas- und Grünheizölquote, was unter die Themenfelder EU-Energiepolitik, Klimaschutz und Erneuerbare Energien fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000826",
@@ -6058,7 +6060,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt die Berücksichtigung von Bioenergie und Biomethan in den Szenariorahmen für die Netzentwicklungspläne, was unter die Themenfelder 'Klimaschutz & Energiewende' sowie 'Stromerzeugung & Kraftwerke' der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000826",
@@ -6094,7 +6096,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die Netzentgeltsystematik für Stromerzeugungsanlagen, was direkt in den Bereich Strommarktregulierung und Erneuerbare Energien der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000826",
@@ -6130,7 +6132,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument ist eine detaillierte Stellungnahme zum EEG 2027, welches direkt in den Themenbereich Erneuerbare Energien (national) der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000826",
@@ -6166,7 +6168,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument nimmt detailliert Stellung zum Referentenentwurf des EEG 2027, welches ein zentrales Regelungsvorhaben der Unterabteilung IIIA (Erneuerbare Energien) darstellt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000826",
@@ -6202,7 +6204,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument nimmt direkt Stellung zum Referentenentwurf des Netzanschlusspakets und betrifft zentrale Themen der Unterabteilung IIIA, insbesondere Strommarktregulierung, Netzanschlussverfahren und Erneuerbare Energien.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000826",
@@ -6238,7 +6240,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt die Umsetzung der RED III in die Biomassestrom-Nachhaltigkeitsverordnung (BioSt-NachV) und schlägt konkrete Maßnahmen zur Vereinfachung der Nachhaltigkeitszertifizierung vor, was in den Zuständigkeitsbereich der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000826",
@@ -6274,7 +6276,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument befasst sich direkt mit der Ausgestaltung der Bio-Treppe im Rahmen der GEG-Novelle und des GModG, was zentrale Themen der Unterabteilung IIIA (Klimaschutz & Energiewende, Erneuerbare Energien) betrifft.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002106",
@@ -6310,7 +6312,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument befasst sich direkt mit der Ausgestaltung von Quoten für erneuerbare Brennstoffe im Wärmemarkt, was unter die Themenfelder Klimaschutz, Energie und Erneuerbare Energien fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002106",
@@ -6346,7 +6348,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument befasst sich mit der Ausgestaltung des Wärmenetzpakets, insbesondere mit der Überleitung von Wärmelieferverträgen, Preisänderungsklauseln und der wirtschaftlichen Tragfähigkeit von Wärmenetzen, was direkt die Wärmewende und Sektorkopplung betrifft.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002106",
@@ -6382,7 +6384,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt die Szenariorahmen für die Netzentwicklungspläne Strom und Gas/Wasserstoff, welche für die Unterabteilung IIIA (Strommarkt, Versorgungssicherheit, Klimaschutz) von zentraler Bedeutung sind.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002106",
@@ -6418,7 +6420,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument befasst sich mit der Netzentgeltsystematik für Stromerzeugungsanlagen, was direkt in den Zuständigkeitsbereich der Unterabteilung IIIA (Strommarktregulierung/Netzentgelte) fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002106",
@@ -6454,7 +6456,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die energetische Nutzung von Bioabfällen (Biogas) und die damit verbundene regulatorische Einordnung im Rahmen der Kreislaufwirtschaft, was Schnittstellen zur Erneuerbare-Energien-Politik und zur Sektorkopplung aufweist.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002106",
@@ -6490,7 +6492,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument nimmt detailliert Stellung zum EEG 2027 und adressiert zentrale Themen der Unterabteilung IIIA wie Erneuerbare Energien, Ausschreibungsvolumina und Flexibilisierung von Biomasseanlagen.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002106",
@@ -6526,7 +6528,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument nimmt detailliert Stellung zum Referentenentwurf des EEG 2027 und adressiert zentrale Themen der Unterabteilung IIIA wie Erneuerbare Energien, Ausschreibungsvolumina und Rahmenbedingungen für Biomasseanlagen.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002106",
@@ -6562,7 +6564,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument nimmt Stellung zu einem Referentenentwurf, der zentrale Aspekte der Strommarktregulierung, des Netzanschlusses und der Integration erneuerbarer Energien (EEG/EnWG) betrifft, welche in den Zuständigkeitsbereich der Unterabteilung IIIA fallen.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002106",
@@ -6601,7 +6603,7 @@
       "abweichung": true,
       "abweichung_hinweis": "Das Dokument behandelt: Gesetz und Verordnung zur Stärkung eines modernen, digitalen und wirksamen Umweltschutzes (UMoG/UMoV)",
       "abweichung_thema": "UVP-Vorprüfung Wärmeleitungen",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002106",
@@ -6637,7 +6639,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt die regulatorische Ausgestaltung des Netzanschlusses für Biomethan, was unter die Themenfelder 'Stromerzeugung & Kraftwerke' sowie 'Erneuerbare Energien' fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002106",
@@ -6673,7 +6675,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die energetische Nutzung von Biomasse und die damit verbundenen regulatorischen Rahmenbedingungen für Biogasanlagen, was unter den Bereich Erneuerbare Energien (national) fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002106",
@@ -6709,7 +6711,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument befasst sich mit der Ausgestaltung einer Grüngasquote für den Wärmesektor, was direkt unter die Themenfelder Klimaschutz, Erneuerbare Energien und Energiepolitik fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002106",
@@ -6745,7 +6747,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die bauplanungsrechtliche Privilegierung von Biogasanlagen, Satelliten-BHKW und Wärmespeichern im Außenbereich, was direkt unter die Themenfelder 'Erneuerbare Energien (national)' und 'Klimaschutz & Energiewende' fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002106",
@@ -6781,7 +6783,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt die Umsetzung der RED III in nationales Recht (BioSt-NachV) und schlägt konkrete Vereinfachungen für die Nachhaltigkeitszertifizierung von Biomasse vor, was in den Zuständigkeitsbereich der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002106",
@@ -6817,7 +6819,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument nimmt direkt Stellung zu einem zentralen Regelungsvorhaben der Unterabteilung IIIA (Gebäudeenergiegesetz/Gebäudemodernisierungsgesetz) und adressiert Themen wie erneuerbare Energien, Klimaschutz und Energieeffizienz.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000826",
