@@ -1,7 +1,90 @@
 {
-  "generated_at": "2026-11-29T09:32:23.716565+01:00",
-  "newly_added": 0,
+  "generated_at": "2026-11-30T10:42:02.792787+01:00",
+  "newly_added": 4,
   "statements": [
+    {
+      "register_number": "R001169",
+      "org_name": "Bundesverband Öffentlicher Banken Deutschlands e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001169/89432",
+      "regulatory_project_title": "EU-Verordnung zum gesetzlichen Zahlungsmittel Bargeld (Legal Tender/Single Currency Package) und Sicherung der Bargeldversorgung",
+      "sending_date": "2026-09-08",
+      "upload_date": "2026-11-30",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/5e/c9/878559/Stellungnahme-Gutachten-SG2611300003.pdf",
+      "pdf_pages": 4,
+      "sg_number": "SG2611300003",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2611300003",
+      "summary": "Der Bundesverband Öffentlicher Banken Deutschlands e.V. <b>unterstützt</b> das Ziel, Bargeld als gesetzliches Zahlungsmittel zu erhalten, <b>warnt</b> jedoch vor unverhältnismäßigen Infrastrukturvorgaben. Die Organisation <b>fordert</b> eine ergebnisorientierte Regulierung, die keine verbindlichen Quoten für Filialen oder Geldautomaten vorschreibt. Stattdessen sollen <b>technologieoffene und marktorientierte Lösungen</b> zur Bargeldversorgung im Vordergrund stehen. Zudem wird eine klare <b>Zuweisung von Verantwortlichkeiten</b> und Kosten zwischen öffentlichen Stellen und Marktteilnehmern verlangt. Der Verband <b>lehnt</b> zusätzliche administrative Berichtspflichten ab, die über bestehende Datenerhebungen hinausgehen. Abschließend wird betont, dass regulatorische Eingriffe nur bei strukturellen Defiziten erfolgen sollten.",
+      "register_description": "Ziel der Interessenvertretung ist die Ausgestaltung der Verordnung über die Eigenschaft von Euro-Banknoten und Euro-Münzen als gesetzliches Zahlungsmittel. Dabei soll erreicht werden, dass Regelungen zur Bargeldversorgung und Krisenvorsorge verhältnismäßig, technologieoffen und unter Berücksichtigung bestehender Marktstrukturen ausgestaltet werden. Zudem wird eine klare Abgrenzung der Verantwortlichkeiten zwischen öffentlichen Stellen und Marktteilnehmern sowie die Vermeidung zusätzlicher verpflichtender Infrastrukturvorgaben und Berichtspflichten angestrebt. Die DK setzt sich weiterhin für einen marktwirtschaftlichen Ansatz zur Sicherstellung der Bargeldversorgung ein, der Kreditinstitute nicht zur Wahrnehmung quasihoheitlicher Aufgaben drängt.",
+      "recipients": [
+        "BMF"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument befasst sich ausschließlich mit der Bargeldversorgung und der Regulierung von Zahlungsmitteln im Finanzsektor. Es besteht kein inhaltlicher Bezug zu den Themenfeldern der Unterabteilung IIIA (Energiepolitik, Strommarkt, Klimaschutz).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R007006",
+      "org_name": "Bürgerforum Inntal e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R007006/89422",
+      "regulatory_project_title": "BVWP Projekt 2-009-V03 \"Brenner-Nordzulauf\"",
+      "sending_date": "2026-11-19",
+      "upload_date": "2026-11-29",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/5d/52/878472/Stellungnahme-Gutachten-SG2611290003.pdf",
+      "pdf_pages": 48,
+      "sg_number": "SG2611290003",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2611290003",
+      "summary": "Das Bürgerforum Inntal e.V. und der Brennerdialog Rosenheimer Land e.V. <b>kritisieren</b> den geplanten <b>Neubau des Brenner-Nordzulaufs</b> als unverhältnismäßig und <b>schlagen</b> stattdessen ein <b>Alternativkonzept</b> vor. Die Organisationen verweisen auf massiv gestiegene <b>Investitionskosten</b> von 16,2 Mrd. Euro und bezweifeln den verkehrlichen Nutzen des Projekts. Sie fordern eine <b>Modernisierung der Bestandsstrecken</b> sowie den Ausbau der ABS 38 zur Kapazitätserweiterung. Zudem wird eine gesamthafte Bewertung aller alpenquerenden Korridore angemahnt, da die Verlagerungspotenziale auf die Schiene durch die Dekarbonisierung des Lkw-Verkehrs sinken könnten. Die Arbeitshilfe dient als Entscheidungsgrundlage für den Bundestag, um eine wirtschaftlichere und nachhaltigere Lösung zu forcieren.",
+      "register_description": "Durch die erstellte Arbeitshilfe für politische Verantwortliche sollen bisher fehlende Argumentationen und Fakten für eine Entscheidungsfindung bereitgestellt werden, um zu einer fundierte Entscheidung beitragen zu können.",
+      "recipients": [
+        "BMV",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument befasst sich mit verkehrspolitischen Infrastrukturplanungen (Schienenbau) und fällt damit nicht in die Zuständigkeit der Unterabteilung IIIA (Energiepolitik).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R007006",
+      "org_name": "Bürgerforum Inntal e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R007006/89422",
+      "regulatory_project_title": "BVWP Projekt 2-009-V03 \"Brenner-Nordzulauf\"",
+      "sending_date": "2026-11-19",
+      "upload_date": "2026-11-29",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/b3/fa/878470/Stellungnahme-Gutachten-SG2611290002.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2611290002",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2611290002",
+      "summary": "Das Bürgerforum Inntal e.V. <b>lehnt den geplanten Neubau</b> des Brenner-Nordzulaufs ab und <b>fordert einen fairen Vergleich</b> mit einem alternativen Ausbaukonzept. Die Organisation <b>kritisiert die Kostenexplosion</b> auf geschätzte 16,2 Mrd. Euro sowie den aus ihrer Sicht geringen verkehrlichen Nutzen. Sie argumentiert, dass die Bestandsstrecke derzeit nur zu 60 % ausgelastet sei und der eigentliche Engpass im Knoten Rosenheim liege. Statt eines Neubaus schlägt das Forum ein <b>Vier-Stufen-Konzept</b> vor, das den Bestand optimiert und ETCS sowie Entflechtungsmaßnahmen umfasst. Zudem wird bemängelt, dass ökologische Folgen wie CO2-Emissionen beim Bau im bisherigen Nutzen-Kosten-Verhältnis unzureichend berücksichtigt wurden. Ein <b>Planungsstopp ohne transparenten Vergleich</b> der Alternativen wird gefordert.",
+      "register_description": "Durch die erstellte Arbeitshilfe für politische Verantwortliche sollen bisher fehlende Argumentationen und Fakten für eine Entscheidungsfindung bereitgestellt werden, um zu einer fundierte Entscheidung beitragen zu können.",
+      "recipients": [
+        "BMV",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument befasst sich ausschließlich mit verkehrspolitischen Infrastrukturmaßnahmen (Schienenneubauprojekt Brenner-Nordzulauf) und enthält keinen inhaltlichen Bezug zu den Themenfeldern der Unterabteilung IIIA (Energiepolitik, Strommarkt, Erneuerbare Energien).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
     {
       "register_number": "R002309",
       "org_name": "E.ON SE",
@@ -219,36 +302,36 @@
         }
       ],
       "priority": 1,
-      "gemini_status": "processed",
+      "gemini_status": "cached",
       "gemini_relevanz": "Das Dokument behandelt die energiewirtschaftliche Umsetzung und regulatorische Rahmenbedingungen für die Stromversorgung von Rechenzentren mit Erneuerbaren Energien, was direkt in die Zuständigkeit der Unterabteilung IIIA (Erneuerbare Energien, Strommarkt) fällt.",
       "summary_quelle": "pdf_text"
     },
     {
-      "register_number": "R002949",
-      "org_name": "Bundeskonferenz Veranstaltungswirtschaft",
-      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002949/89409",
-      "regulatory_project_title": "Rechtssichere Beauftragung von selbstständigen Einzelunternehmern",
-      "sending_date": "2026-04-21",
+      "register_number": "R002101",
+      "org_name": "ZVEI e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002101/89368",
+      "regulatory_project_title": "Verteilnetzausbau beschleunigen, Digitalisierung stärken und Investitionssicherheit schaffen",
+      "sending_date": "2026-11-06",
       "upload_date": "2026-11-27",
-      "pdf_url": "https://www.lobbyregister.bundestag.de/media/9e/91/878172/Stellungnahme-Gutachten-SG2611270043.pdf",
-      "pdf_pages": 5,
-      "sg_number": "SG2611270043",
-      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2611270043",
-      "summary": "Es besteht keine Planungs- und Rechtssicherheit für die betroffenen Auftraggeber und beauftragten selbständigen Einzelunternehmer.  \r\nAuftragnehmer und Auftraggeber sind im Falle einer Betriebsprüfung weiterhin erheblichen Risiken ausgesetzt, da das Ergebnis eines Statusfeststellungsverfahrens weder vorausschauend vorhersehbar, inhaltlich konsistent, noch rechtsverbindlich ist.  Daher sollte eine rechtssichere Beauftragung gewährleistet werden.",
-      "register_description": "Es besteht keine Planungs- und Rechtssicherheit für die betroffenen Auftraggeber und beauftragten selbständigen Einzelunternehmer.  \r\nAuftragnehmer und Auftraggeber sind im Falle einer Betriebsprüfung weiterhin erheblichen Risiken ausgesetzt, da das Ergebnis eines Statusfeststellungsverfahrens weder vorausschauend vorhersehbar, inhaltlich konsistent, noch rechtsverbindlich ist.  Daher sollte eine rechtssichere Beauftragung gewährleistet werden.",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/47/32/878521/Stellungnahme-Gutachten-SG2611270005.pdf",
+      "pdf_pages": 3,
+      "sg_number": "SG2611270005",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2611270005",
+      "summary": "Der ZVEI <b>unterstützt</b> das geplante Verteilnetzpaket und fordert eine <b>Beschleunigung von Genehmigungs- und Planungsverfahren</b> für Netzprojekte. Zur Effizienzsteigerung verlangt der Verband eine <b>konsequente Digitalisierung</b> der Netzinfrastruktur sowie die Vermeidung paralleler Systemarchitekturen beim Smart-Meter-Rollout. Die Netzplanung soll durch <b>vorausschauende Regionalszenarien</b> und eine stärkere Verzahnung mit der kommunalen Wärmeplanung gestärkt werden. Zudem wird die <b>Nutzung flexibler Netzanschlussmodelle</b> sowie die Förderung von Kooperationen zwischen Netzbetreibern nach dem „Einer-für-alle“-Prinzip empfohlen. Ziel ist es, durch <b>einheitliche technische Anforderungen</b> und digitale Prozesse die Investitionssicherheit zu erhöhen und Netzanschlüsse für Erzeuger und Verbraucher verlässlich bereitzustellen.",
+      "register_description": "Der ZVEI setzt sich dafür ein, den Ausbau und die Digitalisierung der Verteilnetze konsequent zu beschleunigen. Im Fokus sollten eine effizientere Nutzung bestehender Netzkapazitäten, schnellere Genehmigungs- und Planungsverfahren, eine stärkere Digitalisierung der Netze sowie mehr Investitionssicherheit stehen. Ziel muss es sein, Netzanschlüsse für Erzeugungsanlagen, Speicher, Wärmepumpen, Ladeinfrastruktur, Rechenzentren und industrielle Verbraucher rechtzeitig und verlässlich bereitzustellen.",
       "recipients": [
-        "BMAS",
-        "BMWE",
-        "Bundestag"
+        "BMWE"
       ],
       "fields": [
         {
-          "code": "FOI_OTHER",
-          "label": "Sonstige Interessenbereiche"
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
         }
       ],
-      "priority": 3,
-      "gemini_status": "pending"
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument adressiert direkt die Beschleunigung des Verteilnetzausbaus, die Digitalisierung der Netze sowie Investitionssicherheit, was zentrale Themen der Unterabteilung IIIA (Stromnetz/Regulierung) sind.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
     },
     {
       "register_number": "R000245",
@@ -413,6 +496,35 @@
       "gemini_relevanz": "Das Dokument befasst sich ausschließlich mit der Bankenregulierung (CRR/CRD) und dem Finanzsektor. Es gibt keinen inhaltlichen Bezug zu den Themenfeldern der Unterabteilung IIIA (Energiepolitik, Strommarkt, Klimaschutz, Energiepreise).",
       "summary_quelle": "pdf_text",
       "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R002949",
+      "org_name": "Bundeskonferenz Veranstaltungswirtschaft",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002949/89409",
+      "regulatory_project_title": "Rechtssichere Beauftragung von selbstständigen Einzelunternehmern",
+      "sending_date": "2026-04-21",
+      "upload_date": "2026-11-27",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/9e/91/878172/Stellungnahme-Gutachten-SG2611270043.pdf",
+      "pdf_pages": 5,
+      "sg_number": "SG2611270043",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2611270043",
+      "summary": "Die Bundeskonferenz Veranstaltungswirtschaft <b>fordert eine Reform</b> des Statusfeststellungsverfahrens, um <b>Rechtssicherheit bei der Beauftragung</b> von Solo-Selbstständigen zu gewährleisten. Die aktuelle Einzelfallprüfung führt laut der Organisation zu erheblichen Risiken durch rückwirkende Beitragsnachforderungen und behindert die projektbasierte Arbeitsweise der Branche. Als Lösung schlägt sie <b>verbindliche Leitkriterien</b> vor, die eine klare Abgrenzung zwischen selbstständiger Tätigkeit und abhängiger Beschäftigung ermöglichen. Zudem wird eine <b>zentral gesteuerte Prüfpraxis</b> sowie die Einführung eines digitalen Verfahrens mit kurzen Bearbeitungszeiten verlangt. Die Organisation betont, dass die derzeitige Rechtsunsicherheit den Fachkräftemangel verschärft und die Innovationsfähigkeit der Veranstaltungswirtschaft einschränkt. Ziel ist eine <b>praxisgerechte Lösung</b>, die sowohl Missbrauch verhindert als auch legitime unternehmerische Flexibilität erhält.",
+      "register_description": "Es besteht keine Planungs- und Rechtssicherheit für die betroffenen Auftraggeber und beauftragten selbständigen Einzelunternehmer.  \r\nAuftragnehmer und Auftraggeber sind im Falle einer Betriebsprüfung weiterhin erheblichen Risiken ausgesetzt, da das Ergebnis eines Statusfeststellungsverfahrens weder vorausschauend vorhersehbar, inhaltlich konsistent, noch rechtsverbindlich ist.  Daher sollte eine rechtssichere Beauftragung gewährleistet werden.",
+      "recipients": [
+        "BMAS",
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_OTHER",
+          "label": "Sonstige Interessenbereiche"
+        }
+      ],
+      "priority": 3,
+      "gemini_status": "filtered",
+      "gemini_relevanz": "Das Dokument befasst sich ausschließlich mit arbeits- und sozialversicherungsrechtlichen Fragen zur Statusfeststellung von Solo-Selbstständigen. Es besteht kein inhaltlicher Bezug zu den Themenfeldern der Unterabteilung IIIA (Energiepolitik, Strommarkt, Klimaschutz, etc.).",
+      "summary_quelle": "pdf_text"
     },
     {
       "register_number": "R000252",
@@ -117204,6 +117316,6 @@
       "abweichung_thema": "Gesetzliche Regelung der Berufsbezeichnungen Gutachter und…"
     }
   ],
-  "gemini_filtered_out": 1352,
+  "gemini_filtered_out": 1356,
   "gemini_legacy_open": 0
 }
