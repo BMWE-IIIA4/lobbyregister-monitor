@@ -1,7 +1,495 @@
 {
-  "generated_at": "2026-11-30T10:42:02.792787+01:00",
-  "newly_added": 4,
+  "generated_at": "2026-12-01T18:13:15.959385+01:00",
+  "newly_added": 15,
   "statements": [
+    {
+      "register_number": "R001058",
+      "org_name": "EWE AG",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001058/89553",
+      "regulatory_project_title": "Einführung eines Fördermodells für den Wasserstoffhochlauf mit gesondertem Ausschreibungssegment für systemdienliche Elektrolyse",
+      "sending_date": "2026-10-08",
+      "upload_date": "2026-12-01",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/6a/b0/879524/Stellungnahme-Gutachten-SG2612010032.pdf",
+      "pdf_pages": 3,
+      "sg_number": "SG2612010032",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612010032",
+      "summary": "Die EWE AG <b>fordert</b> die Bundesregierung auf, das Midstreamer-/CfD-Modell zur <b>Förderung des Wasserstoffhochlaufs</b> zügig umzusetzen und mit ausreichenden Haushaltsmitteln auszustatten. Das Unternehmen <b>plädiert für ein eigenständiges Ausschreibungssegment</b>, das gezielt die <b>systemdienliche Verortung</b> und netzdienliche Fahrweise von Elektrolyseuren honoriert. Durch die Anknüpfung an Entlastungsregionen gemäß § 13k EnWG sollen Netzengpässe vermieden und der Redispatchbedarf gesenkt werden. Die EWE AG warnt, dass eine rein kostenorientierte Förderung ohne Berücksichtigung der Systemwirkung zu höheren volkswirtschaftlichen Gesamtkosten führt. Zudem wird kritisiert, dass bisherige regulatorische Unsicherheiten und fehlende Förderimpulse zentrale Investitionsentscheidungen für Großelektrolyseprojekte in Norddeutschland behindern. Eine <b>netzdienliche Platzierung</b> von Elektrolyseuren wird als essenziell für die Resilienz des Energiesystems und die Senkung der Systemkosten eingestuft.",
+      "register_description": "Konkretisierung und Umsetzung des vom Bundesrat vorgeschlagenen Midstreamer-/CfD-Modells (BR-Drs. 133/26) zur Förderung des heimischen Wasserstoffhochlaufs. Schaffung der erforderlichen staatlichen Garantie- und Absicherungsinstrumente sowie Bereitstellung ausreichender Haushaltsmittel. Einrichtung eines eigenständigen Ausschreibungssegments für systemdienliche Elektrolyse unter Berücksichtigung der systemdienlichen Standortwahl und netzdienlichen Betriebsweise. Elektrolyseure in Entlastungsregionen nach § 13k EnWG sollen förderfähig sein. Außerhalb dieser Regionen soll die Förderfähigkeit an den Nachweis einer netzengpassentlastenden Wirkung des Strombezugs geknüpft werden.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument adressiert direkt die Ausgestaltung von Förderinstrumenten für den Wasserstoffhochlauf und die systemdienliche Integration von Elektrolyseuren, was zentrale Themen der Unterabteilung IIIA (Strommarkt, Wasserstoff, Erneuerbare Energien) sind.",
+      "summary_quelle": "pdf_text",
+      "abweichung": true,
+      "abweichung_hinweis": "Das Dokument behandelt: Förderung des Wasserstoffhochlaufs und systemdienliche Elektrolyse",
+      "abweichung_thema": "Förderung systemdienlicher Elektrolyse",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R001058",
+      "org_name": "EWE AG",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001058/89553",
+      "regulatory_project_title": "Gesetzliche Regelungen zur Beschleunigung des Strom-Netzausbaus",
+      "sending_date": "2026-11-06",
+      "upload_date": "2026-12-01",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/7c/26/879522/Stellungnahme-Gutachten-SG2612010031.pdf",
+      "pdf_pages": 14,
+      "sg_number": "SG2612010031",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612010031",
+      "summary": "Die <b>EWE AG</b> und Avacon <b>schlagen Maßnahmen zur Beschleunigung</b> von Planungs- und Genehmigungsverfahren im Verteilnetz vor, um den Netzausbau bis 2030 zu beschleunigen. Sie fordern eine <b>Stärkung der Behördenkapazitäten</b> sowie eine <b>parallelisierte Bearbeitung</b> von Genehmigungsverfahren. Zudem wird eine <b>Privilegierung von Bestandsmaßnahmen</b> gefordert, um Umbeseilungen und Maständerungen von langwierigen Planfeststellungsverfahren auszunehmen. Die Unternehmen plädieren für eine <b>bundesweit einheitliche Vollzugspraxis</b> und die <b>Digitalisierung sämtlicher Fachgenehmigungen</b>. Zur Erhöhung der Planungssicherheit wird die <b>Wiedereinführung der materiellen Präklusion</b> im Umweltrecht angeregt. Abschließend wird die <b>Gleichstellung von Realkompensation und Ersatzzahlung</b> zur Entlastung der Flächensicherung empfohlen.",
+      "register_description": "* Freileitung und Erdkabel gleichwertig behandeln\r\n* Privilegierung der Änderung bestehender HS-Leitung \r\n* Bestandstrassen schneller modernisieren\r\n* UVP-Freistellung bei standortnahen Maständerungen\r\n",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        },
+        {
+          "code": "FOI_ENERGY_OTHER",
+          "label": "Energie (sonstige)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument adressiert direkt die Beschleunigung von Planungs- und Genehmigungsverfahren für den Stromnetzausbau, was ein zentrales Thema der Unterabteilung IIIA (Versorgungssicherheit Strom/Stromnetzregulierung) darstellt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R004266",
+      "org_name": "EC POWER GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R004266/89529",
+      "regulatory_project_title": "Kraft-Wärme-Kopplung",
+      "sending_date": "2026-11-26",
+      "upload_date": "2026-12-01",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/6f/f6/879277/Stellungnahme-Gutachten-SG2612010011.pdf",
+      "pdf_pages": 4,
+      "sg_number": "SG2612010011",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612010011",
+      "summary": "Die EC Power GmbH <b>fordert eine befristete Verlängerung</b> des aktuellen KWKG 2025 bis zum 1. Mai 2027. Das Unternehmen warnt vor <b>Investitionsstopps und wirtschaftlichen Nöten</b> in der Branche, die durch die Verzögerung der Folgeregelung entstehen. Zudem wird die <b>Publikation von Lagekoordinaten</b> im Marktstammdatenregister kritisiert, da diese aus Sicht des Unternehmens ein Sicherheitsrisiko für dezentrale Energieanlagen darstellen. Die <b>Resilienz der Energieversorgung</b> durch KWK-Anlagen wird als wesentlicher Aspekt der Krisenvorsorge hervorgehoben. Das Unternehmen bittet um politische Unterstützung für den Vorschlag zur Übergangsregelung, um einen <b>Fadenabriss bei der Förderung</b> zu vermeiden.",
+      "register_description": "Verlängerung des KWKG und Ausgestaltung der Förderung für KWK-Anlagen bis 50 kWel",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_OTHER",
+          "label": "Sonstige Interessenbereiche"
+        },
+        {
+          "code": "FOI_ENERGY_FOSSILE",
+          "label": "Fossile Energie"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument adressiert direkt die Novellierung des KWKG und die damit verbundene Investitionssicherheit für KWK-Anlagen, was in den Zuständigkeitsbereich der Unterabteilung IIIA fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R004266",
+      "org_name": "EC POWER GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R004266/89529",
+      "regulatory_project_title": "Gebäudemodernisierungsgesetz",
+      "sending_date": "2026-06-07",
+      "upload_date": "2026-12-01",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/4c/2b/879279/Stellungnahme-Gutachten-SG2612010010.pdf",
+      "pdf_pages": 3,
+      "sg_number": "SG2612010010",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612010010",
+      "summary": "Die EC POWER GmbH <b>begrüßt den Entwurf</b> des Gebäudemodernisierungsgesetzes, <b>fordert</b> jedoch <b>Klarstellungen</b> zur Praxistauglichkeit für kleine KWK-Anlagen. Das Unternehmen <b>schlägt vor</b>, „Wärme aus KWK“ explizit als Option für den Heizungstausch in § 42 GModG aufzunehmen und detaillierte Anforderungen in einem neuen § 48 zu definieren. Zudem wird eine präzise <b>Definition der Stromerzeugungsanlage</b> in § 3 gefordert, um Rechtsklarheit bei der Abwärmenutzung zu schaffen. Zur Vermeidung von Investitionshemmnissen <b>beantragt</b> das Unternehmen eine <b>Ausnahme vom Mieterschutz</b> bei der CO2-Kostenaufteilung für Hybridanlagen mit Wärmepumpen oder hocheffizienten KWK-Anlagen. Diese Anpassungen sollen den Einsatz von KWK-Anlagen zur Stützung lokaler Stromnetze sicherstellen, ohne die vereinbarten Eckpunkte des Gesetzesvorhabens inhaltlich zu verändern.",
+      "register_description": "Regelungen für die Kraft-Wärme-Kopplung im Gebäudemodernisierungsgesetz praxistauglicher gestalten.",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_FOSSILE",
+          "label": "Fossile Energie"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        },
+        {
+          "code": "FOI_OTHER",
+          "label": "Sonstige Interessenbereiche"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument adressiert spezifische Regelungen für KWK-Anlagen im Rahmen des Gebäudemodernisierungsgesetzes, was direkt die Schnittstelle zwischen Gebäudeenergieeffizienz und Stromerzeugung/KWK-Förderung betrifft.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R002954",
+      "org_name": "ENTEGA AG",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002954/89502",
+      "regulatory_project_title": "Wettbewerbsnachteile für öffentlich geprägte Energieunternehmen in Folge des EU Industrial Accelerator Acts verhindern",
+      "sending_date": "2026-12-01",
+      "upload_date": "2026-12-01",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/46/b0/879057/Stellungnahme-Gutachten-SG2612010005.pdf",
+      "pdf_pages": 3,
+      "sg_number": "SG2612010005",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612010005",
+      "summary": "Die <b>ENTEGA AG warnt vor Wettbewerbsnachteilen</b> für öffentlich geprägte Energieunternehmen durch die im Industrial Accelerator Act (IAA) geplanten Beschaffungsvorgaben. Das Unternehmen kritisiert, dass <b>Resilienz- und Nachhaltigkeitsanforderungen</b> zu erheblichen Kostensteigerungen und Lieferantenverengungen führen. Insbesondere bei <b>Batterie-Energiespeichersystemen</b> drohen durch EU-Präferenzkriterien Kostensteigerungen von über einem Drittel, weshalb eine <b>Ausnahme von den Beschaffungsvorgaben</b> gefordert wird. Die <b>Netzinfrastruktur</b> sollte nach Ansicht des Unternehmens vollständig von den Anforderungen für Grundstoffe wie Stahl und Beton befreit werden. Zudem wird eine <b>Absenkung der Kostenobergrenzen</b> für Ausnahmeregelungen verlangt, um die Wirtschaftlichkeit von Projekten zu sichern. Die bisherigen Fortschritte in der Ratsarbeitsgruppe, wie die Vermeidung von Doppelregulierungen bei Auktionen, werden ausdrücklich begrüßt.",
+      "register_description": "Infolge des EU Industrial Accelerator Acts (IAA) soll die öffentliche Auftragsvergabe gezielt als industriepolitisches Instrument genutzt werden, um Nachfrage nach europäischen klimafreundlichen Technologien und Grundstoffen zu schaffen. Aus Sicht öffentlicher Energieunternehmen besteht die reale Gefahr, dass die vorgesehenen Beschaffungsvorgaben innerhalb bestehender Wettbewerbsmärkte zu erheblichen Verzerrungen zwischen öffentlich geprägten und privaten Unternehmen führen. Zudem besteht das Risiko steigender Energiepreise in Folge der Umsetzung des IAA.\r\nIm weiteren europäischen Gesetzgebungsverfahren soll sichergestellt werden, dass der IAA die industriepolitischen Ziele mit fairen Wettbewerbsbedingungen zwischen öffentlich geprägten und privaten Unternehmen verbindet.",
+      "recipients": [
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        },
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument behandelt die Auswirkungen des EU Industrial Accelerator Acts auf die Wettbewerbsfähigkeit öffentlicher Energieunternehmen im Bereich Netzinfrastruktur und Batteriespeicher, was direkt die EU-Energiepolitik und Strommarktregulierung betrifft.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R000888",
+      "org_name": "BDEW Bundesverband der Energie- und Wasserwirtschaft e.V. ",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000888/89490",
+      "regulatory_project_title": "Änderungsvorschläge zu Strompreisen, Strommarktdesign und Netzentgelten",
+      "sending_date": "2026-11-30",
+      "upload_date": "2026-12-01",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/72/80/878986/Stellungnahme-Gutachten-SG2612010002.pdf",
+      "pdf_pages": 4,
+      "sg_number": "SG2612010002",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612010002",
+      "summary": "Der BDEW <b>warnt vor Eingriffen in die Preisbildung</b> am Strommarkt und verteidigt das bestehende <b>Einheitspreissystem</b> sowie das Merit-Order-Prinzip. Der Verband betont, dass hohe Strompreise auf knappe Brennstoffe zurückzuführen sind und nicht auf ein Marktversagen. Er <b>lehnt alternative Modelle</b> wie Pay-as-bid oder staatliche Preisdeckel ab, da diese die Investitionssignale verzerren und die Refinanzierung von Anlagen gefährden würden. Stattdessen unterstreicht der BDEW die Bedeutung <b>liquider Terminmärkte</b> für die langfristige Absicherung und Preisstabilität. Zudem wird darauf hingewiesen, dass bei unzureichenden Produzentenrenten für steuerbare Kapazitäten ergänzende Mechanismen wie das <b>StromVKG oder Kapazitätsmärkte</b> erforderlich sind. Die <b>Marktintegration</b> von Erneuerbaren Energien wird durch das aktuelle Design unterstützt, da Produzentenrenten zur Refinanzierung beitragen.",
+      "register_description": "Der BDEW setzt sich für ein kosteneffizientes Strommarktdesign und wettbewerbsfähige Strompreise ein. Er fordert die Beibehaltung der einheitlichen deutschen Stromgebotszone und lehnt deren Aufteilung ab. Der BDEW setzt sich für die Beibehaltung des Einheitspreissystems am Strommarkt ein und lehnt Eingriffe in die marktliche Preisbildung ab. Bei der Netzentgeltreform fordert er eine einfache, kostenreflexive Systematik mit einem Kapazitätspreis. Einspeiseentgelte und volldynamische Arbeitspreise lehnt er ab. Stattdessen befürwortet er zeitvariable Netzentgelte und netzdienliche Flexibilitätsanreize. Ein Industriestrompreis soll allenfalls zielgenau und variabel ausgestaltet werden. Der BDEW fordert zudem die Senkung der Stromsteuer für alle Verbrauchsgruppen auf das europäische Mindestmaß.",
+      "recipients": [
+        "BKAmt",
+        "BMF",
+        "BMUKN",
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_EU_DOMESTIC_MARKET",
+          "label": "EU-Binnenmarkt"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument behandelt die Funktionsweise des Strommarktes, das Merit-Order-Prinzip und die Ablehnung von Markteingriffen, was direkt die Themenfelder Strommarktdesign und EU-Energiepolitik der Unterabteilung IIIA betrifft.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R000611",
+      "org_name": "Stadtwerke München GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000611/89519",
+      "regulatory_project_title": "Entwurf eines Gesetzes zur Änderung des Wärmeplanungsgesetzes ",
+      "sending_date": "2026-11-26",
+      "upload_date": "2026-12-01",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/8b/79/879267/Stellungnahme-Gutachten-SG2612010009.pdf",
+      "pdf_pages": 4,
+      "sg_number": "SG2612010009",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612010009",
+      "summary": "Die <b>Stadtwerke München</b> <b>schlagen vor</b>, das Wärmeplanungsgesetz um eine <b>witterungsbereinigte Berechnungsmethode</b> für die EE-Mindestanteile in Wärmenetzen zu ergänzen. Das Unternehmen warnt davor, dass witterungsbedingte Schwankungen oder unvorhersehbare technische Störungen zu einer rechnerischen Unterschreitung der gesetzlichen Quoten führen könnten, ohne dass dies den tatsächlichen Dekarbonisierungsfortschritt widerspiegelt. Daher wird eine <b>Nachweismöglichkeit für außergewöhnliche Nichtverfügbarkeiten</b> von Erzeugungsanlagen gefordert, sofern diese nicht vom Betreiber zu vertreten sind. Zudem <b>beantragen</b> die Stadtwerke eine <b>Verordnungsermächtigung</b>, um die technischen Details der Berechnung rechtssicher festzulegen. Die vorgeschlagenen Änderungen sollen sicherstellen, dass die Einhaltung der Vorgaben anhand der strukturellen Transformation beurteilt wird. Die gesetzlichen Zieljahre und die Höhe der Mindestanteile bleiben von diesen Anpassungen unberührt.",
+      "register_description": "Die Stadtwerke München (SWM) begrüßen grundsätzlich die Zielsetzung des Wärmeplanungsgesetzes (WPG), die kommunale Wärmeplanung zu vereinfachen, zu beschleunigen und auf eine belastbare Datengrundlage zu stellen. Gerade vor dem Hintergrund der notwendigen Transformation der Wärmeversorgung hin zu einer klimaneutralen Infrastruktur ist eine effiziente und praxisnahe Planung auf kommunaler Ebene von zentraler Bedeutung. Allerdings weist der vorliegende Gesetzentwurf aus Sicht der SWM erhebliche Defizite beim Umgang mit sensiblen Daten auf, insbesondere mit Betriebs- und Geschäftsgeheimnissen sowie Informationen zu kritischen Infrastrukturen (KRITIS).",
+      "recipients": [
+        "BMWE",
+        "BMWSB",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OTHER",
+          "label": "Energie (sonstige)"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument befasst sich mit der Wärmeplanung und Wärmenetzen. Diese Themen fallen laut der Liste der Unterabteilung IIIA (BMWE) unter die explizit ausgeschlossenen Bereiche (Wärmewende, Wärmenetze).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R002571",
+      "org_name": "LANXESS AG",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002571/89509",
+      "regulatory_project_title": "Grundlegende Stellungnahme",
+      "sending_date": "2026-11-25",
+      "upload_date": "2026-12-01",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/fc/54/879174/Stellungnahme-Gutachten-SG2612010007.pdf",
+      "pdf_pages": 8,
+      "sg_number": "SG2612010007",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612010007",
+      "summary": "Die <b>LANXESS AG fordert</b> Maßnahmen zur <b>Sicherung der Rohstoffversorgung</b>, um die europäische Wettbewerbsfähigkeit in der Spezialchemie zu erhalten. Das Unternehmen warnt vor einer vollständigen Importabhängigkeit bei strategisch relevanten Rohstoffen und fordert den Ausbau lokaler Produktionskapazitäten. Zur <b>Absicherung von Investitionen</b> werden praxistaugliche Finanzierungsverfahren und eine <b>Diversifizierung der Bezugswege</b> vorgeschlagen. Zudem kritisiert das Unternehmen den hohen <b>bürokratischen Aufwand</b> bei der Projektprüfung. Es wird eine Anpassung der Prüfanforderungen an den Projektfortschritt gefordert, ohne dabei bestehende Standards abzusenken.",
+      "register_description": "Positionen zur Verbesserung der Wettbewerbsfähigkeit:\r\nEnergie und Klima, Chemikalienrecht, Bürokratie und Rechtsetzung, Unlauterer Wettbewerb aus China, Handel",
+      "recipients": [
+        "BMZ"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        },
+        {
+          "code": "FOI_OTHER",
+          "label": "Sonstige Interessenbereiche"
+        },
+        {
+          "code": "FOI_ENERGY_OTHER",
+          "label": "Energie (sonstige)"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ECONOMY_COMPETITION_LAW",
+          "label": "Wettbewerbsrecht"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument fokussiert auf die industrielle Rohstoffversorgung und Wettbewerbsfähigkeit der Spezialchemie, was nicht in den Zuständigkeitsbereich der Unterabteilung IIIA (Energiepolitik/Strommarkt) fällt.",
+      "summary_quelle": "pdf_text",
+      "abweichung": true,
+      "abweichung_hinweis": "Das Dokument behandelt die Sicherung der Rohstoffversorgung und industrielle Wettbewerbsfähigkeit der Spezialchemie, nicht die im Regelungsvorhaben genannten Themenfelder der Unterabteilung IIIA.",
+      "abweichung_thema": "Rohstoffversorgung Spezialchemie",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R002020",
+      "org_name": "GermanZero e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002020/89484",
+      "regulatory_project_title": "Verbesserung der Vorraussetzungen für lokale Bürgerenergiegesellschaften",
+      "sending_date": "2026-09-26",
+      "upload_date": "2026-11-30",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/f9/d7/878849/Stellungnahme-Gutachten-SG2611300024.pdf",
+      "pdf_pages": 3,
+      "sg_number": "SG2611300024",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2611300024",
+      "summary": "GermanZero e.V. <b>kritisiert</b> das geplante Netzpaket und fordert Anpassungen im EnWG sowie EEG 2027 zur Sicherung der Energiewende. Die Organisation <b>lehnt den Redispatch-Vorbehalt ab</b>, da dieser die Finanzierung kleiner EE-Projekte und Bürgerenergiegenossenschaften gefährde. Zudem wird eine <b>neue Definition für Stromspeicher</b> gefordert, um deren Doppelbelastung durch Netzentgelte zu beenden und sie als systemrelevante Netzbestandteile anzuerkennen. Zur Beschleunigung der Energiewende wird eine <b>vorausschauende Netzplanung</b> sowie eine forcierte Digitalisierung mittels iMSys verlangt. Des Weiteren plädiert die Organisation für die <b>Einführung regional differenzierter Netzentgelte</b> zur Vermeidung von Fehlanreizen. Abschließend wird eine <b>ergebnisoffene Überprüfung des Wasserstoff-Kernnetzes</b> gefordert, da der Bedarf aufgrund elektrischer Alternativen in der Industrie überschätzt werde.",
+      "register_description": "Zur Verbesserung der Vorraussetzungen für lokale Bürgerenergiegesellschaften sollen Betreiberpflichten reduziert und finanzielle Anreize erhöht werden.",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument adressiert zentrale Aspekte der Strommarktregulierung, des Netzausbaus und der Rahmenbedingungen für Erneuerbare Energien, welche direkt in den Zuständigkeitsbereich der Unterabteilung IIIA fallen.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R002020",
+      "org_name": "GermanZero e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002020/89484",
+      "regulatory_project_title": " Beschleunigter Ausbau Windkraft",
+      "sending_date": "2026-09-26",
+      "upload_date": "2026-11-30",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/64/68/878847/Stellungnahme-Gutachten-SG2611300023.pdf",
+      "pdf_pages": 7,
+      "sg_number": "SG2611300023",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2611300023",
+      "summary": "GermanZero e.V. <b>kritisiert</b> den Referentenentwurf zur Änderung des WindSeeG als unzureichend für einen beschleunigten Offshore-Ausbau. Der Verein <b>fordert die Umstellung auf zweiseitige Differenzverträge</b> (CfDs) als Standardinstrument, um Investitionssicherheit zu erhöhen und Kapitalkosten zu senken. Zudem wird die <b>gesetzliche Verankerung eines zweistufigen Speicherkonzepts</b> (Kaskadenspeicher) verlangt, um Netzengpässe zu reduzieren und den HGÜ-Ausbau zu optimieren. Die Organisation <b>lehnt finanzielle Gebotskomponenten</b> ab, da diese die Industriestrompreise verteuern und die europäische Lieferkette belasten. Abschließend werden <b>ökologische Nachhaltigkeitsvorgaben</b> für maritime Speichertechnologien zur Vermeidung von Mikroplastik gefordert.",
+      "register_description": "Der beschleunigte Ausbau der Windkraft soll über Genehmigungsfiktion, finanzielle Beteiligung von Kommunen, leichterer Nutzung öffentlicher Flächen und verbesserte Investitionsbedingungen vorangetrieben werden.",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument nimmt direkt Stellung zum Referentenentwurf des WindSeeG, welches unter die Themenfelder 'Erneuerbare Energien' und 'Stromerzeugung' der Unterabteilung IIIA fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R002123",
+      "org_name": "Daimler Truck  AG",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002123/89479",
+      "regulatory_project_title": "Fördermittelvergabe für Wasserstoffmobilität",
+      "sending_date": "2026-10-07",
+      "upload_date": "2026-11-30",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/9d/11/879190/Stellungnahme-Gutachten-SG2611300022.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2611300022",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2611300022",
+      "summary": "Die <b>Daimler Truck AG schlägt vor</b>, eine kommerzielle <b>LH2-Importroute</b> mit einer Kapazität von 200.000 Tonnen pro Jahr zwischen Deutschland und Japan aufzubauen. Das Unternehmen identifiziert ein <b>Marktversagen</b> im Verkehrssektor, da mangelnde Investitionssicherheit für Großprojekte entlang der Lieferkette besteht. Zur Lösung wird eine <b>Ergänzung des THG-Quotensystems</b> durch einen langfristigen Preisabsicherungsmechanismus gefordert. Zudem soll der Staat <b>Mengen- und Nachfragerisiken absichern</b>, um private Investitionen zu mobilisieren. Schließlich wird eine <b>gezielte Förderung</b> für das erste Importterminal in Hamburg sowie für LH2-Transportschiffe mit einem Budget von rund 1 Mrd. Euro empfohlen.",
+      "register_description": "Deutschland steht unmittelbar davor, die Klimaziele des Verkehrssektors zu verfehlen, indem wir die belegte Systemdienlichkeit von nachhaltigem Wasserstoff für eine effiziente Sektorenkopplung nicht nutzen. Daher sollten in Aussicht gestellte Fördermittel für Wasserstoffmobilität fortgeführt werden. Dazu gehört auch die Auflegung eines OPEX-Förderprogramms für Schwerlastmobilität für die Markteinführung von Brennstoffzellen-Lkw. ",
+      "recipients": [
+        "BMF",
+        "BMV",
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument adressiert den Aufbau einer Wasserstoff-Importinfrastruktur und die Markthochlauf-Problematik, was direkt in die Zuständigkeit der Unterabteilung IIIA (EU-Wasserstoffmarkt, Wasserstoff-Importe, Dekarbonisierung) fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R000594",
+      "org_name": "Bundesverband der Energie-Abnehmer e. V. (VEA)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000594/89468",
+      "regulatory_project_title": "allgemeine Empfehlungen zur Industrie- und Energiepolitik",
+      "sending_date": "2026-11-27",
+      "upload_date": "2026-11-30",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/33/db/878732/Stellungnahme-Gutachten-SG2611300015.pdf",
+      "pdf_pages": 4,
+      "sg_number": "SG2611300015",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2611300015",
+      "summary": "Ein breites Bündnis aus Wirtschafts- und Industrieverbänden <b>unterstützt das geplante Verteilnetzpaket</b> der Bundesregierung zur Beschleunigung der Energiewende. Die Verbände fordern eine <b>effizientere Netzauslastung</b> durch Digitalisierung und Echtzeitmonitoring, um den steigenden Strombedarf der Industrie zu decken. Zur Entlastung der Netze wird die <b>Priorisierung von Netzanschlüssen</b> sowie die Erleichterung von Eigenerzeugungsstrukturen vor dem Netzverknüpfungspunkt verlangt. Zudem wird eine <b>deutliche Beschleunigung der Genehmigungsverfahren</b> durch digitale One-Stop-Shops und vereinfachte Anzeigeverfahren für Netzausbaumaßnahmen angemahnt. Die Unterzeichner betonen, dass der <b>Netzausbau als kritischer Produktionsfaktor</b> für die Wettbewerbsfähigkeit des Industriestandorts Deutschland fungiert. Abschließend wird eine bundesweit einheitliche Transparenz über verfügbare Anschlusskapazitäten gefordert.",
+      "register_description": "Allgemeine Empfehlungen zur Energie- und Industriepolitik betreffend den Mittelstand",
+      "recipients": [
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument adressiert zentrale Aspekte der Stromversorgungssicherheit und Netzregulierung, die in den Zuständigkeitsbereich der Unterabteilung IIIA fallen.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R003890",
+      "org_name": "Landesverband Erneuerbare Energien Schleswig-Holstein e.V. ",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R003890/89453",
+      "regulatory_project_title": "Weiterentwicklung des Strommarktdesigns ",
+      "sending_date": "2026-11-18",
+      "upload_date": "2026-11-30",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/89/90/878696/Stellungnahme-Gutachten-SG2611300010.pdf",
+      "pdf_pages": 4,
+      "sg_number": "SG2611300010",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2611300010",
+      "summary": "Ein Zusammenschluss aus Landwirtschafts- und Erneuerbare-Energien-Verbänden <b>fordert eine Einigung</b> zum EEG 2027 und Netzpaket, die Investitionen in der Fläche auslöst und absichert. Die Verbände betonen, dass die <b>Versorgungssicherheit</b> durch dezentrale Erzeugung und Speicher gestärkt werden muss, statt durch regulatorische Unsicherheit ausgebremst zu werden. Als zentralen <b>Knotenlöser</b> schlagen sie den Netzverknüpfungspunkt als Schnittstelle vor, um unternehmerische Freiheit bei der Kombination verschiedener Erzeugungs- und Verbrauchstechnologien zu ermöglichen. Sie kritisieren, dass aktuelle Entwürfe keine ausreichende Abschätzung der Auswirkungen auf <b>Wachstum und Beschäftigung</b> enthalten. Zudem wird ein <b>Vertrauensschutz</b> für laufende Projekte sowie eine nahtlose Fortführung der Ausschreibungen ab 2027 angemahnt. Die Verbände unterstreichen die Notwendigkeit, Investitionen und Beschäftigung als primären Maßstab für die Gesetzgebung zu etablieren.",
+      "register_description": "Das Strommarktsystem muss an neue Anforderungen angepasst und zukunftssicher aufgestellt werden. Dazu braucht es eine Neuregelung des Strommarktes mit einem starken Fokus auf fluktuierenden, erneuerbaren Energieträgern bei Beibehaltung einer produktionsabhängigen Vergütung und mit starkem Fokus auf dem Erhalt der Akteursvielfalt. Die gleitende Marktprämie hat sich bewährt und muss weiterentwickelt werden. Die Dynamik beim Zubau muss erhalten bleiben, hierbei müssen die Spezifika unterschiedlicher Branchen und Marktsegmente berücksichtigt werden. Zudem muss eine Entschädigung bei Abregleungen von erneuerbaren Energien durchgehend gewährleistet sein, anderenfalls können Finanzierungsprobleme entstehen.",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENERGY_OTHER",
+          "label": "Energie (sonstige)"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument adressiert direkt die Weiterentwicklung des Strommarktdesigns, insbesondere durch Forderungen zur Ausgestaltung des EEG 2027 und des Netzpakets, welche zentrale Themen der Unterabteilung IIIA sind.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
     {
       "register_number": "R001169",
       "org_name": "Bundesverband Öffentlicher Banken Deutschlands e.V.",
@@ -27,6 +515,83 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument befasst sich ausschließlich mit der Bargeldversorgung und der Regulierung von Zahlungsmitteln im Finanzsektor. Es besteht kein inhaltlicher Bezug zu den Themenfeldern der Unterabteilung IIIA (Energiepolitik, Strommarkt, Klimaschutz).",
       "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R001242",
+      "org_name": "Verband Deutscher Verkehrsunternehmen (VDV)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001242/89473",
+      "regulatory_project_title": "Förderung des ÖPNV und Eisenbahnverkehrs im Bundeshaushalt 2027",
+      "sending_date": "2026-10-27",
+      "upload_date": "2026-11-30",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/8a/b7/878690/Stellungnahme-Gutachten-SG2611300012.pdf",
+      "pdf_pages": 3,
+      "sg_number": "SG2611300012",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2611300012",
+      "summary": "Der VDB, Die GÜTERBAHNEN, MOFAIR und der VDV <b>begrüßen die Inkraftsetzung der Förderrichtlinie</b> für die ERTMS-Ausrüstung von Bestandsfahrzeugen. Die Verbände <b>fordern eine langfristige Finanzierungsperspektive</b> über das Jahr 2030 hinaus, um die Planungssicherheit für mehrjährige Umrüstungsprojekte zu gewährleisten. Zur Vermeidung von Mittelabbrüchen wird eine <b>rollierende Fortschreibung der Fördermittel</b> vorgeschlagen, die sich am tatsächlichen Projektverlauf orientiert. Zudem wird die <b>Verankerung von Verpflichtungsermächtigungen bis 2037</b> im Bundeshaushalt als notwendig erachtet. Die Verbände betonen, dass nur durch eine verlässliche Förderkulisse die notwendige Transformation der Schienenfahrzeuge wirtschaftlich und zeitgerecht umgesetzt werden kann. Insgesamt werden für die Ausrüstung von circa 12.600 Fahrzeugen Ausgaben in Höhe von 5,5 Mrd. Euro bis 2037 veranschlagt.",
+      "register_description": "Die Initiative hat zum Ziel, dass im Bundeshaushalt 2027 sowie im Wirtschaftsplan des Sondervermögens Klima- und Transformationsfonds (KTF) 2027 die Förderprogramme und Investitionszuschüsse für den ÖPNV und Eisenbahnverkehr aufgestockt werden. ",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_OTHER",
+          "label": "Sonstige Interessenbereiche"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument behandelt ausschließlich verkehrspolitische Förderrichtlinien für die Schieneninfrastruktur und Fahrzeugtechnik (ERTMS/ETCS). Es besteht kein inhaltlicher Bezug zu den energiepolitischen Themenfeldern der Unterabteilung IIIA (Strommarkt, Erneuerbare Energien, Energiegesetzgebung).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R001811",
+      "org_name": "GIH Bundesverband e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001811/89440",
+      "regulatory_project_title": "Vereinfachung des Förderungsprozesses für Wärme- und Gebäudenetze (BEG EM)",
+      "sending_date": "2026-11-20",
+      "upload_date": "2026-11-30",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/78/e0/878624/Stellungnahme-Gutachten-SG2611300009.pdf",
+      "pdf_pages": 6,
+      "sg_number": "SG2611300009",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2611300009",
+      "summary": "Der GIH Bundesverband e.V. hat zu dem Regelungsvorhaben keine inhaltliche Stellungnahme eingereicht. Das vorliegende Dokument besteht ausschließlich aus einer nummerierten Gliederung ohne ausformulierte Argumente oder Forderungen. Eine inhaltliche Prüfung der Positionen ist daher nicht möglich. Die Thematik der Wärme- und Gebäudenetze fällt zudem nicht in den Zuständigkeitsbereich der Unterabteilung IIIA. Es liegen keine weiteren Informationen vor.",
+      "register_description": "Der GIH-Bundesverband hat Vereinfachungspotenziale identifiziert, die die Beschleunigung von Förderbescheiden, die Vereinfachung sowie die Bündelung von Anträgen bei der Antragsstellung für Wärme- und Gebäudenetze (BEG EM) ermöglichen. Damit soll dem hohen Verwaltungsaufwand und der zunehmenden Komplexität des Förderverfahrens entgegengewirkt werden. ",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        },
+        {
+          "code": "FOI_ENERGY_OTHER",
+          "label": "Energie (sonstige)"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument ist inhaltlich leer (kein Text vorhanden) und das Thema (Wärmenetze/BEG EM) ist gemäß der Themenliste der Unterabteilung IIIA explizit als nicht relevant eingestuft.",
+      "summary_quelle": "pdf_text",
+      "abweichung": true,
+      "abweichung_hinweis": "Das Dokument enthält keinen inhaltlichen Text, sondern lediglich eine nummerierte Gliederungsstruktur ohne ausformulierte Stellungnahme.",
+      "abweichung_thema": "Wärmenetzförderung BEG EM",
       "gemini_status": "filtered"
     },
     {
@@ -331,7 +896,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt die Beschleunigung des Verteilnetzausbaus, die Digitalisierung der Netze sowie Investitionssicherheit, was zentrale Themen der Unterabteilung IIIA (Stromnetz/Regulierung) sind.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000245",
@@ -35124,7 +35689,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument nimmt direkt Stellung zu den Kabinettsbeschlüssen zum EEG und zum Netzanschlusspaket, welche zentrale Themen der Unterabteilung IIIA (Erneuerbare Energien, Strommarktregulierung) betreffen.",
       "gemini_status": "cached",
-      "register_description": "Den Ausschreibungsmechanismus für die Kapazitätsreserve wirklich technologieoffen ausgestalten & bestehende, aber ungenutzte Kapazitäten, z.B. im Bioenergiebereich, priorisieren. Zeitnahe beihilferechtskonforme Reform des EEG-Fördermechanismus, um Planungssicherheit für den weiteren Erneuerbaren-Ausbau zu schaffen. Die Marktprämie ist ein bewährtes Förderinstrument. Aus Zeitgründen sollte auf unerprobte & theoretische Fördermodelle wie eine produktionsunabhängige Förderung der Investitionskosten zunächst verzichtet werden. Stattdessen sollte das bereits erprobte Instrument der Marktprämie durch einen produktionsabhängigen Claw-Back Mechanismus erweitert werden, wie die von der EU vorgesehenen CfD. Auswirkungen auf die Akteursvielfalt müssen konsequent mitbedacht & berücksichtigt werden",
+      "register_description": "Der LEE SH setzt sich für eine investitions- und finanzierungssichere Ausgestaltung des EEG 2027 ein. Gerade mit Blick auf die nötige beihilferechtliche Genehemigung sollten folgende Themenfelder für eine breite Akteursvielfalt und den weiteren erneuerbaren Ausbau angepasst werden: CfD, Referenzertragsmodell, Pachtbegrenzung, Biogasausschreibungen, Förderung von PV-Anlagen. Insbesondere für die KMU-geprägte Struktur in Schleswig-Holstein und die damit verbundene Wertschöpfung und Akzeptanz muss ein planungssicherer Rahmen für den Weg zur Klimaneutralität geschaffen werden. ",
       "summary_quelle": "pdf_text"
     },
     {
@@ -35159,7 +35724,7 @@
       "priority": 1,
       "gemini_relevanz": "Die Stellungnahme adressiert direkt die EEG-Novelle und das Netzpaket, welche zentrale Instrumente der nationalen Erneuerbare-Energien-Politik und Strommarktregulierung darstellen.",
       "gemini_status": "cached",
-      "register_description": "Den Ausschreibungsmechanismus für die Kapazitätsreserve wirklich technologieoffen ausgestalten & bestehende, aber ungenutzte Kapazitäten, z.B. im Bioenergiebereich, priorisieren. Zeitnahe beihilferechtskonforme Reform des EEG-Fördermechanismus, um Planungssicherheit für den weiteren Erneuerbaren-Ausbau zu schaffen. Die Marktprämie ist ein bewährtes Förderinstrument. Aus Zeitgründen sollte auf unerprobte & theoretische Fördermodelle wie eine produktionsunabhängige Förderung der Investitionskosten zunächst verzichtet werden. Stattdessen sollte das bereits erprobte Instrument der Marktprämie durch einen produktionsabhängigen Claw-Back Mechanismus erweitert werden, wie die von der EU vorgesehenen CfD. Auswirkungen auf die Akteursvielfalt müssen konsequent mitbedacht & berücksichtigt werden",
+      "register_description": "Der LEE SH setzt sich für eine investitions- und finanzierungssichere Ausgestaltung des EEG 2027 ein. Gerade mit Blick auf die nötige beihilferechtliche Genehemigung sollten folgende Themenfelder für eine breite Akteursvielfalt und den weiteren erneuerbaren Ausbau angepasst werden: CfD, Referenzertragsmodell, Pachtbegrenzung, Biogasausschreibungen, Förderung von PV-Anlagen. Insbesondere für die KMU-geprägte Struktur in Schleswig-Holstein und die damit verbundene Wertschöpfung und Akzeptanz muss ein planungssicherer Rahmen für den Weg zur Klimaneutralität geschaffen werden. ",
       "summary_quelle": "pdf_text"
     },
     {
@@ -36565,7 +37130,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert zentrale Themen der Unterabteilung IIIA, insbesondere Strommarktdesign, Netzentgelte, Industriestrompreise und die Struktur der Stromgebotszonen.",
       "gemini_status": "cached",
-      "register_description": "Der BDEW setzt sich für ein kosteneffizientes Strommarktdesign und wettbewerbsfähige Strompreise ein. Der BDEW fordert die Beibehaltung der einheitlichen deutschen Stromgebotszone und lehnt deren Aufteilung ab. Bei der Netzentgeltreform fordert der BDEW eine einfache und kostenreflexive Systematik mit einem Kapazitätspreis als zentralem Baustein. Einspeiseentgelte und volldynamische Arbeitspreise lehnt der BDEW ab und setzt sich stattdessen für zeitvariable Netzentgelte und netzdienliche Flexibilitätsanreize ein. Ein Industriestrompreis soll allenfalls zielgenau und variabel ausgestaltet werden. Zudem fordert der BDEW die Senkung der Stromsteuer für alle Verbrauchsgruppen auf das europäische Mindestmaß.",
+      "register_description": "Der BDEW setzt sich für ein kosteneffizientes Strommarktdesign und wettbewerbsfähige Strompreise ein. Er fordert die Beibehaltung der einheitlichen deutschen Stromgebotszone und lehnt deren Aufteilung ab. Der BDEW setzt sich für die Beibehaltung des Einheitspreissystems am Strommarkt ein und lehnt Eingriffe in die marktliche Preisbildung ab. Bei der Netzentgeltreform fordert er eine einfache, kostenreflexive Systematik mit einem Kapazitätspreis. Einspeiseentgelte und volldynamische Arbeitspreise lehnt er ab. Stattdessen befürwortet er zeitvariable Netzentgelte und netzdienliche Flexibilitätsanreize. Ein Industriestrompreis soll allenfalls zielgenau und variabel ausgestaltet werden. Der BDEW fordert zudem die Senkung der Stromsteuer für alle Verbrauchsgruppen auf das europäische Mindestmaß.",
       "summary_quelle": "pdf_text"
     },
     {
@@ -85902,7 +86467,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument nimmt detailliert Stellung zu zentralen Vorhaben der Unterabteilung IIIA, insbesondere zur EEG-Reform, zur Kraftwerksstrategie und zum Netzpaket.",
       "gemini_status": "cached",
-      "register_description": "Den Ausschreibungsmechanismus für die Kapazitätsreserve wirklich technologieoffen ausgestalten & bestehende, aber ungenutzte Kapazitäten, z.B. im Bioenergiebereich, priorisieren. Zeitnahe beihilferechtskonforme Reform des EEG-Fördermechanismus, um Planungssicherheit für den weiteren Erneuerbaren-Ausbau zu schaffen. Die Marktprämie ist ein bewährtes Förderinstrument. Aus Zeitgründen sollte auf unerprobte & theoretische Fördermodelle wie eine produktionsunabhängige Förderung der Investitionskosten zunächst verzichtet werden. Stattdessen sollte das bereits erprobte Instrument der Marktprämie durch einen produktionsabhängigen Claw-Back Mechanismus erweitert werden, wie die von der EU vorgesehenen CfD. Auswirkungen auf die Akteursvielfalt müssen konsequent mitbedacht & berücksichtigt werden",
+      "register_description": "Der LEE SH setzt sich für eine investitions- und finanzierungssichere Ausgestaltung des EEG 2027 ein. Gerade mit Blick auf die nötige beihilferechtliche Genehemigung sollten folgende Themenfelder für eine breite Akteursvielfalt und den weiteren erneuerbaren Ausbau angepasst werden: CfD, Referenzertragsmodell, Pachtbegrenzung, Biogasausschreibungen, Förderung von PV-Anlagen. Insbesondere für die KMU-geprägte Struktur in Schleswig-Holstein und die damit verbundene Wertschöpfung und Akzeptanz muss ein planungssicherer Rahmen für den Weg zur Klimaneutralität geschaffen werden. ",
       "summary_quelle": "pdf_text"
     },
     {
@@ -117316,6 +117881,6 @@
       "abweichung_thema": "Gesetzliche Regelung der Berufsbezeichnungen Gutachter und…"
     }
   ],
-  "gemini_filtered_out": 1356,
+  "gemini_filtered_out": 1360,
   "gemini_legacy_open": 0
 }
