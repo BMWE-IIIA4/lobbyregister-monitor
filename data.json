@@ -1,7 +1,270 @@
 {
-  "generated_at": "2026-12-01T18:13:15.959385+01:00",
-  "newly_added": 15,
+  "generated_at": "2026-12-02T23:35:39.860975+01:00",
+  "newly_added": 9,
   "statements": [
+    {
+      "register_number": "R003753",
+      "org_name": "ClientEarth gGmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R003753/87700",
+      "regulatory_project_title": "COP31: Umsetzung der rechtlichen Verpflichtung von Staaten zur Beschleunigung der Anpassung an den Klimawandel",
+      "sending_date": "2026-11-10",
+      "upload_date": "2026-12-02",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/41/05/880093/Stellungnahme-Gutachten-SG2612020028.pdf",
+      "pdf_pages": 12,
+      "sg_number": "SG2612020028",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612020028",
+      "summary": "Die Organisation ClientEarth gGmbH <b>fordert</b> Staaten dazu auf, die <b>Klimaanpassung</b> als verbindliche rechtliche Verpflichtung anzuerkennen und umzusetzen. Sie argumentiert, dass internationale Abkommen und Menschenrechte Regierungen dazu verpflichten, ihre Bevölkerung vor absehbaren Klimafolgen zu schützen. Dabei wird eine <b>rechtebasierte Anpassungsstrategie</b> verlangt, die besonders gefährdete Gemeinschaften einbezieht. Zudem wird eine <b>Skalierung der Klimafinanzierung</b> angemahnt, um Entwicklungsländern die notwendigen Anpassungsmaßnahmen zu ermöglichen. Die Organisation kritisiert das Fehlen umfassender nationaler Anpassungsrahmen und fordert eine stärkere <b>Rechenschaftspflicht</b> durch rechtliche Mechanismen. Abschließend wird betont, dass Anpassung kein optionales Ziel, sondern eine <b>ökonomische Notwendigkeit</b> und ein rechtliches Gebot ist.",
+      "register_description": "Wir halten die Staaten dazu an, die Anpassung an den Klimawandel als ihre rechtliche Verpflichtung anzuerkennen und unverzüglich zu handeln, und dabei die Bedürfnisse der am stärksten betroffenen Gemeinschaften zu berücksichtigen. Zudem soll sichergestellt werden, dass diese Gemeinschaften Zugang zu Finanzmitteln und Förderfonds erhalten, um entsprechende Anpassungsmaßnahmen wirksam umsetzen zu können.",
+      "recipients": [
+        "BMUKN",
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument adressiert die Klimapolitik und internationale Verpflichtungen zur Klimaanpassung, was unter die Themenfelder Klimaschutz und EU-Klimapolitik der Unterabteilung IIIA fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R003753",
+      "org_name": "ClientEarth gGmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R003753/87700",
+      "regulatory_project_title": "COP31: Für eine nachhaltige und gerechte Energiewende",
+      "sending_date": "2026-11-10",
+      "upload_date": "2026-12-02",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/02/4e/880091/Stellungnahme-Gutachten-SG2612020027.pdf",
+      "pdf_pages": 14,
+      "sg_number": "SG2612020027",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612020027",
+      "summary": "Die <b>ClientEarth gGmbH fordert</b> im Hinblick auf die COP31 ein <b>gesetzliches Verbot neuer Projekte zur Förderung fossiler Brennstoffe</b>. Das Unternehmen argumentiert, dass der Übergang zu einem <b>erneuerbaren, elektrifizierten Energiesystem</b> die einzige Möglichkeit zur Sicherung der Energieversorgung und zur Einhaltung der Klimaziele darstellt. Bestehende fossile Infrastrukturen sollen schrittweise stillgelegt und durch <b>Energieeffizienzmaßnahmen</b> sowie den Ausbau dezentraler Erzeugung ergänzt werden. Zudem betont die Organisation die Notwendigkeit, <b>Umweltrechte und öffentliche Beteiligung</b> rechtlich zu stärken, um die Akzeptanz und Wirksamkeit der Transformation zu erhöhen. Die <b>Klimaklagen</b> gegen Unternehmen und Staaten werden als notwendiges Instrument zur Durchsetzung internationaler Verpflichtungen hervorgehoben. Abschließend wird ein <b>Planeten-Grenzansatz</b> gefordert, um soziale Gerechtigkeit und ökologische Nachhaltigkeit während des Transformationsprozesses zu gewährleisten.",
+      "register_description": "Wir rufen die Staaten dazu auf, sich zu verpflichten, keine neuen Projekte zur Förderung fossiler Brennstoffe zu genehmigen und dieses Verbot gesetzlich zu verankern. Gleichzeitig soll sichergestellt werden, dass der Übergang weg von fossilen Energieträgern hin zu einem elektrifizierten Energiesystem auf erneuerbaren Energien basiert sowie nachhaltig und sozial gerecht gestaltet wird.",
+      "recipients": [
+        "BMUKN",
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_FOSSILE",
+          "label": "Fossile Energie"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument adressiert die EU-Klimapolitik, die Dekarbonisierung der Energieerzeugung und den Ausstieg aus fossilen Brennstoffen, was zentrale Themen der Unterabteilung IIIA sind.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R002168",
+      "org_name": "Bundesverband Erneuerbare Energie e.V. (BEE)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002168/89621",
+      "regulatory_project_title": "Verteilnetzpaket ",
+      "sending_date": "2026-11-16",
+      "upload_date": "2026-12-02",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/7a/e0/879938/Stellungnahme-Gutachten-SG2612020025.pdf",
+      "pdf_pages": 6,
+      "sg_number": "SG2612020025",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612020025",
+      "summary": "Der Bundesverband Erneuerbare Energie <b>empfiehlt</b> zur Umsetzung des Verteilnetzpakets das NOXVA-Prinzip, um die Netze durch <b>Netzoptimierung</b>, Digitalisierung und Flexibilisierung effizienter zu nutzen. Der Verband fordert eine <b>verbindliche Spitzenkappung</b> sowie die Schaffung einer zentralen <b>Datenplattform für Netzplanung</b>. Zur besseren Auslastung sollen <b>flexible Netzanschlussvereinbarungen</b> verpflichtend angeboten und das <b>Freileitungsmonitoring</b> vorgeschrieben werden. Zudem plädiert der Verband für die <b>Ausschreibung netzdienlicher Batteriespeicher</b> und eine Vereinfachung des Redispatch-Prozesses. Abschließend wird eine <b>Beschleunigung der Netzanschlussverfahren</b> durch verbindliche Fristen sowie die Einführung eines Bonus-Malus-Systems für Netzbetreiber gefordert.",
+      "register_description": "Das Verteilnetzpaket ist ein geplantes Gesetzespaket, das den Ausbau, die Modernisierung, Digitalisierung und Finanzierung der Stromverteilnetze anregen soll. Der Koalitionsauschuss hat im Juli 2026 das Gesetzespaket angekündigt. Neben der Beschleunigung des Ausbaus ist das Ziel u.a., bestehende Netze durch u.a. Digitalisierung und Optimierung besser auszulasten und die Möglichkeit zu klarer Stichtagsregelungen zu schaffen.",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument adressiert direkt das Verteilnetzpaket und dessen Zielsetzung zur Beschleunigung des Ausbaus, der Digitalisierung und der effizienteren Nutzung von Stromverteilnetzen, was in den Zuständigkeitsbereich der Unterabteilung IIIA fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R000335",
+      "org_name": "Arbeitsgemeinschaft Deutscher Waldbesitzerverbände (AGDW) e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000335/89585",
+      "regulatory_project_title": "Änderung der EEG-Novelle 2027",
+      "sending_date": "2026-11-18",
+      "upload_date": "2026-12-02",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/00/0b/879690/Stellungnahme-Gutachten-SG2612020002.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612020002",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612020002",
+      "summary": "Die AGDW – Die Waldeigentümer e.V. und die Familienbetriebe Land und Forst e.V. <b>lehnen den geplanten Pachtdeckel</b> in der EEG-Novelle 2027 ab. Die Organisationen warnen, dass eine solche Regelung die <b>Bereitschaft zur Flächenbereitstellung</b> für den Windenergieausbau gefährdet. Sie argumentieren, dass der Wettbewerb in Ausschreibungen bereits für eine <b>Kalkulation der Nutzungsentgelte</b> sorgt und zweiseitige Differenzverträge eine Überförderung verhindern. Ein pauschaler Deckel würde zudem den <b>administrativen Aufwand</b> erhöhen, statt das Gesetz zu vereinfachen. Die Verbände betonen, dass die Akzeptanz vor Ort durch einen <b>fairen Ausgleich</b> zwischen Stadt und Land gesichert werden muss. Sie fordern die Politik auf, den Pachtdeckel aus dem Gesetzesvorhaben zu streichen, um den notwendigen Ausbau der Windenergie nicht zu behindern.",
+      "register_description": "Pachtdeckel streichen, Belastungen der Eigentümer angemessen vergüten, unangemessene Sanktionen abwenden, bestehende Verträge und sensible Daten schützen",
+      "recipients": [
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument adressiert direkt die EEG-Novelle 2027 und die darin diskutierte Einführung eines Pachtdeckels für Windenergieanlagen, was unter die Themenfelder 'Erneuerbare Energien (national)' und 'EEG-Finanzierung' fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R000335",
+      "org_name": "Arbeitsgemeinschaft Deutscher Waldbesitzerverbände (AGDW) e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000335/89585",
+      "regulatory_project_title": "Änderung der EEG-Novelle 2027",
+      "sending_date": "2026-11-18",
+      "upload_date": "2026-12-02",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/43/e0/879688/Stellungnahme-Gutachten-SG2612020001.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612020001",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612020001",
+      "summary": "Die AGDW und die Familienbetriebe Land und Forst <b>lehnen den geplanten Pachtdeckel</b> in § 36d EEG-E entschieden ab. Die Organisationen argumentieren, dass der <b>Wettbewerb</b> bereits zu sinkenden Pachtpreisen geführt habe und ein staatlicher Eingriff daher nicht notwendig sei. Zudem wird die <b>verfassungsrechtliche Haltbarkeit</b> des Vorhabens bezweifelt, da dieser unverhältnismäßig in die Eigentums- und Vertragsfreiheit eingreife. Die Verfasser kritisieren den Deckel als <b>staatliche Feinsteuerung</b>, die dem Grundsatz der Sozialen Marktwirtschaft widerspreche. Es wird vor negativen Auswirkungen auf die Investitionsbereitschaft im ländlichen Raum gewarnt. Die Organisationen <b>fordern die Streichung</b> des Pachtdeckels im Rahmen der parlamentarischen Beratungen.",
+      "register_description": "Pachtdeckel streichen, Belastungen der Eigentümer angemessen vergüten, unangemessene Sanktionen abwenden, bestehende Verträge und sensible Daten schützen",
+      "recipients": [
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument adressiert direkt die EEG-Novelle und die darin enthaltene Regelung zum Pachtdeckel für Windenergieanlagen, was unter die Themenfelder 'Erneuerbare Energien (national)' und 'EEG-Finanzierung' fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R001623",
+      "org_name": "Bundesverband der Deutschen Sicherheits- und Verteidigungsindustrie e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001623/89628",
+      "regulatory_project_title": "Versorgungs- und Lieferkettenresilienz bei Rüstungsvorhaben im Sinne einer Resilienzwirtschaft",
+      "sending_date": "2026-11-11",
+      "upload_date": "2026-12-02",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/65/b5/879992/Stellungnahme-Gutachten-SG2612020030.pdf",
+      "pdf_pages": 3,
+      "sg_number": "SG2612020030",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612020030",
+      "summary": "Der Bundesverband der Deutschen Sicherheits- und Verteidigungsindustrie <b>unterstützt</b> die Einführung von <b>Contracts for Difference (CfDs)</b> zur Sicherung der Versorgung mit kritischen Rohstoffen. Die Organisation argumentiert, dass staatlich abgesicherte Preisniveaus notwendig sind, um <b>Investitionen</b> in strategische Projekte trotz verzerrter Marktbedingungen zu ermöglichen. Sie <b>fordert</b> die Bereitstellung von Haushaltsmitteln und Verpflichtungsermächtigungen im <b>Bundeshaushalt 2027</b>. Die vorgeschlagenen CfDs sollen als <b>zweiseitige Auszahlungsmechanismen</b> ausgestaltet sein, um sowohl Preisrisiken abzusichern als auch Rückflüsse an den Bund bei hohen Marktpreisen zu ermöglichen. Ziel ist es, die <b>Abhängigkeiten</b> von dominanten Anbietern zu verringern und die industrielle Wertschöpfung in Deutschland langfristig zu stabilisieren. Die Maßnahme wird als gezielte Risikoteilung zwischen Staat und Industrie verstanden, um volkswirtschaftliche Folgekosten durch Lieferausfälle zu begrenzen.",
+      "register_description": "Steigerung der Versorgungssicherheit und Lieferkettenresilienz für Auftraggeber und Auftragnehmer bei militärischen Beschaffungsvorhaben sowie eine Beschleunigung der Bearbeitungszeit von rüstungs-relevanten Prüf- und Genehmigungsverfahren. Die hierfür relevanten Gesetze und Verordnungen sollen auf entsprechenden Überarbeitungsbedarf überprüft werden: Bundesimmissionsschutzgesetz, Sicherstellungs- und Vorsorgegesetze, u.a. Wirtschaftssicherstellungsverordnung, Sicherheitsüberprüfungsgesetz, Kriegswaffenkontrollgesetz, Bundeshaushaltsgesetz, Bundeshaushaltsordnung, Sustainable Finance Disclosure Regulation (2019/2088), EU REACH-Verordnung (1907/2006), EU POP-Verordnung (2019/1021).",
+      "recipients": [
+        "BMF",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument befasst sich mit der Rohstoffpolitik und der industriellen Beschaffung kritischer Rohstoffe mittels CfDs. Dies fällt nicht unter die Zuständigkeit der Unterabteilung IIIA des BMWK, die sich auf Energiepolitik, Strommarkt und Klimaschutz konzentriert.",
+      "summary_quelle": "pdf_text",
+      "abweichung": true,
+      "abweichung_hinweis": "Das Dokument behandelt die staatliche Absicherung von Rohstoffpreisen durch Contracts for Difference, während das zugeordnete Regelungsvorhaben die Resilienz von Rüstungsvorhaben und Genehmigungsverfahren fokussiert.",
+      "abweichung_thema": "Rohstoffversorgung durch CfDs",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R000881",
+      "org_name": "VID - Verband Insolvenzverwalter und Sachwalter Deutschlands ",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000881/89617",
+      "regulatory_project_title": "Stärkung der Geldwäscheprävention",
+      "sending_date": "2026-11-19",
+      "upload_date": "2026-12-02",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/00/2a/879926/Stellungnahme-Gutachten-SG2612020023.pdf",
+      "pdf_pages": 24,
+      "sg_number": "SG2612020023",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612020023",
+      "summary": "Der <b>VID</b> <b>unterstützt</b> die Ziele des Gesetzentwurfs, <b>kritisiert</b> jedoch die fehlende Berücksichtigung insolvenzrechtlicher Besonderheiten. Der Verband <b>lehnt</b> eine <b>Verpflichteteneigenschaft</b> für Insolvenzverwalter ab, da diese ein gerichtlich bestelltes Amt ausüben. Zudem <b>bezweifelt</b> der VID die Einordnung des Insolvenzverwalters als <b>wirtschaftlicher Eigentümer</b> und fordert stattdessen eine automatische Mitteilung der Verfahrenseröffnung an das Transparenzregister. Er <b>beantragt</b> zudem einen <b>direkten Zugriff</b> auf das inländische Kontenabrufverfahren zur Identifikation massezugehöriger Vermögenswerte. Schließlich warnt der Verband vor einer Inaktivierung der Schuldnerin im Transparenzregister, da dies die Betriebsfortführung und Verwertung blockieren würde.",
+      "register_description": "Der VID unterstützt die Ziele des Entwurfs. Aus insolvenzrechtlicher Sicht besteht jedoch an zahlreichen Stellen dringender Nachbesserungsbedarf, die der VID aufzeigt.",
+      "recipients": [
+        "BMF"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument befasst sich ausschließlich mit insolvenzrechtlichen Fragestellungen im Kontext der Geldwäscheprävention. Es gibt keinen inhaltlichen Bezug zu den Themenfeldern der Unterabteilung IIIA (Energiepolitik, Strommarkt, Erneuerbare Energien etc.).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R000881",
+      "org_name": "VID - Verband Insolvenzverwalter und Sachwalter Deutschlands ",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000881/89617",
+      "regulatory_project_title": "Novellierung des Investitionsprüfungsrechts ",
+      "sending_date": "2026-11-12",
+      "upload_date": "2026-12-02",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/04/0b/879928/Stellungnahme-Gutachten-SG2612020021.pdf",
+      "pdf_pages": 7,
+      "sg_number": "SG2612020021",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612020021",
+      "summary": "Der <b>Verband Insolvenzverwalter und Sachwalter Deutschlands</b> <b>begrüßt die Konsolidierung</b> des Investitionsprüfungsrechts, <b>fordert</b> jedoch spezifische Anpassungen für Insolvenz- und Restrukturierungsverfahren. Aufgrund des hohen Zeitdrucks bei Unternehmensveräußerungen in der Krise wird ein <b>beschleunigtes Prüfverfahren</b> mit festen Fristen von 15 bzw. 45 Tagen vorgeschlagen. Zudem soll eine <b>wirksame Genehmigungsfiktion</b> bei Fristablauf sicherstellen, dass Sanierungen nicht durch Verzögerungen scheitern. Der Verband verlangt ein <b>eigenes Antragsrecht</b> für Insolvenzverwalter sowie eine klare <b>Beteiligtenstellung</b> im Prüfprozess. Weiterhin wird eine <b>Befreiung vom Vollzugsverbot</b> nach dem Vorbild des Kartellrechts angeregt, um schweren Schaden von Unternehmen und Gläubigern abzuwenden. Schließlich fordert der Verband Klarstellungen zum Erwerbsbegriff beim Asset Deal und bei Gläubigerrechten, um Rechtsunsicherheiten in Insolvenzverfahren zu vermeiden.",
+      "register_description": "Der VID begrüßt die geplante Bündelung und Beschleunigung des Investitionsprüfungsrechts, jedoch müssen die besonderen zeitlichen Anforderungen von Insolvenz- und Restrukturierungsverfahren berücksichtigt werden. Er schlägt dazu u.a. ein beschleunigtes Prüfverfahren, verlässliche Fristen und eine wirksame Genehmigungsfiktion bei Fristablauf, deren Eintritt gegen Verzögerungen abgesichert ist, ein eigenes Antragsrecht und die Beteiligung des Insolvenzverwalters bzw. des eigenverwaltenden Schuldners von Beginn an, klare Regeln für den Erwerb von Betriebsteilen und für Sanierungen über Insolvenz- oder Restrukturierungspläne vor. Sicherheitsrelevante Erwerbe müssen ferner wirksam geprüft werden und zugleich muss das Verfahren Entscheidungen ermöglichen, solange eine Sanierung noch möglich ist.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument befasst sich mit dem Investitionsprüfungsrecht (Außenwirtschaftsrecht), welches nicht zu den in der Unterabteilung IIIA (BMWE) gelisteten Themenfeldern (Energiepolitik, Strommarkt, Erneuerbare Energien, Klimaschutz) gehört.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R001338",
+      "org_name": "Verband der Immobilienverwalter Deutschland e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001338/89596",
+      "regulatory_project_title": "Praxistaugliche und GdWE-gerechte Ausgestaltung des Gebäudemodernisierungsgesetzes",
+      "sending_date": "2026-11-30",
+      "upload_date": "2026-12-02",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/44/a3/879783/Stellungnahme-Gutachten-SG2612020011.pdf",
+      "pdf_pages": 7,
+      "sg_number": "SG2612020011",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612020011",
+      "summary": "Der Verband der Immobilienverwalter Deutschland e.V. <b>unterstützt</b> das Ziel, Elementarschutz zum Regelfall der Wohngebäudeversicherung zu machen, fordert jedoch eine <b>praxistaugliche Ausgestaltung</b> für Gemeinschaften der Wohnungseigentümer. Der Verband warnt vor <b>zusätzlichen Haftungsrisiken</b> für Verwaltungen und verlangt eine klare Abgrenzung zur versicherungsfachlichen Beratung. Zudem werden <b>längere Angebotsfristen</b> für die Bestandsumstellung sowie eine <b>standardisierte, digitale Abwicklung</b> gefordert, um den administrativen Aufwand zu begrenzen. Die Organisation kritisiert die hohen Selbstbehalte der geplanten Mindestdeckung und fordert eine <b>konkrete Ausgestaltung der staatlichen Rückversicherung</b>. Abschließend wird betont, dass die <b>Umlagefähigkeit</b> der Versicherungskosten erhalten bleiben muss und eine Evaluation der Praxisfolgen zwingend erforderlich ist.",
+      "register_description": "Der VDIV Deutschland setzt sich für eine rechtssichere und praxistaugliche Ausgestaltung des Gebäudemodernisierungsgesetzes für Gemeinschaften der Wohnungseigentümer und Immobilienverwaltungen ein. Gefordert werden insbesondere klare Zuständigkeiten, standardisierte digitale Nachweise, realistische Übergangs- und Umsetzungsfristen sowie verlässliche Rahmenbedingungen für Beschlussfassung, Finanzierung und Umsetzung energetischer Maßnahmen in Gemeinschaften der Wohnungseigentümer.",
+      "recipients": [
+        "BMJV",
+        "BMF"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument befasst sich ausschließlich mit der Elementarschadenversicherung für Wohngebäude und weist keinen inhaltlichen Bezug zu den Themenfeldern der Unterabteilung IIIA (Energiepolitik, Strommarkt, Erneuerbare Energien) auf.",
+      "summary_quelle": "pdf_text",
+      "abweichung": true,
+      "abweichung_hinweis": "Das Dokument behandelt die Einführung einer Elementarschadenversicherung für Wohngebäude und nicht das Gebäudemodernisierungsgesetz.",
+      "abweichung_thema": "Elementarschadenversicherung Wohngebäude",
+      "gemini_status": "filtered"
+    },
     {
       "register_number": "R001058",
       "org_name": "EWE AG",
@@ -42,7 +305,7 @@
       "abweichung": true,
       "abweichung_hinweis": "Das Dokument behandelt: Förderung des Wasserstoffhochlaufs und systemdienliche Elektrolyse",
       "abweichung_thema": "Förderung systemdienlicher Elektrolyse",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001058",
@@ -77,7 +340,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt die Beschleunigung von Planungs- und Genehmigungsverfahren für den Stromnetzausbau, was ein zentrales Thema der Unterabteilung IIIA (Versorgungssicherheit Strom/Stromnetzregulierung) darstellt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R004266",
@@ -116,7 +379,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt die Novellierung des KWKG und die damit verbundene Investitionssicherheit für KWK-Anlagen, was in den Zuständigkeitsbereich der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R004266",
@@ -155,7 +418,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert spezifische Regelungen für KWK-Anlagen im Rahmen des Gebäudemodernisierungsgesetzes, was direkt die Schnittstelle zwischen Gebäudeenergieeffizienz und Stromerzeugung/KWK-Förderung betrifft.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002954",
@@ -191,7 +454,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt die Auswirkungen des EU Industrial Accelerator Acts auf die Wettbewerbsfähigkeit öffentlicher Energieunternehmen im Bereich Netzinfrastruktur und Batteriespeicher, was direkt die EU-Energiepolitik und Strommarktregulierung betrifft.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000888",
@@ -234,7 +497,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt die Funktionsweise des Strommarktes, das Merit-Order-Prinzip und die Ablehnung von Markteingriffen, was direkt die Themenfelder Strommarktdesign und EU-Energiepolitik der Unterabteilung IIIA betrifft.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000611",
@@ -352,7 +615,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert zentrale Aspekte der Strommarktregulierung, des Netzausbaus und der Rahmenbedingungen für Erneuerbare Energien, welche direkt in den Zuständigkeitsbereich der Unterabteilung IIIA fallen.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002020",
@@ -383,7 +646,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument nimmt direkt Stellung zum Referentenentwurf des WindSeeG, welches unter die Themenfelder 'Erneuerbare Energien' und 'Stromerzeugung' der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002123",
@@ -417,7 +680,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert den Aufbau einer Wasserstoff-Importinfrastruktur und die Markthochlauf-Problematik, was direkt in die Zuständigkeit der Unterabteilung IIIA (EU-Wasserstoffmarkt, Wasserstoff-Importe, Dekarbonisierung) fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000594",
@@ -453,7 +716,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert zentrale Aspekte der Stromversorgungssicherheit und Netzregulierung, die in den Zuständigkeitsbereich der Unterabteilung IIIA fallen.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R003890",
@@ -488,7 +751,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt die Weiterentwicklung des Strommarktdesigns, insbesondere durch Forderungen zur Ausgestaltung des EEG 2027 und des Netzpakets, welche zentrale Themen der Unterabteilung IIIA sind.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001169",
@@ -117881,6 +118144,6 @@
       "abweichung_thema": "Gesetzliche Regelung der Berufsbezeichnungen Gutachter und…"
     }
   ],
-  "gemini_filtered_out": 1360,
+  "gemini_filtered_out": 1364,
   "gemini_legacy_open": 0
 }

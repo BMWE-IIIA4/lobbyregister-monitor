@@ -1,6 +1,19 @@
 {
   "runs": [
     {
+      "timestamp": "2026-12-02T23:37:04.295228+01:00",
+      "run_number": "285",
+      "run_url": "https://github.com/BMWE-IIIA4/lobbyregister-monitor/actions/runs/46986345220",
+      "trigger": "Automatisch (täglich)",
+      "email_sent": false,
+      "metrics": {
+        "total_entries": 2280,
+        "new_entries": 9,
+        "pending_ai": 0,
+        "filtered_out": 1364
+      }
+    },
+    {
       "timestamp": "2026-12-01T18:18:26.236463+01:00",
       "run_number": "284",
       "run_url": "https://github.com/BMWE-IIIA4/lobbyregister-monitor/actions/runs/46700370505",
@@ -635,19 +648,6 @@
         "new_entries": 12,
         "pending_ai": 0,
         "filtered_out": 1117
-      }
-    },
-    {
-      "timestamp": "2026-10-13T09:38:21.897193+02:00",
-      "run_number": "235",
-      "run_url": "https://github.com/BMWE-IIIA4/lobbyregister-monitor/actions/runs/38363512954",
-      "trigger": "Automatisch (täglich)",
-      "email_sent": false,
-      "metrics": {
-        "total_entries": 2074,
-        "new_entries": 17,
-        "pending_ai": 0,
-        "filtered_out": 1113
       }
     }
   ]
