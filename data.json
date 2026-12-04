@@ -1,7 +1,276 @@
 {
-  "generated_at": "2026-12-02T23:35:39.860975+01:00",
-  "newly_added": 9,
+  "generated_at": "2026-12-04T02:54:45.412738+01:00",
+  "newly_added": 13,
   "statements": [
+    {
+      "register_number": "R001458",
+      "org_name": "Bundesverband deutscher Banken e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001458/89725",
+      "regulatory_project_title": "Überarbeitung des Europäischen Emissionshandelssystems (EU ETS 1 und EU ETS 2)",
+      "sending_date": "2026-12-02",
+      "upload_date": "2026-12-03",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/c1/d5/880950/Stellungnahme-Gutachten-SG2612030038.pdf",
+      "pdf_pages": 3,
+      "sg_number": "SG2612030038",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612030038",
+      "summary": "Der Bundesverband deutscher Banken <b>unterstützt das EU-Emissionshandelssystem</b> als zentrales marktbasiertes Instrument zur Erreichung der europäischen Klimaziele. Der Verband fordert einen <b>stabilen und planbaren regulatorischen Rahmen</b>, um bereits getätigte Transformationsinvestitionen von Unternehmen nicht durch kurzfristige Anpassungen zu entwerten. Zudem wird die <b>Sicherstellung eines liquiden Sekundärmarktes</b> ohne zusätzliche Handelsbeschränkungen oder Transaktionsgebühren als prioritär eingestuft. Hinsichtlich der Nutzung internationaler Emissionsgutschriften befürwortet der Verband eine <b>begrenzte und ergänzende Integration</b> unter strengen EU-Qualitätskriterien. Abschließend betont der Verband, dass der CO2-Preismechanismus langfristig verlässlich bleiben muss, um <b>Anreize für zukünftige Investitionen</b> in klimaneutrale Technologien zu erhalten.",
+      "register_description": "Überarbeitung des europäischen Emissionshandelssystems (EU ETS 1 und EU ETS 2) mit dem Ziel, die Wirksamkeit und Verlässlichkeit der CO2-Bepreisung langfristig sicherzustellen. Der Bankenverband setzt sich für einen stabilen und planbaren regulatorischen Rahmen ein, der bereits getätigte Transformationsinvestitionen berücksichtigt und Anreize für zukünftige Investitionen erhält. Weitere Anliegen sind die Sicherstellung eines liquiden Sekundärmarktes ohne zusätzliche Handelsbeschränkungen sowie die begrenzte und ergänzende Nutzung hochwertiger internationaler Emissionsgutschriften.",
+      "recipients": [
+        "BMUKN",
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument adressiert die EU-Klimapolitik und die Ausgestaltung des EU-Emissionshandels, welche direkt unter die Themenfelder der Unterabteilung IIIA (EU-Klimapolitik/Fit for 55) fallen.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R001242",
+      "org_name": "Verband Deutscher Verkehrsunternehmen (VDV)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001242/89712",
+      "regulatory_project_title": "Förderung und Umsetzung des autonomen Fahrens im ÖPNV",
+      "sending_date": "2026-12-02",
+      "upload_date": "2026-12-03",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/22/81/880822/Stellungnahme-Gutachten-SG2612030018.pdf",
+      "pdf_pages": 4,
+      "sg_number": "SG2612030018",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612030018",
+      "summary": "Der <b>Verband Deutscher Verkehrsunternehmen</b> <b>begrüßt</b> den strukturierten <b>Markthochlauf autonomer Mobilitätsangebote</b> im öffentlichen Verkehr. Er fordert die <b>Harmonisierung von Genehmigungsverfahren</b> sowie die Bündelung von Zuständigkeiten, um Planungssicherheit zu schaffen. Zur Beschleunigung der Erprobung schlägt der Verband eine <b>technische Musterprüfung</b> für Fahrzeugflotten vor. Zudem wird eine <b>Anschubfinanzierung</b> für Modellregionen sowie die gezielte Förderung europäischer Technologielösungen angemahnt. Der Verband betont, dass autonome Angebote den bestehenden ÖPNV ergänzen und <b>regionale Wertschöpfung</b> sichern sollen. Abschließend wird die Notwendigkeit unterstrichen, <b>offene Schnittstellen</b> und Standards für eine herstellerneutrale Skalierung zu etablieren.",
+      "register_description": "Die Initiative verfolgt das Ziel, dass das autonome Fahren im ÖPNV stärker gefördert wird und in die flächendeckende Umsetzung kommt.",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument behandelt die Integration autonomer Fahrzeuge in den ÖPNV, was Aspekte der Sektorkopplung und der effizienten Nutzung von Energieinfrastruktur im Verkehrssektor berührt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R002450",
+      "org_name": "Mainova AG",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002450/89708",
+      "regulatory_project_title": "Industrial Accelerator Act (IAA)",
+      "sending_date": "2026-12-01",
+      "upload_date": "2026-12-03",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/1e/be/880783/Stellungnahme-Gutachten-SG2612030017.pdf",
+      "pdf_pages": 4,
+      "sg_number": "SG2612030017",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612030017",
+      "summary": "Die Mainova AG <b>warnt vor Wettbewerbsverzerrungen</b> durch den Industrial Accelerator Act (IAA), da die geplanten Beschaffungsvorgaben öffentliche Unternehmen gegenüber privaten Wettbewerbern benachteiligen. Das Unternehmen <b>fordert eine Ausnahme</b> für die Energieversorgung von den Resilienz- und Herkunftsanforderungen, um Kostensteigerungen und Projektverzögerungen zu vermeiden. Insbesondere bei <b>Batterie-Energiespeichersystemen</b> werden durch die EU-Präferenzkriterien massive Kostensteigerungen von über einem Drittel befürchtet. Zudem wird eine <b>Ausweitung der Anforderungen</b> auf Stromnetztechnologien abgelehnt, da dies den Lieferantenkreis weiter verengen würde. Positiv bewertet werden die bereits erreichten Ausnahmen für Energieinfrastruktur von bestimmten Grundstoffanforderungen. Sollten keine generellen Ausnahmen erfolgen, wird eine deutliche Absenkung der Kostenobergrenzen für öffentliche Auftraggeber verlangt.",
+      "register_description": "Was Europas Wettbewerbsfähigkeit mit dem Industrial Accelerator Act (IAA) stärken soll, könnte am Ende die kommunale Daseinsvorsorge schwächen. Die Regelungen des IAA - mit europäischen Beschaffungsvorgaben - sollen ausschließlich für öffentliche Unternehmen gelten. Komplexere Vergabeverfahren, weniger Bieter, mehr Rechtsrisiken – all das gefährdet Tempo und Wirtschaftlichkeit des Netzausbaus und führt zu Wettbewerbsverzerrungen zwischen kommunalen und privaten Energieversorgern. Gleichzeitig können die Regelungen Beschaffung und Energiewende erheblich verteuern. Die Folge: Europäische Industriepolitik auf Kosten der Kommunen. Wir fordern daher substanzielle Anpassungen des IAA unter Berücksichtigung der noch folgenden europäische Vergaberechtsnovelle. ",
+      "recipients": [
+        "BKAmt",
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_DOMESTIC_MARKET",
+          "label": "EU-Binnenmarkt"
+        },
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument betrifft die EU-Gesetzgebung und deren Auswirkungen auf die Wettbewerbsfähigkeit und Investitionsfähigkeit öffentlicher Energieversorger im Bereich Netzinfrastruktur und Batteriespeicher.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R000611",
+      "org_name": "Stadtwerke München GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000611/89702",
+      "regulatory_project_title": "Entwurf eines Gesetzes zur Fortentwicklung des  Verwaltungsverfahrensgesetzes und zur Änderung weiterer Vorschriften",
+      "sending_date": "2026-12-01",
+      "upload_date": "2026-12-03",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/25/0f/880709/Stellungnahme-Gutachten-SG2612030015.pdf",
+      "pdf_pages": 7,
+      "sg_number": "SG2612030015",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612030015",
+      "summary": "Die Stadtwerke München <b>begrüßen die Modernisierungsansätze</b> des Referentenentwurfs, kritisieren jedoch die zahlreichen fachgesetzlichen Ausnahmen, die eine effektive <b>Verfahrensbeschleunigung bei komplexen Infrastrukturvorhaben</b> verhindern. Das Unternehmen <b>fordert die Einführung verbindlicher Verfahrensfahrpläne</b> sowie eine konsequente <b>federführende Verfahrenskoordination</b> aus einer Hand. Zudem wird eine Ausweitung der <b>Einvernehmensfiktionen</b> und eine <b>Bündelung von Nachforderungen</b> verlangt, um Stillstände in Genehmigungsprozessen zu vermeiden. Die SWM betonen, dass eine <b>medienbruchfreie Digitalisierung</b> zwingend die Anforderungen an den Schutz Kritischer Infrastrukturen berücksichtigen muss. Abschließend wird angeregt, den Anwendungsbereich des Sicherungsbescheids auf Planfeststellungsverfahren zu erweitern und das Anhörungserfordernis hierfür zu streichen.",
+      "register_description": "Ziel des Regelungsvorhabens ist die Fortentwicklung des Verwaltungsverfahrensgesetzes zur Beschleunigung und Digitalisierung von Planungs-, Genehmigungs- und Verwaltungsverfahren. Angestrebt werden insbesondere die Einführung bzw. Stärkung von Vollständigkeits- und Genehmigungsfiktionen, verbindlichen Verfahrensfristen, digitalisierten Verfahrensabläufen, einer zentralen Verfahrenskoordination sowie beschleunigenden Instrumenten für komplexe Infrastrukturvorhaben. Darüber hinaus soll der Anwendungsbereich der vorgesehenen Beschleunigungsinstrumente auf weitere fachrechtliche Verfahren, insbesondere in den Bereichen Energie-, Umwelt-, Verkehrs- und Infrastrukturvorhaben, ausgeweitet werden.",
+      "recipients": [
+        "BMI",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        },
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument betrifft die Beschleunigung von Genehmigungsverfahren für Energieinfrastruktur, was direkt die Umsetzung der Energiewende und die Arbeit der Unterabteilung IIIA berührt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R000611",
+      "org_name": "Stadtwerke München GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000611/89702",
+      "regulatory_project_title": "Verteilernetzpaket ",
+      "sending_date": "2026-11-16",
+      "upload_date": "2026-12-03",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/7c/e1/880621/Stellungnahme-Gutachten-SG2612030014.pdf",
+      "pdf_pages": 10,
+      "sg_number": "SG2612030014",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612030014",
+      "summary": "Die Stadtwerke München GmbH <b>unterstützt</b> das geplante Verteilernetzpaket und <b>fordert</b> eine konsequente <b>Verfahrensbeschleunigung</b> für den Netzausbau. Zur effizienteren Modernisierung von Bestandsnetzen sollen <b>Anzeigeverfahren</b> den Regelfall bilden und <b>Umweltprüfungen</b> auf zusätzliche Auswirkungen fokussiert werden. Das Unternehmen verlangt zudem <b>verbindliche Entscheidungsfristen</b> für Behörden sowie ein gesetzliches <b>Duldungsrecht</b> für Anschlussleitungen. Zur Sicherung der Investitionsfähigkeit wird eine <b>kapitalmarktfähige Verzinsung</b> sowie eine Anpassung der Fremdkapitalzinsberechnung angemahnt. Abschließend betont das Unternehmen die Notwendigkeit, <b>kritische Infrastrukturen</b> bei Transparenzpflichten besser zu schützen und digitale Verfahren behördenübergreifend zu harmonisieren.",
+      "register_description": "Mit dem angekündigten Verteilernetzpaket sollen die Rahmenbedingungen für den Ausbau, die Modernisierung und die Digitalisierung der Strom- und Gasverteilnetze verbessert werden. Hierzu gehören insbesondere die Vereinfachung und Beschleunigung von Genehmigungs- und Umweltprüfungsverfahren, die Digitalisierung behördlicher Verfahren, die Verbesserung des Flächenzugangs für Netzinfrastrukturen, Regelungen zu Netzanschlusszusagen sowie investitions- und finanzierungsfreundliche Rahmenbedingungen für Verteilnetzbetreiber. Ziel ist eine beschleunigte Umsetzung der Energiewende und die Stärkung einer sicheren, leistungsfähigen und zukunftsfesten Energieversorgung.",
+      "recipients": [
+        "BMF",
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument adressiert direkt das Verteilernetzpaket und damit zentrale Aspekte der Stromnetzregulierung, Versorgungssicherheit und Energiewende, welche in den Zuständigkeitsbereich der Unterabteilung IIIA fallen.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R007855",
+      "org_name": "Gemeinwohl-Ökonomie Deutschland e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R007855/89735",
+      "regulatory_project_title": "Einführung einer Gemeinwohl-Prüfung von Gesetzesvorhaben",
+      "sending_date": "2026-12-03",
+      "upload_date": "2026-12-03",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/64/c8/881068/Stellungnahme-Gutachten-SG2612030054.pdf",
+      "pdf_pages": 3,
+      "sg_number": "SG2612030054",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612030054",
+      "summary": "Der <b>Gemeinwohl-Ökonomie Deutschland e.V. schlägt vor</b>, eine systematische <b>Gemeinwohl-Prüfung für Gesetzentwürfe</b> einzuführen. Als Bewertungsgrundlage soll ein <b>Gemeinwohl-Produkt</b> dienen, das das Bruttoinlandsprodukt als Maßstab für wirtschaftlichen Erfolg ergänzt. Die Organisation fordert, dass Unternehmen, die nachweislich zum Gemeinwohl beitragen, durch <b>Anreize bei Steuern, Krediten und öffentlichen Aufträgen</b> wettbewerbsfähig gestellt werden. Hierfür soll eine <b>Gemeinwohl-Bilanz</b> als freiwilliger, extern geprüfter Bericht genutzt werden, um ethisches Wirtschaften messbar zu machen. Die Ziele des Gemeinwohl-Produkts sollen unter aktiver <b>Beteiligung der Bürgerinnen und Bürger</b> festgelegt werden. Das Modell zielt darauf ab, ökonomische Anreize so umzugestalten, dass verantwortungsvolles Handeln einen Preis- und Wettbewerbsvorteil generiert.",
+      "register_description": "Einführung einer systematischen Gemeinwohl-Prüfung von Gesetzentwürfen. Als Bewertungsgrundlage soll ein Gemeinwohl-Produkt entwickelt werden, dessen Ziele unter Beteiligung der Bürgerinnen und Bürger festgelegt und anhand geeigneter wissenschaftlicher Indikatoren überprüft werden. Das Gemeinwohl-Produkt soll zugleich das Bruttoinlandsprodukt als Maßstab für gesellschaftlichen und wirtschaftlichen Erfolg ergänzen.",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_POLITICAL_PARTIES",
+          "label": "Politisches Leben, Parteien"
+        }
+      ],
+      "priority": 3,
+      "gemini_relevanz": "Das Dokument befasst sich mit einem allgemeinen gesellschaftspolitischen Instrument zur Messung wirtschaftlichen Erfolgs und der Prüfung von Gesetzesvorhaben. Es weist keinen spezifischen Bezug zu den energiepolitischen Fachgebieten der Unterabteilung IIIA (z.B. Strommarkt, Erneuerbare Energien, Versorgungssicherheit) auf.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R002241",
+      "org_name": "ALDI Nord Holding Stiftung & Co. KG ",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002241/89213",
+      "regulatory_project_title": "Interessensvertretung für eine ganzheitliche Novelle des Kreislaufwirtschaftsgesetz im Rahmen der Umsetzung der EU-Abfallrahmenrichtlinie",
+      "sending_date": "2026-12-03",
+      "upload_date": "2026-12-03",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/53/a4/880918/Stellungnahme-Gutachten-SG2612030031.pdf",
+      "pdf_pages": 1,
+      "sg_number": "SG2612030031",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612030031",
+      "summary": "Die <b>ALDI Nord Holding Stiftung & Co. KG</b> <b>fordert</b> im Rahmen der Novelle des Kreislaufwirtschaftsgesetzes eine <b>praxisnahe Weiterentwicklung</b> statt zusätzlicher bürokratischer Belastungen. Das Unternehmen warnt vor neuen gesetzlichen Anforderungen, die keinen ökologischen Mehrwert bieten. Stattdessen soll auf bestehende Instrumente wie den <b>Pakt gegen Lebensmittelverschwendung</b> aufgebaut werden. Neue Regelungen sollten <b>bundesweit einheitlich</b> gestaltet und mit unternehmensinternen Prozessen kompatibel sein. Bereits etablierte freiwillige Maßnahmen und Kooperationen zur <b>Vermeidung von Lebensmittelabfällen</b> sollen bei der Gesetzgebung angemessen berücksichtigt werden. Ziel ist ein Regulierungsrahmen, der Innovationen ermöglicht und die Zusammenarbeit zwischen Politik und Wirtschaft stärkt.",
+      "register_description": "Berücksichtigung der Errungenschaften des „Pakts gegen Lebensmittelverschwendung“ bei Umsetzung.",
+      "recipients": [
+        "BMUKN",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument befasst sich ausschließlich mit abfallwirtschaftlichen Regelungen zur Vermeidung von Lebensmittelverschwendung. Es besteht kein inhaltlicher Bezug zu den energiepolitischen Zuständigkeiten der Unterabteilung IIIA (Strommarkt, Erneuerbare Energien, Versorgungssicherheit, Energiegesetzgebung).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R002400",
+      "org_name": "Bundesverband Nordisches Modell - zur Umsetzung des Gleichstellungsmodells in Deutschland e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002400/89668",
+      "regulatory_project_title": "Anpassung der Prostitutionsgesetzgebung",
+      "sending_date": "2026-11-25",
+      "upload_date": "2026-12-03",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/b3/12/880439/Stellungnahme-Gutachten-SG2612030005.pdf",
+      "pdf_pages": 4,
+      "sg_number": "SG2612030005",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612030005",
+      "summary": "Der Bundesverband Nordisches Modell e.V. <b>kritisiert</b> die Empfehlungen der Prostituiertenschutz-Kommission als unzureichend und <b>fordert</b> stattdessen die konsequente Umsetzung des sogenannten Nordischen Modells. Die Organisation lehnt punktuelle Gesetzesverschärfungen ab, da diese die strukturelle Gewalt in der Prostitution nicht beseitigen würden. Stattdessen wird eine <b>generelle Freierstrafbarkeit</b> sowie die Kriminalisierung von Bordellbetreibenden und Zuhältern als zentrales Instrument zur Eindämmung der Nachfrage propagiert. Zudem fordert der Verband die <b>Entkriminalisierung</b> von Prostituierten sowie den Ausbau von <b>Ausstiegshilfen</b> und Unterstützungsangeboten. Die bestehende Anmeldepflicht wird als ineffektives Placebo bewertet, das keine verlässliche Unterscheidung zwischen Freiwilligkeit und Zwang ermöglicht. Abschließend betont der Verband, dass nur ein systemischer Kurswechsel den staatlichen Schutzauftrag gegenüber Betroffenen erfüllen könne.",
+      "register_description": "Anpassung der Prostitutionsgesetzgebung an die Säulen des sog. Nordischen Modells.",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_OTHER",
+          "label": "Sonstige Interessenbereiche"
+        }
+      ],
+      "priority": 3,
+      "gemini_relevanz": "Das Dokument befasst sich ausschließlich mit gesellschafts- und rechtspolitischen Fragen der Prostitutionsgesetzgebung und weist keinerlei inhaltliche Berührungspunkte zu den Themenfeldern der Unterabteilung IIIA (Energiepolitik, Strommarkt, Klimaschutz) auf.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R002400",
+      "org_name": "Bundesverband Nordisches Modell - zur Umsetzung des Gleichstellungsmodells in Deutschland e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002400/89668",
+      "regulatory_project_title": "Anpassung der Prostitutionsgesetzgebung",
+      "sending_date": "2026-11-02",
+      "upload_date": "2026-12-03",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/83/0c/880437/Stellungnahme-Gutachten-SG2612030004.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612030004",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612030004",
+      "summary": "Der <b>Bundesverband Nordisches Modell</b> <b>fordert</b> eine grundlegende Reform der deutschen Prostitutionspolitik durch die Einführung des sogenannten <b>Nordischen Modells</b>. Die Organisation kritisiert das bestehende Prostitutionsgesetz sowie das Prostituiertenschutzgesetz als gescheitert, da diese die Prostitution lediglich als regulierbaren Markt betrachteten. Stattdessen wird eine <b>Kriminalisierung der Nachfrage</b> durch ein Sexkaufverbot sowie ein Betriebsverbot für Prostitutionsstätten verlangt. Gleichzeitig sollen prostituierte Menschen durch eine <b>Entkriminalisierung</b> sowie den Ausbau von <b>Ausstiegshilfen</b> und Schutzangeboten unterstützt werden. Die Organisation argumentiert, dass Prostitution strukturell als geschlechtsspezifische Gewalt zu bewerten sei. Finanzielle Mittel sollen daher von der Verwaltung des Gewerbes hin zu Präventions- und Unterstützungsmaßnahmen umgeschichtet werden.",
+      "register_description": "Anpassung der Prostitutionsgesetzgebung an die Säulen des sog. Nordischen Modells.",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_OTHER",
+          "label": "Sonstige Interessenbereiche"
+        }
+      ],
+      "priority": 3,
+      "gemini_relevanz": "Das Dokument befasst sich ausschließlich mit gesellschafts- und rechtspolitischen Fragen der Prostitutionsgesetzgebung. Es besteht kein inhaltlicher Bezug zu den energiepolitischen Themenfeldern der Unterabteilung IIIA des BMWK.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
     {
       "register_number": "R003753",
       "org_name": "ClientEarth gGmbH",
@@ -28,7 +297,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument adressiert die Klimapolitik und internationale Verpflichtungen zur Klimaanpassung, was unter die Themenfelder Klimaschutz und EU-Klimapolitik der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R003753",
@@ -60,7 +329,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert die EU-Klimapolitik, die Dekarbonisierung der Energieerzeugung und den Ausstieg aus fossilen Brennstoffen, was zentrale Themen der Unterabteilung IIIA sind.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002168",
@@ -91,7 +360,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt das Verteilnetzpaket und dessen Zielsetzung zur Beschleunigung des Ausbaus, der Digitalisierung und der effizienteren Nutzung von Stromverteilnetzen, was in den Zuständigkeitsbereich der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000335",
@@ -119,7 +388,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt die EEG-Novelle 2027 und die darin diskutierte Einführung eines Pachtdeckels für Windenergieanlagen, was unter die Themenfelder 'Erneuerbare Energien (national)' und 'EEG-Finanzierung' fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000335",
@@ -147,7 +416,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt die EEG-Novelle und die darin enthaltene Regelung zum Pachtdeckel für Windenergieanlagen, was unter die Themenfelder 'Erneuerbare Energien (national)' und 'EEG-Finanzierung' fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001623",
@@ -1355,6 +1624,33 @@
       "summary_quelle": "pdf_text"
     },
     {
+      "register_number": "R003539",
+      "org_name": "Federal Express Corporation - Deutsche Niederlassung",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R003539/89329",
+      "regulatory_project_title": "Stellungnahme zu Entwurf Zollfinanzgerechtigkeitsgesetz",
+      "sending_date": "2026-10-06",
+      "upload_date": "2026-11-27",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/b7/91/881078/Stellungnahme-Gutachten-SG2611270041.pdf",
+      "pdf_pages": 5,
+      "sg_number": "SG2611270041",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2611270041",
+      "summary": "Die Federal Express Corporation <b>unterstützt wirksame Zollkontrollen</b>, <b>fordert</b> jedoch für Post- und KEP-Dienstleister einen klar begrenzten und verhältnismäßigen Auskunftsrahmen. Das Unternehmen warnt vor einer <b>anlasslosen Datenbereitstellung</b> und verlangt, dass Tracking-Daten, Postnummern sowie Bildaufnahmen nur fallbezogen und bei konkreter Erforderlichkeit übermittelt werden. Zudem wird eine <b>bundesweit einheitliche digitale Schnittstelle</b> sowie eine klare datenschutzrechtliche Absicherung für die Dienstleister angemahnt. FedEx kritisiert, dass der Gesetzentwurf den tatsächlichen <b>Erfüllungsaufwand</b> für die Wirtschaft nicht korrekt erfasst. Abschließend wird eine angemessene Übergangsfrist sowie eine spätere Evaluierung der nationalen Sonderregelungen gefordert.",
+      "register_description": "Es erfolgte eine Stellungnahme an den Finanzausschuss des Dt. Bundestages ",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_OTHER",
+          "label": "Sonstige Interessenbereiche"
+        }
+      ],
+      "priority": 3,
+      "gemini_relevanz": "Das Dokument betrifft zollrechtliche Auskunftspflichten für KEP-Dienstleister im Rahmen des Zollfinanzgerechtigkeitsgesetzes und weist keinen inhaltlichen Bezug zu den Themenfeldern der Unterabteilung IIIA (Energiepolitik) auf.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
       "register_number": "R000252",
       "org_name": "BWO - Bundesverband Windenergie Offshore",
       "org_url": "https://www.lobbyregister.bundestag.de/suche/R000252/89323",
@@ -1886,6 +2182,36 @@
       "gemini_relevanz": "Das Dokument adressiert direkt die Finanzierungslücke bei Energienetzen (Strom/Wärme) und schlägt eine institutionelle Reform der öffentlichen Versorgungsrücklagen zur Kapitalbereitstellung vor, was in den Bereich der Energiewende-Finanzierung und Infrastruktur fällt.",
       "summary_quelle": "pdf_text",
       "gemini_status": "cached"
+    },
+    {
+      "register_number": "R000534",
+      "org_name": "Bundesverband der Deutschen Industrie e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000534/88977",
+      "regulatory_project_title": "Einheitliche und schnellere Verfahren für Wachstum und Innovation in Europa",
+      "sending_date": "2026-08-20",
+      "upload_date": "2026-11-24",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/d2/f3/880353/Stellungnahme-Gutachten-SG2611240002.pdf",
+      "pdf_pages": 13,
+      "sg_number": "SG2611240002",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2611240002",
+      "summary": "Der Bundesverband der Deutschen Industrie <b>schlägt eine EU-Verordnung vor</b>, um Genehmigungs- und Anzeigeverfahren im Umweltrecht EU-weit zu <b>vereinheitlichen und deutlich zu beschleunigen</b>. Die Organisation kritisiert die aktuelle Komplexität und mangelnde Kohärenz der Rechtsvorschriften als wesentliches Standortproblem. Kern der Forderung ist die Einführung <b>übergreifender Verfahrensstandards</b>, die sektorspezifischen Regelungen im Zweifel vorgehen. Zudem wird eine <b>Verbesserungsgenehmigung</b> angeregt, bei der umweltfreundliche Anlagenänderungen künftig nur noch einer bloßen Anzeige bedürfen. Die Vorschläge zielen darauf ab, Planungssicherheit zu schaffen und Investitionen in die industrielle Transformation zu fördern. Abschließend fordert der Verband eine <b>elektronische Abwicklung</b> aller Verfahrensschritte über eine zentrale Datenplattform.",
+      "register_description": "Der Bundesverband der Deutschen Industrie (BDI) setzt sich mit konkreten Vorschlägen für einheitlichere, digitale und deutlich beschleunigte Genehmigungsverfahren auf deutscher und europäischer Ebene ein. Das Ziel ist es, den „Flickenteppich“ aus schwer durchsehbaren Sonderregeln zu beenden, Planungssicherheit zu schaffen und Investitionen in Wachstum sowie die industrielle Transformation zu beschleunigen, ohne Umweltstandards abzusenken.",
+      "recipients": [
+        "BMI",
+        "BMUKN",
+        "BMV",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument betrifft die EU-Energiepolitik und Gesetzgebung, insbesondere die Beschleunigung von Genehmigungsverfahren für Infrastrukturprojekte und Anlagen, was direkt unter die Zuständigkeit der Unterabteilung IIIA fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
     },
     {
       "register_number": "R000083",
@@ -34421,6 +34747,62 @@
       "register_description": "interface setzt sich für eine zielgerichtete Weiterentwicklung der nationalen KI-Strategie ein, um regionale und sektorale Schieflagen bei Fachkräften abzubauen. Gefordert werden:\r\n- Gesundheitssektor: Spezifische KI-Fachkräftestrategie durch interdisziplinäre Studien- und Promotionsprogramme, Qualifizierungspfade für medizinisches Personal und feste Stellen in Kliniken (KHZG-Flankierung).\r\n- Industrie & Mittelstand: Ausrichtung öffentlicher Weiterbildungsinitiativen primär auf KMU-Zulieferer, Ausbau der Transferpfade von Hochschulen in die Praxis sowie Bindung erfahrener Fachkräfte.\r\n- Retention: Ergänzung der Zuwanderung (Blaue Karte EU) durch Bleibestrategien (englische Verwaltung in Tech-Hubs, betriebliche Sprachförderung, Vernetzung von Startups mit Industrie-Standorten).",
       "gemini_relevanz": "Das Dokument analysiert den Fachkräftebedarf im Bereich Künstliche Intelligenz, was direkt mit dem Regelungsvorhaben zur Weiterentwicklung der nationalen KI-Strategie und Fachkräftesicherung korrespondiert.",
       "summary_quelle": "pdf_text"
+    },
+    {
+      "register_number": "R001837",
+      "org_name": "VCD (Verkehrsclub Deutschland) e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001837/89703",
+      "regulatory_project_title": "Umschichten und errhöhen von Mitteln für den Bundeshaushalt 2027",
+      "sending_date": "2026-09-15",
+      "upload_date": "2026-09-15",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/35/80/880685/Stellungnahme-Gutachten-SG2609150007.pdf",
+      "pdf_pages": 5,
+      "sg_number": "SG2609150007",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2609150007",
+      "summary": "Der <b>Verkehrsclub Deutschland (VCD) e.V. kritisiert</b> den Haushaltsentwurf 2027 und <b>fordert eine Umschichtung von Mitteln</b> zugunsten der Schieneninfrastruktur und klimaschonender Mobilität. Der Verband lehnt Kürzungen bei der Bahnsanierung sowie beim Radverkehr ab und <b>warnt vor einer Zweckentfremdung des Sondervermögens</b> Infrastruktur und Klimaneutralität. Zudem wird die <b>vollständige Nutzung der Emissionshandels-Einnahmen</b> für den Klima- und Transformationsfonds (KTF) verlangt. Der VCD schlägt vor, <b>klimaschädliche Subventionen abzubauen</b>, um Finanzierungslücken zu schließen und Investitionen in den ÖPNV zu ermöglichen. Abschließend wird eine <b>Erhöhung der Regionalisierungsmittel</b> gefordert, um steigende Trassenpreise im Schienenpersonennahverkehr auszugleichen.",
+      "register_description": "Im Bundeshaushalt 2027 sollen Mittel zugunsten der Sanierung und des Erhalts der Infrastruktur sowie dem Ausbau der Schiene und des Radverkehrs ungeschichtet werden, um die Infrastruktur wieder auf Vordermann zu bringen und einen Beitrag für mehr Klimaschutz und Resielienz zu leisten.",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument thematisiert die Finanzierung der Verkehrsinfrastruktur und Klimaschutzmaßnahmen im Bundeshaushalt 2027, was unter die Themenfelder Klimaschutz & Energiewende sowie Sektorkopplung fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R001837",
+      "org_name": "VCD (Verkehrsclub Deutschland) e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001837/89703",
+      "regulatory_project_title": "Absenkung der Luftverkehrsteuer stoppen, Mittel für sozialen Zusammenhalt sowie Hochlauf Klimaneutralen Kerosins nutzen",
+      "sending_date": "2026-03-30",
+      "upload_date": "2026-09-15",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/6f/8a/880683/Stellungnahme-Gutachten-SG2609150006.pdf",
+      "pdf_pages": 3,
+      "sg_number": "SG2609150006",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2609150006",
+      "summary": "Die Bundesvereinigung gegen Fluglärm, Germanwatch und der VCD <b>fordern die Bundesregierung auf, die geplante Absenkung der Luftverkehrsteuer zu stoppen</b>. Die Organisationen kritisieren die Steuersenkung als <b>ökologisch kontraproduktiv</b> und fiskalisch nicht vertretbar. Sie argumentieren, dass die Mindereinnahmen für soziale Entlastungen oder den <b>Hochlauf klimaneutraler Treibstoffe</b> genutzt werden sollten. Zudem wird angeführt, dass die Luftverkehrsteuer ein notwendiges Instrument zur <b>Internalisierung externer Umweltkosten</b> darstellt. Die Unterzeichner bezweifeln, dass die Steuer eine unzumutbare Belastung für die Wettbewerbsfähigkeit der Luftfahrt darstellt. Stattdessen wird eine <b>konsistente Industriepolitik</b> für eine klimaneutrale Luftfahrt gefordert.",
+      "register_description": "Die Luftverkehrsteuer ist ein Element, um die begativen Folgen des Flugverkehr zumindst ansatzweise zu kompensieren. Ziel ist, die vorgesehene Absenkung der Steuer zu stoppen und stattdessen die Sätze fortlaufend zu erhöhen, um damit nachhaltige Mobilität zu finanzieren",
+      "recipients": [
+        "BKAmt",
+        "BMF",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument thematisiert die fiskalische und klimapolitische Steuerungswirkung der Luftverkehrsteuer, was Berührungspunkte zur energiepolitischen Debatte über Klimaschutzinstrumente und die Finanzierung der Energiewende aufweist.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
     },
     {
       "register_number": "R001334",
@@ -118144,6 +118526,6 @@
       "abweichung_thema": "Gesetzliche Regelung der Berufsbezeichnungen Gutachter und…"
     }
   ],
-  "gemini_filtered_out": 1364,
+  "gemini_filtered_out": 1369,
   "gemini_legacy_open": 0
 }
