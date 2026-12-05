@@ -1,7 +1,71 @@
 {
-  "generated_at": "2026-12-04T02:54:45.412738+01:00",
+  "generated_at": "2026-12-05T09:55:10.536901+01:00",
   "newly_added": 13,
   "statements": [
+    {
+      "register_number": "R000389",
+      "org_name": "Verband Internet Reisevertrieb e. V. ",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000389/89784",
+      "regulatory_project_title": "Vorschlag für eine Verordnung der europäischen Parlaments und des Rates über mulitmodales Buchen",
+      "sending_date": "2026-11-26",
+      "upload_date": "2026-12-04",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/44/95/881821/Stellungnahme-Gutachten-SG2612040011.pdf",
+      "pdf_pages": 10,
+      "sg_number": "SG2612040011",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612040011",
+      "summary": "Der Verband Internet Reisevertrieb e. V. <b>kritisiert</b> den aktuellen Kompromisstext zur Verordnung über multimodales Buchen als <b>wettbewerbsverzerrend</b> und bürokratisch. Die Organisation bemängelt, dass unabhängige Plattformen mit <b>einseitigen Pflichten</b> belegt werden, während Airlines und Suchmaschinen von diesen Vorgaben ausgenommen bleiben. Sie fordert eine <b>technologieneutrale Behandlung</b> aller Marktteilnehmer sowie die Streichung von Artikel 4 und 5, um <b>ungleiche Wettbewerbsbedingungen</b> zu vermeiden. Zudem warnt der Verband vor einer <b>Verdopplung bestehender Regeln</b> durch zusätzliche Ranking- und Werbevorgaben, die ohne belegten Nutzen eingeführt würden. Statt starrer Gestaltungsvorgaben empfiehlt die Organisation, auf bestehende Transparenzregeln zu setzen und <b>Lieferpflichten für Airlines</b> einzuführen, um multimodale Angebote tatsächlich zu ermöglichen.",
+      "register_description": "Die Interessenvertretung bezieht sich auf die Ausgestaltung der regulatorischen Rahmenbedingungen für digitale Mobilitäts- und Buchungsplattformen sowie Verkehrsunternehmen. Ziel ist die Aufnahme von Regelungen zum diskriminierungsfreien und vollständigen Zugang zu Verkehrs- und Buchungsdaten aller Verkehrsträger, die Herstellung ausgewogener Rechte und Pflichten zwischen Verkehrsunternehmen und Vertriebsplattformen, die Anpassung von Transparenz-, Ranking-, Datenbereitstellungs- und Meldepflichten sowie die Überprüfung von Marktpräsenzschwellen und Übergangsregelungen.",
+      "recipients": [
+        "BMV",
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument betrifft die Ausgestaltung regulatorischer Rahmenbedingungen für digitale Mobilitäts- und Buchungsplattformen, was unter die Themenfelder der EU-Gesetzgebung und den Wettbewerb im Binnenmarkt fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R003716",
+      "org_name": "Allianz Wasserstoffmotor e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R003716/89741",
+      "regulatory_project_title": "Energiebesteuerung von Wasserstoff als Kraftstoff für klimaneutrale Antriebe",
+      "sending_date": "2026-12-04",
+      "upload_date": "2026-12-04",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/5d/6d/881524/Stellungnahme-Gutachten-SG2612040001.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612040001",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612040001",
+      "summary": "Die Allianz Wasserstoffmotor e.V. <b>fordert eine steuerliche Gleichbehandlung</b> von Wasserstoffmotoren und Brennstoffzellen im Energiesteuerrecht. Aktuell ist die Brennstoffzelle steuerbefreit, während für den Wasserstoffmotor Energiesteuern anfallen, was zu einem <b>Wettbewerbsnachteil</b> von 1,27 Euro pro Kilogramm Wasserstoff führt. Die Organisation warnt, dass diese <b>steuerliche Benachteiligung</b> die Markteinführung klimafreundlicher Wasserstoffantriebe im Straßengüterverkehr massiv behindert. Da eine europäische Reform der Energiesteuerrichtlinie derzeit nicht absehbar ist, drängt der Verband auf eine nationale Lösung über den <b>Masterplan Wasserstoff</b>. Eine Angleichung soll zudem die Akzeptanz bei Tankstellenbetreibern erhöhen, die den Wasserstoffmotor derzeit aus steuerlicher Vorsicht ausschließen. Ohne diese Maßnahme sieht die Allianz die Gefahr, dass Deutschland seine <b>Technologieführerschaft</b> im internationalen Wettbewerb verliert.",
+      "register_description": "Einheitliches Vorgehen (\"Gleichstellung\") der Besteuerung von Wasserstoff bei der Betankung an H2 Tankstellen für Fahrzeuge mit Brennstoffzellen- und Wasserstoffmotorantrieben (on- und off-highway) im Energiesteuerrecht.",
+      "recipients": [
+        "BKAmt"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument betrifft die steuerliche Behandlung von Wasserstoff als Kraftstoff, was unter die Themenfelder Klimaschutz, Energiepreise und EU-Energiepolitik fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
     {
       "register_number": "R001458",
       "org_name": "Bundesverband deutscher Banken e.V.",
@@ -28,7 +92,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument adressiert die EU-Klimapolitik und die Ausgestaltung des EU-Emissionshandels, welche direkt unter die Themenfelder der Unterabteilung IIIA (EU-Klimapolitik/Fit for 55) fallen.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001242",
@@ -55,7 +119,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument behandelt die Integration autonomer Fahrzeuge in den ÖPNV, was Aspekte der Sektorkopplung und der effizienten Nutzung von Energieinfrastruktur im Verkehrssektor berührt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002450",
@@ -87,7 +151,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument betrifft die EU-Gesetzgebung und deren Auswirkungen auf die Wettbewerbsfähigkeit und Investitionsfähigkeit öffentlicher Energieversorger im Bereich Netzinfrastruktur und Batteriespeicher.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000611",
@@ -123,7 +187,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die Beschleunigung von Genehmigungsverfahren für Energieinfrastruktur, was direkt die Umsetzung der Energiewende und die Arbeit der Unterabteilung IIIA berührt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000611",
@@ -159,6 +223,272 @@
       ],
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt das Verteilernetzpaket und damit zentrale Aspekte der Stromnetzregulierung, Versorgungssicherheit und Energiewende, welche in den Zuständigkeitsbereich der Unterabteilung IIIA fallen.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "cached"
+    },
+    {
+      "register_number": "R002747",
+      "org_name": "Vereinigung der Fernleitungsnetzbetreiber Gas e.V. (FNB Gas e.V.)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002747/89720",
+      "regulatory_project_title": "Rahmenbedingungen für europäische Wasserstoffinfrastrukturplanung und -finanzierung",
+      "sending_date": "2026-11-27",
+      "upload_date": "2026-12-03",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/73/76/881840/Stellungnahme-Gutachten-SG2612030046.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612030046",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612030046",
+      "summary": "Die Vereinigung der Fernleitungsnetzbetreiber Gas e.V. <b>schlägt vor</b>, in der TEN-E-Revision eine <b>rechtliche Grundlage</b> für <b>Derisking-Instrumente</b> zur Förderung der Wasserstoffinfrastruktur zu schaffen. Der Verband warnt davor, dass eine reine Evaluierung ohne konkreten Auftrag die Entwicklung notwendiger Finanzierungsinstrumente gefährdet. Um Vorbehalte einzelner Mitgliedstaaten auszuräumen, wird empfohlen, auf eine Vorfestlegung des EU-Budgets zu verzichten. Stattdessen sollen klare <b>Zugangs- und Auswahlkriterien</b> wie Bankability und Projektfortschritt definiert werden. Zudem wird eine <b>stufenweise Risikoabsicherung</b> angeregt, bei der Garantien an definierte Projektmeilensteine geknüpft werden. Dies soll das finanzielle Risiko für die EU begrenzen und die Förderung auf Projekte mit belastbarer Entwicklungsperspektive konzentrieren.",
+      "register_description": "Der Aufbau einer europäischen Wasserstoffinfrastruktur bedarf zusätzlicher regulatorischer Rahmenbedingungen. Dazu gehören u.a. ein geeignetes Finanzierungsmodell und pragmatische Produktionskriterien für Wasserstoff.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument betrifft die europäische Wasserstoffinfrastrukturplanung und -finanzierung, welche unter die Themenfelder der Unterabteilung IIIA (EU-Energiepolitik/Energiegesetzgebung) fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R002747",
+      "org_name": "Vereinigung der Fernleitungsnetzbetreiber Gas e.V. (FNB Gas e.V.)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002747/89720",
+      "regulatory_project_title": "Vorschläge zur Ausgestaltung einer Wasserstoffhaftungsverordnung",
+      "sending_date": "2026-11-03",
+      "upload_date": "2026-12-03",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/d7/9a/881828/Stellungnahme-Gutachten-SG2612030045.pdf",
+      "pdf_pages": 3,
+      "sg_number": "SG2612030045",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612030045",
+      "summary": "Die Vereinigung der Fernleitungsnetzbetreiber Gas e.V. <b>fordert den zeitnahen Erlass einer Wasserstoff-Haftungsverordnung</b>, um die rechtssichere Umsetzung des Netzzugangs ab 2028 zu ermöglichen. Ohne eine solche Verordnung drohen den Netzbetreibern <b>unkalkulierbare und nicht versicherbare Haftungsrisiken</b> bei der Gestaltung standardisierter Transportverträge. Die Organisation betont, dass eine <b>individualvertragliche Haftungsvereinbarung</b> aufgrund der Verpflichtung zur diskriminierungsfreien Abwicklung von Massengeschäften prozessual nicht umsetzbar ist. Das Haftungsregime ist ein <b>wesentlicher Bestandteil der Kooperationsvereinbarung</b> (KoV H2), deren Finalisierung bis Mitte 2027 für den fristgerechten Start des Entry-Exit-Systems erforderlich ist. Eine hohe Haftungsbelastung würde zudem die Bereitschaft der Netzbetreiber zur Übernahme von Prozessrisiken bei Kapazitätsermittlung und Flexibilitätszonen erheblich mindern. Die <b>Standardisierung der Haftungsregeln</b> ist somit zwingende Voraussetzung für die Stabilität des zukünftigen Wasserstoffmarktes.",
+      "register_description": "Ziel der Interessenvertretung ist der Erlass einer Wasserstoff-Haftungsverordnung auf Grundlage des § 28n Absatz 1a EnWG. Die Haftung der Wasserstoffnetzbetreiber für Versorgungsunterbrechungen und Unregelmäßigkeiten soll in Anlehnung an § 18 NDAV rechtssicher, versicherbar und mit einer angemessenen Risikoverteilung zwischen Netzbetreibern und Netznutzern ausgestaltet werden. Nicht auf den Wasserstoffbereich übertragbare Regelungen sollen dabei unberücksichtigt bleiben.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument betrifft die regulatorische Ausgestaltung des Wasserstoffnetzzugangs und die Haftungsrisiken für Netzbetreiber, was direkt unter die Zuständigkeit der Unterabteilung IIIA (Strommarkt/Netzregulierung) fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R002747",
+      "org_name": "Vereinigung der Fernleitungsnetzbetreiber Gas e.V. (FNB Gas e.V.)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002747/89720",
+      "regulatory_project_title": "Vorschläge zur Ausgestaltung einer Wasserstoffhaftungsverordnung",
+      "sending_date": "2026-11-03",
+      "upload_date": "2026-12-03",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/ab/09/881826/Stellungnahme-Gutachten-SG2612030044.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612030044",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612030044",
+      "summary": "Die FNB Gas e.V. <b>fordert</b> mit Nachdruck den zeitnahen Erlass einer <b>H2-Haftungsverordnung</b> auf Basis des § 28n EnWG. Der Verband betont, dass eine individuelle vertragliche Haftungsregelung mit jedem Transportkunden weder prozessual noch im Hinblick auf eine <b>diskriminierungsfreie Ausgestaltung</b> rechtssicher umsetzbar ist. Die bisherigen Bemühungen zur Entwicklung von Vertragsstandards im Rahmen der KoV H2 haben laut FNB Gas e.V. nicht zu einer gemeinsamen Linie geführt. Um die Vorgaben der Festlegungen WaKandA und WasABi bis zum 01.01.2028 umsetzen zu können, sei eine gesetzliche Regelung zwingend erforderlich. Die Verordnung sollte spätestens im zweiten Quartal 2027 in Kraft treten, um bei der Erstellung der KoV H2 berücksichtigt werden zu können. Ein beigefügter Vorschlag soll die <b>Notwendigkeiten</b> und Interessen der Marktteilnehmer bei der <b>Risikoverteilung</b> verdeutlichen.",
+      "register_description": "Ziel der Interessenvertretung ist der Erlass einer Wasserstoff-Haftungsverordnung auf Grundlage des § 28n Absatz 1a EnWG. Die Haftung der Wasserstoffnetzbetreiber für Versorgungsunterbrechungen und Unregelmäßigkeiten soll in Anlehnung an § 18 NDAV rechtssicher, versicherbar und mit einer angemessenen Risikoverteilung zwischen Netzbetreibern und Netznutzern ausgestaltet werden. Nicht auf den Wasserstoffbereich übertragbare Regelungen sollen dabei unberücksichtigt bleiben.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument betrifft die regulatorische Ausgestaltung des Wasserstoffnetzzugangs und die Haftungsfragen für Wasserstoffnetzbetreiber, was unter die Zuständigkeit für Energiegesetzgebung und Wasserstoffmarkt fällt.",
+      "summary_quelle": "pdf_scan",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R002747",
+      "org_name": "Vereinigung der Fernleitungsnetzbetreiber Gas e.V. (FNB Gas e.V.)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002747/89720",
+      "regulatory_project_title": "H2-Unterquote im Rahmen der Grüngasquote",
+      "sending_date": "2026-10-30",
+      "upload_date": "2026-12-03",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/e2/65/881830/Stellungnahme-Gutachten-SG2612030043.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612030043",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612030043",
+      "summary": "Die Fernleitungsnetzbetreiber <b>begrüßen das Eckpunktepapier</b> zur Grüngasquote als technologieoffene Grundlage, fordern jedoch die <b>Einführung einer Wasserstoff-Unterquote</b> zur Sicherung des Absatzmarktes. Sie unterstützen die sektorübergreifende Anrechenbarkeit von Wasserstoff, mahnen aber eine <b>zeitnahe Konkretisierung des Opt-in-Modells</b> an. Zur Förderung des Markthochlaufs wird eine <b>Anpassung der RFNBO-Kriterien</b> hinsichtlich zeitlicher und geografischer Korrelation verlangt. Zudem wird eine Klarstellung zur Anrechenbarkeit von Wasserstoff in umgestellten Verteilnetzen ohne vorherige Erdgasbeimischung gefordert. Abschließend betonen die Netzbetreiber, dass zur Sicherstellung der Wirksamkeit der Quote <b>ausreichend hohe Pönalen</b> festzulegen sind.",
+      "register_description": "Ziel der Interessenvertretung ist die Einführung einer Wasserstoff-Unterquote im Rahmen der Grüngasquote.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument befasst sich mit der Ausgestaltung der Grüngasquote und der Integration von Wasserstoff, was direkt in den Bereich der EU-Energiepolitik und der nationalen Energiewende fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R002747",
+      "org_name": "Vereinigung der Fernleitungsnetzbetreiber Gas e.V. (FNB Gas e.V.)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002747/89720",
+      "regulatory_project_title": "Rahmenbedingungen für europäische Wasserstoffinfrastrukturplanung und -finanzierung",
+      "sending_date": "2026-10-09",
+      "upload_date": "2026-12-03",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/a2/7a/881838/Stellungnahme-Gutachten-SG2612030042.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612030042",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612030042",
+      "summary": "Die Vereinigung der Fernleitungsnetzbetreiber Gas e.V. (FNB Gas e.V.) <b>begrüßt</b> die Aufnahme von <b>De-Risking-Mechanismen</b> für die Wasserstoffinfrastruktur in die Verhandlungsposition des Europäischen Parlaments zur TEN-E-Revision. Der Verband fordert eine <b>stärkere Einbindung von ENNOH</b> in die Offshore-Netzplanung, um die Kohärenz zwischen dem Offshore-Netzentwicklungsplan (ONDP) und dem Wasserstoff-Netzentwicklungsplan (TYNDP) sicherzustellen. Zudem unterstützt die Organisation die <b>Entkopplung des CBCA-Prozesses</b> von der PCI-/PMI-Förderfähigkeit, um den Zugang zu finanzieller Unterstützung zu erleichtern. Hinsichtlich der Szenarioplanung spricht sich der Verband für die <b>EP-Position</b> aus, da die Ratsvorgaben zur Nutzung nationaler Szenarien teilweise auf veralteten Annahmen basieren. Insgesamt drängt der Verband auf einen <b>verbindlichen und wirksamen europäischen De-Risking-Rahmen</b>, um den frühzeitigen Ausbau des Wasserstoffnetzes zu ermöglichen.",
+      "register_description": "Der Aufbau einer europäischen Wasserstoffinfrastruktur bedarf zusätzlicher regulatorischer Rahmenbedingungen. Dazu gehören u.a. ein geeignetes Finanzierungsmodell und pragmatische Produktionskriterien für Wasserstoff.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument betrifft die EU-Energiepolitik, insbesondere die TEN-E-Revision und die regulatorischen Rahmenbedingungen für Wasserstoffinfrastrukturen, welche in den Zuständigkeitsbereich des Ministeriums fallen.",
+      "summary_quelle": "pdf_scan",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R002747",
+      "org_name": "Vereinigung der Fernleitungsnetzbetreiber Gas e.V. (FNB Gas e.V.)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002747/89720",
+      "regulatory_project_title": "Rahmenbedingungen für europäische Wasserstoffinfrastrukturplanung und -finanzierung",
+      "sending_date": "2026-10-09",
+      "upload_date": "2026-12-03",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/37/2e/881836/Stellungnahme-Gutachten-SG2612030041.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612030041",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612030041",
+      "summary": "Die <b>Vereinigung der Fernleitungsnetzbetreiber Gas e.V.</b> <b>schlägt</b> einen Kompromissvorschlag zur <b>TEN-E-Revision</b> vor, um das <b>De-risking</b> von Wasserstoffinfrastrukturprojekten zu verbessern. Die Organisation unterstützt die Einführung von <b>Finanzierungsmechanismen</b> auf EU-Ebene, um Investitionssicherheit bei grenzüberschreitenden Vorhaben zu erhöhen. Dabei wird die Möglichkeit einer <b>inter-temporalen Kostenallokation</b> für Projektbündel hervorgehoben, um die Abhängigkeit von der Marktentwicklung abzufedern. Zudem wird die Schaffung eines <b>EU-weiten De-risking-Mechanismus</b> gefordert, der durch eine europäische Garantie abgesichert ist. Die Kommission soll hierzu delegierte Rechtsakte erlassen, um die Förderfähigkeit und Bedingungen für Netzbetreiber festzulegen. Ziel ist es, private Investitionen durch gezielte finanzielle Unterstützung zu mobilisieren und gleichzeitig den direkten Haushaltsbeitrag der Union zu minimieren.",
+      "register_description": "Der Aufbau einer europäischen Wasserstoffinfrastruktur bedarf zusätzlicher regulatorischer Rahmenbedingungen. Dazu gehören u.a. ein geeignetes Finanzierungsmodell und pragmatische Produktionskriterien für Wasserstoff.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument adressiert die regulatorischen Rahmenbedingungen für die europäische Wasserstoffinfrastruktur, was direkt in den Zuständigkeitsbereich der Unterabteilung IIIA (EU-Energiepolitik/Energiegesetzgebung) fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R002747",
+      "org_name": "Vereinigung der Fernleitungsnetzbetreiber Gas e.V. (FNB Gas e.V.)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002747/89720",
+      "regulatory_project_title": "Anpassung der Kapitalverzinsung (WACC) für Fernleitungsnetzbetreiber in der 5. Regulierungsperiode Gas",
+      "sending_date": "2026-10-13",
+      "upload_date": "2026-12-03",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/94/fe/881834/Stellungnahme-Gutachten-SG2612030040.pdf",
+      "pdf_pages": 1,
+      "sg_number": "SG2612030040",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612030040",
+      "summary": "Die Vereinigung der Fernleitungsnetzbetreiber Gas e.V. <b>kritisiert den Festlegungsentwurf</b> der Bundesnetzagentur zur Kapitalverzinsung für die 5. Regulierungsperiode. Der vorgeschlagene WACC von 3,76 % decke die tatsächlichen Finanzierungskosten nicht ab und führe zu einer <b>systematischen Unterdeckung</b>. Die Organisation warnt vor einer <b>Gefährdung von Investitionen</b> in die Versorgungssicherheit und die Transformation der Infrastruktur. Zudem wird eine <b>Benachteiligung gegenüber Stromnetzbetreibern</b> durch unterschiedliche Verzinsungsniveaus befürchtet. Ein in Auftrag gegebenes Gutachten beziffert eine sachgerechte Verzinsung auf 5,51 %. Die Organisation fordert die Mitglieder des Beirats auf, sich für eine <b>wettbewerbsfähige und risikoadäquate Kapitalverzinsung</b> gemäß § 21 Abs. 2 Satz 1 EnWG einzusetzen.",
+      "register_description": "Es wird eine Anpassung der von der Bundesnetzagentur festzulegenden Eigenkapitalverzinsung (WACC) für Fernleitungsnetzbetreiber in der 5. Regulierungsperiode Gas angestrebt. Ziel ist die Festlegung einer angemessenen, wettbewerbsfähigen und risikoadäquaten Kapitalverzinsung, die die tatsächlichen Kapital- und Finanzierungskosten der Fernleitungsnetzbetreiber berücksichtigt und Investitionen in Versorgungssicherheit, Resilienz sowie die Transformation der Gasinfrastruktur ermöglicht. Zudem soll eine regulatorische Benachteiligung gegenüber Stromnetzbetreibern durch unterschiedliche Festlegungszeitpunkte und Verzinsungsniveaus vermieden werden.",
+      "recipients": [
+        "BKAmt",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        },
+        {
+          "code": "FOI_ENERGY_FOSSILE",
+          "label": "Fossile Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument betrifft die regulatorischen Rahmenbedingungen für Fernleitungsnetzbetreiber und deren Finanzierung, was unter die Zuständigkeit für Energienetze und Energiegesetzgebung fällt.",
+      "summary_quelle": "pdf_scan",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R002747",
+      "org_name": "Vereinigung der Fernleitungsnetzbetreiber Gas e.V. (FNB Gas e.V.)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002747/89720",
+      "regulatory_project_title": "Anpassung der Kapitalverzinsung (WACC) für Fernleitungsnetzbetreiber in der 5. Regulierungsperiode Gas",
+      "sending_date": "2026-10-13",
+      "upload_date": "2026-12-03",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/f8/81/881832/Stellungnahme-Gutachten-SG2612030039.pdf",
+      "pdf_pages": 4,
+      "sg_number": "SG2612030039",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612030039",
+      "summary": "Die Vereinigung der Fernleitungsnetzbetreiber Gas e.V. <b>kritisiert</b> den von der Bundesnetzagentur vorgeschlagenen <b>Kapitalverzinsungssatz (WACC)</b> von 3,76 % als nicht sachgerecht. Das Unternehmen warnt vor einer <b>strukturellen Finanzierungslücke</b>, da der Wert die tatsächlichen Kapitalmarktbedingungen sowie die Finanzierungskosten der Netzbetreiber nicht abdecke. Ein durch die FNB in Auftrag gegebenes Gutachten identifiziert fünf methodische Fehler bei der Berechnung und fordert eine <b>Anpassung auf 5,51 %</b>. Zudem wird eine <b>Ungleichbehandlung gegenüber Stromnetzbetreibern</b> moniert, die durch unterschiedliche Festlegungszeitpunkte und Datenstände entstehe. Die FNB betonen, dass eine angemessene Verzinsung essenziell für Investitionen in die <b>Versorgungssicherheit</b> und die Transformation der Gasinfrastruktur sei. Eine systematische Unterdeckung der Fremdkapitalkosten gefährde zudem das Vertrauen in das deutsche Regulierungssystem.",
+      "register_description": "Es wird eine Anpassung der von der Bundesnetzagentur festzulegenden Eigenkapitalverzinsung (WACC) für Fernleitungsnetzbetreiber in der 5. Regulierungsperiode Gas angestrebt. Ziel ist die Festlegung einer angemessenen, wettbewerbsfähigen und risikoadäquaten Kapitalverzinsung, die die tatsächlichen Kapital- und Finanzierungskosten der Fernleitungsnetzbetreiber berücksichtigt und Investitionen in Versorgungssicherheit, Resilienz sowie die Transformation der Gasinfrastruktur ermöglicht. Zudem soll eine regulatorische Benachteiligung gegenüber Stromnetzbetreibern durch unterschiedliche Festlegungszeitpunkte und Verzinsungsniveaus vermieden werden.",
+      "recipients": [
+        "BKAmt",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        },
+        {
+          "code": "FOI_ENERGY_FOSSILE",
+          "label": "Fossile Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument betrifft die regulatorische Ausgestaltung der Kapitalverzinsung für Fernleitungsnetzbetreiber, was direkt in den Bereich der Strom- und Gasnetzregulierung sowie der Investitionssicherheit für die Energieinfrastruktur fällt.",
       "summary_quelle": "pdf_text",
       "gemini_status": "processed"
     },
@@ -268,6 +598,33 @@
       ],
       "priority": 3,
       "gemini_relevanz": "Das Dokument befasst sich ausschließlich mit gesellschafts- und rechtspolitischen Fragen der Prostitutionsgesetzgebung. Es besteht kein inhaltlicher Bezug zu den energiepolitischen Themenfeldern der Unterabteilung IIIA des BMWK.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R001783",
+      "org_name": "ALDI SÜD Dienstleistungs-SE & Co. oHG ",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001783/89723",
+      "regulatory_project_title": "Interessensvertretung für eine ganzheitliche Novelle des Kreislaufwirtschaftsgesetz im Rahmen der Umsetzung der EU-Abfallrahmenrichtlinie ",
+      "sending_date": "2026-12-03",
+      "upload_date": "2026-12-03",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/48/06/881471/Stellungnahme-Gutachten-SG2612030029.pdf",
+      "pdf_pages": 1,
+      "sg_number": "SG2612030029",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612030029",
+      "summary": "Die ALDI SÜD Dienstleistungs-SE & Co. oHG <b>schlägt vor</b>, bei der Novelle des Kreislaufwirtschaftsgesetzes auf <b>bestehende Instrumente</b> und freiwillige Ansätze zu setzen. Das Unternehmen warnt vor <b>zusätzlicher Bürokratie</b> durch neue gesetzliche Anforderungen, die keinen ökologischen Mehrwert bieten. Stattdessen soll der <b>Pakt gegen Lebensmittelverschwendung</b> als etablierter Rahmen weiterentwickelt werden. Neue Regelungen sollten <b>praxistauglich</b> und bundesweit einheitlich gestaltet sein. Zudem fordert das Unternehmen, bereits umgesetzte Maßnahmen der Branche bei der Gesetzgebung angemessen zu berücksichtigen. Ziel ist ein Regulierungsrahmen, der <b>Innovationen ermöglicht</b> und die Zusammenarbeit von Politik und Wirtschaft stärkt.",
+      "register_description": "Berücksichtigung der Errungenschaften des „Pakts gegen Lebensmittelverschwendung“ bei Umsetzung.",
+      "recipients": [
+        "BMUKN"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument befasst sich ausschließlich mit abfallwirtschaftlichen Regelungen zur Vermeidung von Lebensmittelverschwendung. Es besteht kein inhaltlicher Bezug zu den Themenfeldern der Unterabteilung IIIA (Energiepolitik, Strommarkt, Erneuerbare Energien, Klimaschutz im Sinne der Energiewende).",
       "summary_quelle": "pdf_text",
       "gemini_status": "filtered"
     },
@@ -417,6 +774,38 @@
       "gemini_relevanz": "Das Dokument adressiert direkt die EEG-Novelle und die darin enthaltene Regelung zum Pachtdeckel für Windenergieanlagen, was unter die Themenfelder 'Erneuerbare Energien (national)' und 'EEG-Finanzierung' fällt.",
       "summary_quelle": "pdf_text",
       "gemini_status": "cached"
+    },
+    {
+      "register_number": "R006606",
+      "org_name": "Ryanair DAC",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R006606/86743",
+      "regulatory_project_title": "Revision des ETS in der Luftfahrt",
+      "sending_date": "2026-11-09",
+      "upload_date": "2026-12-02",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/e1/5b/881638/Stellungnahme-Gutachten-SG2612020018.pdf",
+      "pdf_pages": 7,
+      "sg_number": "SG2612020018",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612020018",
+      "summary": "Das Unternehmen Ryanair <b>schlägt Änderungen</b> an der Revision der EU-ETS-Richtlinie vor, um die Wettbewerbsfähigkeit des europäischen Luftverkehrs zu sichern. Es fordert, die <b>ETS-Kosten</b> vollständig in Anreize für <b>Sustainable Aviation Fuels (SAF)</b> umzuwandeln, um die Dekarbonisierung zu beschleunigen. Zudem plädiert das Unternehmen für die Beibehaltung der <b>Proportionalitätsregel</b> nach 2029, um eine Quersubventionierung von Nicht-EU-Flügen zu verhindern. Ryanair fordert zudem die Ausweitung der <b>Ausnahmeregelungen</b> für Inseln und Regionen mit geringem Einkommen, um die territoriale Kohäsion zu stärken. Schließlich warnt das Unternehmen davor, <b>Nicht-CO2-Effekte</b> in das ETS aufzunehmen, da diese wissenschaftlich nicht präzise messbar seien.",
+      "register_description": "Die Europäische Kommission plant eine umfassende Reform des Europäischen Emissionshandelssystems (ETS) in der Luftfahrt. Ryanair setzt sich für eine Angleichung der ETS-Kosten an da Niveau des globalen CORSIA-Systems ein. Dazu gehört eine gezielte Förderung von Sustainable Aviation Fuels (SAF) sowie die Überarbeitung der Regelungen für Regionen in äußerster Randlage.",
+      "recipients": [
+        "BMUKN",
+        "BMV"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        },
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument betrifft die EU-Klimapolitik und die Wettbewerbsfähigkeit im EU-Binnenmarkt, welche zentrale Themenfelder der Unterabteilung IIIA sind.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
     },
     {
       "register_number": "R001623",
@@ -767,6 +1156,47 @@
       "gemini_relevanz": "Das Dokument behandelt die Funktionsweise des Strommarktes, das Merit-Order-Prinzip und die Ablehnung von Markteingriffen, was direkt die Themenfelder Strommarktdesign und EU-Energiepolitik der Unterabteilung IIIA betrifft.",
       "summary_quelle": "pdf_text",
       "gemini_status": "cached"
+    },
+    {
+      "register_number": "R001118",
+      "org_name": "Thüga Aktiengesellschaft",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001118/89539",
+      "regulatory_project_title": "Industrial Accelerator Act (IAA): Beschaffungsvorgaben schaffen unnötige Hürden für kommunale Energieversorger",
+      "sending_date": "2026-12-01",
+      "upload_date": "2026-12-01",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/9e/90/881786/Stellungnahme-Gutachten-SG2612010025.pdf",
+      "pdf_pages": 4,
+      "sg_number": "SG2612010025",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612010025",
+      "summary": "Die Thüga Aktiengesellschaft <b>kritisiert</b> die im Industrial Accelerator Act (IAA) vorgesehenen Beschaffungsvorgaben für öffentliche Unternehmen als wettbewerbsverzerrend. Das Unternehmen warnt vor <b>höheren Beschaffungskosten</b>, längeren Projektlaufzeiten und einer Verengung des Lieferantenkreises durch Resilienz- und Herkunftsanforderungen. Es wird gefordert, die <b>Energieversorgung von den Beschaffungsvorgaben auszunehmen</b>, um die Wirtschaftlichkeit von Infrastrukturprojekten zu sichern. Insbesondere <b>Batterie-Energiespeichersysteme</b> sollten vollständig von den Anforderungen des Artikels 25a ausgenommen werden. Zudem lehnt das Unternehmen eine <b>Ausweitung der Union-Origin-Anforderungen</b> auf Stromnetztechnologien ab. Positiv bewertet werden die bereits erreichten Ausnahmen für Energie- und Netzinfrastruktur bei Grundstoffanforderungen.",
+      "register_description": "Was Europas Wettbewerbsfähigkeit mit dem Industrial Accelerator Act (IAA) stärken soll, könnte am Ende die kommunale Daseinsvorsorge schwächen. Die Regelungen des IAA - mit europäischen Beschaffungsvorgaben - sollen ausschließlich für öffentliche Unternehmen gelten. Komplexere Vergabeverfahren, weniger Bieter, mehr Rechtsrisiken – all das gefährdet Tempo und Wirtschaftlichkeit des Netzausbaus und führt zu Wettbewerbsverzerrungen zwischen kommunalen und privaten Energieversorgern. Gleichzeitig können die Regelungen Beschaffung und Energiewende erheblich verteuern. Die Folge: Europäische Industriepolitik auf Kosten der Kommunen. Wir fordern daher substanzielle Anpassungen des IAA unter Berücksichtigung der noch folgenden europäische Vergaberechtsnovelle. ",
+      "recipients": [
+        "AA",
+        "BKAmt",
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OTHER",
+          "label": "Energie (sonstige)"
+        },
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        },
+        {
+          "code": "FOI_EU_DOMESTIC_MARKET",
+          "label": "EU-Binnenmarkt"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument betrifft die EU-Energiepolitik und die Auswirkungen von EU-Gesetzgebung auf die Versorgungssicherheit sowie die Wettbewerbsfähigkeit von Energieversorgern im Rahmen des Industrial Accelerator Act.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
     },
     {
       "register_number": "R000611",
@@ -2211,7 +2641,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument betrifft die EU-Energiepolitik und Gesetzgebung, insbesondere die Beschleunigung von Genehmigungsverfahren für Infrastrukturprojekte und Anlagen, was direkt unter die Zuständigkeit der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000083",
@@ -34773,7 +35203,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument thematisiert die Finanzierung der Verkehrsinfrastruktur und Klimaschutzmaßnahmen im Bundeshaushalt 2027, was unter die Themenfelder Klimaschutz & Energiewende sowie Sektorkopplung fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001837",
@@ -34802,7 +35232,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument thematisiert die fiskalische und klimapolitische Steuerungswirkung der Luftverkehrsteuer, was Berührungspunkte zur energiepolitischen Debatte über Klimaschutzinstrumente und die Finanzierung der Energiewende aufweist.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001334",
@@ -118526,6 +118956,6 @@
       "abweichung_thema": "Gesetzliche Regelung der Berufsbezeichnungen Gutachter und…"
     }
   ],
-  "gemini_filtered_out": 1369,
+  "gemini_filtered_out": 1370,
   "gemini_legacy_open": 0
 }
