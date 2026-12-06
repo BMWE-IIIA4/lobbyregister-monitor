@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T09:55:10.536901+01:00",
-  "newly_added": 13,
+  "generated_at": "2026-12-06T09:41:29.750546+01:00",
+  "newly_added": 4,
   "statements": [
     {
       "register_number": "R000389",
@@ -29,7 +29,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument betrifft die Ausgestaltung regulatorischer Rahmenbedingungen für digitale Mobilitäts- und Buchungsplattformen, was unter die Themenfelder der EU-Gesetzgebung und den Wettbewerb im Binnenmarkt fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R003716",
@@ -64,7 +64,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die steuerliche Behandlung von Wasserstoff als Kraftstoff, was unter die Themenfelder Klimaschutz, Energiepreise und EU-Energiepolitik fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001458",
@@ -259,7 +259,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die europäische Wasserstoffinfrastrukturplanung und -finanzierung, welche unter die Themenfelder der Unterabteilung IIIA (EU-Energiepolitik/Energiegesetzgebung) fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002747",
@@ -286,7 +286,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die regulatorische Ausgestaltung des Wasserstoffnetzzugangs und die Haftungsrisiken für Netzbetreiber, was direkt unter die Zuständigkeit der Unterabteilung IIIA (Strommarkt/Netzregulierung) fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002747",
@@ -313,7 +313,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die regulatorische Ausgestaltung des Wasserstoffnetzzugangs und die Haftungsfragen für Wasserstoffnetzbetreiber, was unter die Zuständigkeit für Energiegesetzgebung und Wasserstoffmarkt fällt.",
       "summary_quelle": "pdf_scan",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002747",
@@ -348,7 +348,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument befasst sich mit der Ausgestaltung der Grüngasquote und der Integration von Wasserstoff, was direkt in den Bereich der EU-Energiepolitik und der nationalen Energiewende fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002747",
@@ -383,7 +383,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die EU-Energiepolitik, insbesondere die TEN-E-Revision und die regulatorischen Rahmenbedingungen für Wasserstoffinfrastrukturen, welche in den Zuständigkeitsbereich des Ministeriums fallen.",
       "summary_quelle": "pdf_scan",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002747",
@@ -418,7 +418,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert die regulatorischen Rahmenbedingungen für die europäische Wasserstoffinfrastruktur, was direkt in den Zuständigkeitsbereich der Unterabteilung IIIA (EU-Energiepolitik/Energiegesetzgebung) fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002747",
@@ -454,7 +454,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die regulatorischen Rahmenbedingungen für Fernleitungsnetzbetreiber und deren Finanzierung, was unter die Zuständigkeit für Energienetze und Energiegesetzgebung fällt.",
       "summary_quelle": "pdf_scan",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002747",
@@ -490,7 +490,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die regulatorische Ausgestaltung der Kapitalverzinsung für Fernleitungsnetzbetreiber, was direkt in den Bereich der Strom- und Gasnetzregulierung sowie der Investitionssicherheit für die Energieinfrastruktur fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R007855",
@@ -805,7 +805,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument betrifft die EU-Klimapolitik und die Wettbewerbsfähigkeit im EU-Binnenmarkt, welche zentrale Themenfelder der Unterabteilung IIIA sind.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001623",
@@ -1196,7 +1196,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die EU-Energiepolitik und die Auswirkungen von EU-Gesetzgebung auf die Versorgungssicherheit sowie die Wettbewerbsfähigkeit von Energieversorgern im Rahmen des Industrial Accelerator Act.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000611",
@@ -3466,6 +3466,114 @@
       ],
       "priority": 2,
       "gemini_relevanz": "Das Dokument befasst sich ausschließlich mit finanzaufsichtsrechtlichen Aspekten der Geldwäscheprävention für Finanzdienstleister und enthält keinen inhaltlichen Bezug zu den Themenfeldern der Unterabteilung IIIA (Energiepolitik).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R007075",
+      "org_name": "CHEM Trust Europe e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R007075/89135",
+      "regulatory_project_title": "Europäische Gesetzgebung zu Lebensmittelkontaktmaterialien verbessern",
+      "sending_date": "2026-09-15",
+      "upload_date": "2026-11-22",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/d2/7e/882213/Stellungnahme-Gutachten-SG2611220004.pdf",
+      "pdf_pages": 6,
+      "sg_number": "SG2611220004",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2611220004",
+      "summary": "Der Verein CHEM Trust Europe e.V. <b>begrüßt das Verbot</b> von Bisphenol A und weiteren Bisphenolen in Lebensmittelkontaktmaterialien, das von der EU-Kommission verabschiedet wurde. Die Organisation bewertet die Maßnahme als wichtigen Etappensieg, kritisiert jedoch die bisherige <b>Salami-Taktik</b> bei der Regulierung einzelner Substanzen. Sie fordert stattdessen eine <b>umfassende Beschränkung</b> ganzer Chemikaliengruppen, um eine sogenannte „regrettable substitution“ durch ähnlich bedenkliche Stoffe zu verhindern. Als wissenschaftliche Grundlage für die Notwendigkeit strengerer Grenzwerte wird die Neubewertung der EFSA angeführt, die das Gesundheitsrisiko durch Bisphenole deutlich höher einstuft. Zukünftig fordert die Organisation eine <b>Revision der REACH-Verordnung</b> sowie eine grundlegende Überarbeitung der EU-Gesetzgebung zu Lebensmittelkontaktmaterialien. Ziel ist ein konsequenter Schutz von Mensch und Umwelt vor hormonell schädigenden Chemikalien.",
+      "register_description": "Die EU-Rahmengesetzgebung zu Lebensmittelkontaktmaterialien muss dringend überarbeitet werden, da lt. Analyse des EU-Parlaments, kein ausreichender Schutz vor Chemikalien gewährleistet werden kann und die Gesetzgebung für viele Materialien nicht harmonisiert ist. \r\nDie Regierung und Parteien sind über den Rat und das Parlament an der Revision und Umsetzung der Gesetze beteiligt. \r\nZiel der Interessenvertretung ist es, den Schutz von Verbrauchern (und der Umwelt) vor Chemikalien in Lebensmittelkontaktmaterialien zu erhöhen, indem die EU-Rahmengesetzgebung sowie untergeordnete Regelungen angepasst werden. Insbesondere Verwendungsbeschränkungen für besorgniserregende Stoffe stehen im Vordergrund. ",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument befasst sich mit Chemikalienrecht und Verbraucherschutz im Bereich Lebensmittelkontaktmaterialien. Diese Themen fallen nicht in die Zuständigkeit der Unterabteilung IIIA des BMWK, die sich auf Energiepolitik, Strommarktregulierung und Klimaschutz im Energiesektor konzentriert.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R007075",
+      "org_name": "CHEM Trust Europe e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R007075/89135",
+      "regulatory_project_title": "Europäische Gesetzgebung zu Lebensmittelkontaktmaterialien verbessern",
+      "sending_date": "2026-09-15",
+      "upload_date": "2026-11-22",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/45/97/882211/Stellungnahme-Gutachten-SG2611220003.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2611220003",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2611220003",
+      "summary": "Die Organisation <b>CHEM Trust Europe e.V. informiert</b> über aktuelle Entwicklungen in der <b>Chemikalienpolitik</b> mit Fokus auf Lebensmittelkontaktmaterialien. Sie verweist auf das EU-weite <b>Verbot von Bisphenol A</b> sowie auf neue <b>Grenzwerte für PFAS</b> in Lebensmittelverpackungen. Zudem unterstützt die Organisation ein <b>umfassendes EU-weites Verbot</b> von PFAS-Ewigkeitschemikalien. Ergänzend berichtet sie über ein gemeinsames <b>Forschungsprojekt zur PFAS-Belastung</b> von Plankton in der Ostsee. Die Organisation setzt sich für eine stärkere <b>Regulierung besorgniserregender Stoffe</b> zum Schutz von Mensch und Umwelt ein.",
+      "register_description": "Die EU-Rahmengesetzgebung zu Lebensmittelkontaktmaterialien muss dringend überarbeitet werden, da lt. Analyse des EU-Parlaments, kein ausreichender Schutz vor Chemikalien gewährleistet werden kann und die Gesetzgebung für viele Materialien nicht harmonisiert ist. \r\nDie Regierung und Parteien sind über den Rat und das Parlament an der Revision und Umsetzung der Gesetze beteiligt. \r\nZiel der Interessenvertretung ist es, den Schutz von Verbrauchern (und der Umwelt) vor Chemikalien in Lebensmittelkontaktmaterialien zu erhöhen, indem die EU-Rahmengesetzgebung sowie untergeordnete Regelungen angepasst werden. Insbesondere Verwendungsbeschränkungen für besorgniserregende Stoffe stehen im Vordergrund. ",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument befasst sich mit Chemikalienpolitik und Verbraucherschutz bei Lebensmittelkontaktmaterialien. Diese Themen fallen nicht in den Zuständigkeitsbereich der Unterabteilung IIIA des BMWK, die sich auf Energiepolitik, Strommarktdesign und Versorgungssicherheit konzentriert.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R007075",
+      "org_name": "CHEM Trust Europe e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R007075/89135",
+      "regulatory_project_title": "Strikte Beschränkung von PFAS nach Anhang XVII der REACH-Verordnung umsetzen",
+      "sending_date": "2026-06-25",
+      "upload_date": "2026-11-22",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/c2/6b/882209/Stellungnahme-Gutachten-SG2611220002.pdf",
+      "pdf_pages": 6,
+      "sg_number": "SG2611220002",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2611220002",
+      "summary": "Der Verein CHEM Trust Europe e.V. <b>unterstützt</b> die geplante <b>EU-weite Beschränkung</b> von PFAS-Verbindungen als notwendigen Schritt zum Schutz von Umwelt und Gesundheit. Die Organisation begrüßt die Stellungnahmen der ECHA-Ausschüsse RAC und SEAC, die eine <b>Regulierung als Stoffgruppe</b> befürworten. CHEM Trust fordert, dass <b>Ausnahmeregelungen</b> für bestimmte Verwendungen streng befristet und nicht sektoral gewährt werden. Zudem wird kritisiert, dass Biozide, Pestizide und Arzneimittel bisher von der Beschränkung ausgenommen werden sollen. Die Organisation betont, dass der <b>Lebenszyklus von Fluorpolymeren</b> eine erhebliche Quelle für PFAS-Emissionen darstellt. Abschließend wird die Entwicklung und Einführung von <b>PFAS-freien Alternativen</b> als vorrangiges Ziel für innovative Unternehmen hervorgehoben.",
+      "register_description": "Die Verwendung von PFAS-Verbindungen soll auf EU-Ebene weitestgehend beschränkt werden. Ein entsprechender Vorschlag wurde von 5 Mitgliedsstaaten vorgelegt. \r\nZiel der Interessenvertretung ist es, dass nur für absolut notwendige Verwendungen Übergangsfristen geschaffen werden und diese so bemessen sind, dass ein rascher Ausstieg aus der Verwendung von PFAS möglich wird. Vorläufig ausgenommen Verwendungen sollen regelmäßig überprüft werden. ",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument befasst sich mit der chemikalienrechtlichen Beschränkung von PFAS unter der REACH-Verordnung. Dies fällt nicht in die Zuständigkeit der Unterabteilung IIIA des BMWK, da kein direkter Bezug zur Energiepolitik, Strommarktregulierung oder Energiewende besteht.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R007075",
+      "org_name": "CHEM Trust Europe e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R007075/89135",
+      "regulatory_project_title": "Strikte Beschränkung von PFAS nach Anhang XVII der REACH-Verordnung umsetzen",
+      "sending_date": "2026-06-25",
+      "upload_date": "2026-11-22",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/ac/3d/882207/Stellungnahme-Gutachten-SG2611220001.pdf",
+      "pdf_pages": 3,
+      "sg_number": "SG2611220001",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2611220001",
+      "summary": "Die Organisation CHEM Trust Europe e.V. <b>unterstützt ein EU-weites Verbot</b> von PFAS-Verbindungen. Sie informiert über den aktuellen Stand des <b>Regulierungsprozesses</b> zur Beschränkung dieser sogenannten Ewigkeitschemikalien. Dabei wird auf die <b>Einstufung von TFA</b> als fortpflanzungsgefährdend durch die ECHA verwiesen. Zudem thematisiert die Organisation einen <b>Gesetzesentwurf zur Schadstoffbeschränkung</b> in Kinder- und Babyprodukten. Die Organisation fordert einen <b>raschen Ausstieg</b> aus der Verwendung von PFAS und kritisiert die Verschleierung von Gesundheitsrisiken durch Chemieunternehmen. Ergänzend werden wissenschaftliche Beiträge und Medienberichte zur PFAS-Problematik angeführt.",
+      "register_description": "Die Verwendung von PFAS-Verbindungen soll auf EU-Ebene weitestgehend beschränkt werden. Ein entsprechender Vorschlag wurde von 5 Mitgliedsstaaten vorgelegt. \r\nZiel der Interessenvertretung ist es, dass nur für absolut notwendige Verwendungen Übergangsfristen geschaffen werden und diese so bemessen sind, dass ein rascher Ausstieg aus der Verwendung von PFAS möglich wird. Vorläufig ausgenommen Verwendungen sollen regelmäßig überprüft werden. ",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument behandelt chemikalienrechtliche Fragestellungen (REACH-Verordnung) und den Umweltschutz vor Schadstoffen. Es besteht kein inhaltlicher Bezug zu den energiepolitischen Themenfeldern der Unterabteilung IIIA des BMWK.",
       "summary_quelle": "pdf_text",
       "gemini_status": "filtered"
     },
@@ -118956,6 +119064,6 @@
       "abweichung_thema": "Gesetzliche Regelung der Berufsbezeichnungen Gutachter und…"
     }
   ],
-  "gemini_filtered_out": 1370,
+  "gemini_filtered_out": 1374,
   "gemini_legacy_open": 0
 }
