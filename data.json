@@ -1,7 +1,76 @@
 {
-  "generated_at": "2026-12-07T10:40:35.860108+01:00",
-  "newly_added": 9,
+  "generated_at": "2026-12-08T12:47:03.600940+01:00",
+  "newly_added": 15,
   "statements": [
+    {
+      "register_number": "R002787",
+      "org_name": "terranets bw GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002787/88040",
+      "regulatory_project_title": "Änderung des geplanten Industrial Accelerator Acts (IAA) der EU",
+      "sending_date": "2026-12-01",
+      "upload_date": "2026-12-08",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/85/c4/883491/Stellungnahme-Gutachten-SG2612080014.pdf",
+      "pdf_pages": 4,
+      "sg_number": "SG2612080014",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612080014",
+      "summary": "Die terranets bw GmbH <b>warnt vor Wettbewerbsnachteilen</b> für öffentliche Energieunternehmen durch die im Industrial Accelerator Act geplanten Beschaffungsvorgaben. Die Unternehmen kritisieren, dass <b>Resilienz- und Herkunftsanforderungen</b> zu höheren Kosten, längeren Projektlaufzeiten und einer Verengung des Lieferantenmarktes führen. Insbesondere bei <b>Batteriespeichersystemen</b> drohen durch die EU-Präferenzkriterien massive Kostensteigerungen, die die Wirtschaftlichkeit gefährden. Die Unterzeichner fordern daher eine <b>Ausnahme für Batteriespeicher</b> sowie den Verzicht auf eine Ausweitung der <b>Union-Origin-Anforderungen</b> auf Stromnetztechnologien. Positiv bewertet wird die bereits erreichte Herausnahme der Energie- und Netzinfrastruktur aus den Grundstoffanforderungen. Sollten keine Ausnahmen gewährt werden, wird eine deutliche Absenkung der <b>Kostenobergrenzen</b> für öffentliche Auftraggeber verlangt.",
+      "register_description": "Die BReg wird aufgefordert, sich ggü der EU für eine Änderung des geplanten Industrial Accelerator Acts einzusetzen, um Wettbewerbsvorteile von öffentlich geprägten Energieunternehmen zu vermeiden.",
+      "recipients": [
+        "AA",
+        "BKAmt",
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument adressiert direkt die Auswirkungen des EU-Industrial Accelerator Acts auf die Wettbewerbsfähigkeit öffentlicher Energieunternehmen bei der Beschaffung von Netto-Null-Technologien und Netzinfrastruktur, was in den Zuständigkeitsbereich der Unterabteilung IIIA (EU-Energiepolitik/Strommarkt) fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R000111",
+      "org_name": "Allianz der öffentlichen Wasserwirtschaft e.V. (AöW)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000111/85224",
+      "regulatory_project_title": "Forderungen an die Bundesregierung zur UN-Wasserkonferenz 2026",
+      "sending_date": "2026-12-04",
+      "upload_date": "2026-12-08",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/5e/3b/883430/Stellungnahme-Gutachten-SG2612080005.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612080005",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612080005",
+      "summary": "Die <b>Allianz der öffentlichen Wasserwirtschaft e.V. (AöW)</b> <b>fordert</b> die Bundesregierung auf, sich im Rahmen der UN-Wasserkonferenz 2026 für <b>menschenrechtsbasierte Umsetzungszusagen</b> beim Schutz von Wasserressourcen einzusetzen. Die Organisation verlangt eine <b>Offenlegung von Planungsdaten</b> sowie die Institutionalisierung verbindlicher <b>Mitentscheidungsrechte</b> für Betroffene bei Eingriffen in den Wasserhaushalt. Zudem wird eine <b>transparente Überwachung</b> von Wasserentnahmen und die konsequente Anwendung des <b>Verursacherprinzips</b> bei ökologischen Schäden gefordert. Die AöW lehnt Privatisierungen sowie öffentlich-private Partnerschaften in der Wasserbewirtschaftung ab und betont den Vorrang der <b>Ernährungssicherung</b> und des Ökosystemschutzes vor wirtschaftlichen Interessen. Abschließend wird die Schaffung wirksamer Beschwerdewege sowie eine kontinuierliche Kontrolle wirtschaftlicher Aktivitäten hinsichtlich ihrer Auswirkungen auf die Wasserressourcen verlangt.",
+      "register_description": "Die Bundesregierung soll sich im Rahmen der UN-Wasserkonferenz 2026 für überprüfbare, menschenrechtsbasierte Umsetzungszusagen einsetzen und diese Ziele in Deutschland und auf EU-Ebene verfolgen. Angestrebt werden transparente Planungs- und Entnahmedaten, verbindliche Mitentscheidungsrechte Betroffener bei Eingriffen in Wasserressourcen und größeren Entnahmerechten sowie die Überprüfung bestehender Wassernutzungen. Zudem sollen wirksame Beschwerdewege geschaffen, wirtschaftliche Aktivitäten auf ihre Folgen für den Wasserhaushalt geprüft und das Verursacherprinzip durchgesetzt werden.",
+      "recipients": [
+        "AA",
+        "BMUKN",
+        "BMZ"
+      ],
+      "fields": [
+        {
+          "code": "FOI_OTHER",
+          "label": "Sonstige Interessenbereiche"
+        }
+      ],
+      "priority": 3,
+      "gemini_relevanz": "Das Dokument befasst sich mit wasserwirtschaftlichen und menschenrechtlichen Aspekten im Kontext der UN-Wasserkonferenz. Es gibt keine inhaltliche Schnittmenge zu den energiepolitischen Zuständigkeiten der Unterabteilung IIIA (Strommarkt, Erneuerbare Energien, Versorgungssicherheit etc.).",
+      "summary_quelle": "pdf_text",
+      "abweichung": true,
+      "abweichung_hinweis": "Das Dokument behandelt wasserpolitische Forderungen für die UN-Wasserkonferenz 2026 und hat keinen inhaltlichen Bezug zu den Themenfeldern der Unterabteilung IIIA des BMWK.",
+      "abweichung_thema": "Wasserressourcen und Menschenrechte",
+      "gemini_status": "filtered"
+    },
     {
       "register_number": "R001410",
       "org_name": "Klima-Allianz Deutschland e.V.",
@@ -40,7 +109,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument befasst sich mit der Finanzierung der Transformation im Verkehrssektor (Sektorkopplung) im Rahmen der Haushaltsplanung, was unter 'Klimaschutz & Energiewende' sowie 'Finanzierungsbedarfe Transformation' fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001410",
@@ -80,7 +149,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument adressiert die grundgesetzliche Verankerung von Klimaschutz und Klimaanpassung als Gemeinschaftsaufgabe, was direkte Auswirkungen auf die Finanzierung und Umsetzung der Energiewende auf kommunaler Ebene hat.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001410",
@@ -119,6 +188,294 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument behandelt die Elektrifizierung von Fahrzeugflotten im Gesundheits- und Sozialwesen, was unter die Themenfelder 'Klimaschutz & Energiewende' sowie 'Sektorkopplung' fällt.",
       "summary_quelle": "pdf_text",
+      "gemini_status": "cached"
+    },
+    {
+      "register_number": "R001118",
+      "org_name": "Thüga Aktiengesellschaft",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001118/89865",
+      "regulatory_project_title": "Verlängerung und Novellierung des Kraft-Wärme-Kopplungsgesetzes",
+      "sending_date": "2026-12-07",
+      "upload_date": "2026-12-07",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/8f/2c/883476/Stellungnahme-Gutachten-SG2612070041.pdf",
+      "pdf_pages": 5,
+      "sg_number": "SG2612070041",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612070041",
+      "summary": "Die Thüga Aktiengesellschaft <b>begrüßt die Weiterentwicklung</b> des Kraft-Wärme-Kopplungsgesetzes, kritisiert jedoch die im Referentenentwurf vorgesehene <b>Verkürzung des Förderhorizonts</b> bis Ende 2033. Das Unternehmen <b>fordert eine Verlängerung</b> der Förderfähigkeit für neue und modernisierte Anlagen sowie Wärmenetze bis mindestens Ende 2038. Zudem wird eine <b>Anerkennung von Transformationsinvestitionen</b> für den Brennstoffwechsel auf klimafreundliche Gase wie Wasserstoff oder Biomethan verlangt. Die Thüga warnt vor einer zu schnellen Absenkung der förderfähigen Vollbenutzungsstunden und fordert eine <b>systemdienliche Ausgestaltung</b> der Fahrweisen. Abschließend wird eine <b>transparente Abgrenzung</b> zu anderen Förderregimen wie dem StromVKG und künftigen Kapazitätsmechanismen angemahnt.",
+      "register_description": "Kurzfristige Verlängerung der Förderung nach KWKG bis mind. 2035 bei praxistauglicher Ausgestaltung der Förderbedingungen. Novelle des KWKG zur Anreizung des Einsatzes klimaschonender Brennstoffe und einer systemkompatiblen Fahrweise für KWK-Anlagen.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENERGY_FOSSILE",
+          "label": "Fossile Energie"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument nimmt direkt Stellung zum Referentenentwurf der KWKG-Novelle, welche unter die Themenfelder 'Stromerzeugung & Kraftwerke' sowie 'Klimaschutz & Energiewende' der Unterabteilung IIIA fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R002571",
+      "org_name": "LANXESS AG",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002571/89746",
+      "regulatory_project_title": "Reform des EU-Emissionshandels (ETS 1)",
+      "sending_date": "2026-11-25",
+      "upload_date": "2026-12-07",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/51/a9/883146/Stellungnahme-Gutachten-SG2612070037.pdf",
+      "pdf_pages": 1,
+      "sg_number": "SG2612070037",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612070037",
+      "summary": "Die LANXESS AG <b>warnt vor Desinvestitionen</b> durch die ETS-Reform sowie hohe Energiekosten und fordert eine Anpassung der Rahmenbedingungen. Das Unternehmen verlangt die <b>zügige Verabschiedung der Benchmarks</b> für 2026–2030 sowie die <b>Streichung von Investitionspflichten</b> ab 2031 als Voraussetzung für kostenlose Zertifikate. Zudem soll ein <b>ausreichendes Freizuteilungsbudget</b> gesichert und pauschale Kürzungen verhindert werden. Die Dekarbonisierung müsse an reale Voraussetzungen wie <b>wettbewerbsfähigen grünen Strom</b>, Netzkapazitäten und Wasserstoffinfrastruktur geknüpft werden. Abschließend fordert das Unternehmen, <b>Entlastungen bei Strompreisen</b> und Netzentgelten langfristig zu sichern und industrielle Verbundstandorte zu schützen.",
+      "register_description": "LANXESS setzt sich bei der Reform der EU-Emissionshandelsrichtlinie für den Erhalt der kostenlosen Zuteilung von Emissionszertifikaten ein. Die damit verbundenen Investitionsanforderungen sollen so ausgestaltet werden, dass die chemische Industrie in Europa international wettbewerbsfähig bleibt.",
+      "recipients": [
+        "BKAmt",
+        "BMF",
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument adressiert direkt die EU-Emissionshandelsrichtlinie (ETS 1) sowie die Wettbewerbsfähigkeit der Industrie durch Strompreise und Dekarbonisierungsvorgaben, was in den Zuständigkeitsbereich der Unterabteilung IIIA fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R001376",
+      "org_name": "Deutscher Raiffeisenverband e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001376/89233",
+      "regulatory_project_title": "Zügiger Ausbau der Erneuerbaren Energien, Anreize in neue Invesitionen und Flexibilisierungen schaffen ",
+      "sending_date": "2026-12-07",
+      "upload_date": "2026-12-07",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/bf/da/883009/Stellungnahme-Gutachten-SG2612070023.pdf",
+      "pdf_pages": 1,
+      "sg_number": "SG2612070023",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612070023",
+      "summary": "Der Deutsche Raiffeisenverband <b>fordert die gesetzliche Umsetzung</b> des zwischen den Regierungsfraktionen ausgehandelten Kompromisses zur <b>EEG-Novelle 2027</b> noch in diesem Jahr. Die Organisation warnt davor, dass eine einseitige Kostenbetrachtung die Zukunft zahlreicher <b>Biogasanlagen</b> gefährdet. Laut Verband übersteigt der volkswirtschaftliche Nutzen der Neuregelungen die unmittelbaren Förderkosten. Biogasanlagen seien als <b>bedarfsgerechte Stromerzeuger</b> essenziell für die <b>Versorgungssicherheit</b>, da sie unabhängig von Wind und Sonne zur Überbrückung von Dunkelflauten beitragen. Ein Scheitern des Kompromisses würde notwendige Investitionen verhindern und die Stilllegung bestehender Anlagen forcieren. Der Verband betont die Notwendigkeit von <b>Planungssicherheit</b> für genossenschaftliche Betreiber und Dienstleister.",
+      "register_description": "Zügiger Ausbau der Erneuerbaren Energien, Anreize in neue Invesitionen und Flexibilisierungen schaffen und bestehenden EE-Anlagen eine Zukunftsperspektive geben",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument adressiert die EEG-Novelle und die Förderung von Biogasanlagen, was direkt unter die Themenfelder 'Erneuerbare Energien (national)' und 'Stromerzeugung & Kraftwerke' der Unterabteilung IIIA fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R001376",
+      "org_name": "Deutscher Raiffeisenverband e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001376/89233",
+      "regulatory_project_title": "Stärkung von Biokraftstoffen im Straßenverkehr",
+      "sending_date": "2026-11-27",
+      "upload_date": "2026-12-07",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/96/32/883007/Stellungnahme-Gutachten-SG2612070022.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612070022",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612070022",
+      "summary": "Der Bundesverband Bioenergie e. V. <b>kritisiert</b> den Referentenentwurf zur Änderung der 36., 37. und 38. BImSchV als inhaltlich unzulässig. Die Organisation warnt davor, dass die geplanten Anpassungen der Bezugsgrößen die erst kürzlich vom Bundestag beschlossene <b>Treibhausgasminderungs-Quote unterlaufen</b> würden. Durch die Änderungen würden die anrechenbaren Mengen an Biokraftstoffen aus Anbaubiomasse sowie fortschrittlichen Biokraftstoffen signifikant sinken. Der Verband fordert daher die <b>ersatzlose Streichung</b> der entsprechenden Artikel aus dem Entwurf. Zudem wird bemängelt, dass die Änderungen die <b>Investitionssicherheit</b> gefährden und materiell-rechtlich nicht durch die Ermächtigungsgrundlagen des BImSchG gedeckt seien. Eine solche Neuregelung erfordere zwingend einen <b>Beschluss des Bundestages</b>.",
+      "register_description": "Erhöhung der Treibhausgasminderungsquote bei Kraftstoffen, Aufhebung der Doppelanrechung fortschrittlicher Biokraftstoffe, Verhinderung des Imports von illegalen Biodieselmengen ",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_FOSSILE",
+          "label": "Fossile Energie"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument betrifft die Treibhausgasminderungsquote im Verkehr und damit die EU-Klimapolitik sowie die Rahmenbedingungen für erneuerbare Kraftstoffe, welche in den Themenfeldern der Unterabteilung IIIA verankert sind.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R001376",
+      "org_name": "Deutscher Raiffeisenverband e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001376/89233",
+      "regulatory_project_title": "Kein Kauf von Emissionszertifikaten durch Dritte, Handel von Zertifikaten mittelstandsfreundlicher gestalten",
+      "sending_date": "2026-10-05",
+      "upload_date": "2026-12-07",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/d0/b1/883011/Stellungnahme-Gutachten-SG2612070019.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612070019",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612070019",
+      "summary": "Der Deutsche Raiffeisenverband <b>fordert Anpassungen am Brennstoffemissionshandelsgesetz</b>, um den nationalen Zertifikatehandel mittelstandsfreundlicher zu gestalten. Er verlangt, die <b>Teilnahme an Auktionen auf Verpflichtete zu beschränken</b>, um spekulative Käufe durch Dritte zu unterbinden. Dienstleister sollen nur dann zugelassen werden, wenn sie ausschließlich im Namen eines verpflichteten Unternehmens handeln. Zudem mahnt der Verband eine <b>Reduzierung bürokratischer Hürden</b> sowie finanzieller Sicherheitsleistungen an, um die Belastung für mittelständische Genossenschaften zu verringern. Abschließend unterstützt der Verband die <b>Verlängerung des Preiskorridors</b> für CO2-Zertifikate bis zum Jahr 2027 zur Sicherung der Wettbewerbsfähigkeit.",
+      "register_description": "Emissionszertifikate werden in zunehmendem Maße von Dritten (die nicht am Zertifkatehandel teilnehmen müssen, z. B. Investoren) gekauft. Dadurch verknappt sich das Angebot und die Verfplichteten (u. a. Raiffeisengenossenschaften) müssen höhere Preise für die Zertifikate zahlen. Daher fordert der DRV, Dritte vom Handel im eigenen Nahmen auszuschließen und den Handel insgesamt mittelstandsfreundlicher auszugestalten.",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument betrifft die Ausgestaltung des nationalen Emissionshandels (nEHS) und damit die Energie- und Klimapolitik, welche in den Zuständigkeitsbereich der Unterabteilung IIIA fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R004009",
+      "org_name": "AquaVentus Förderverein e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R004009/89820",
+      "regulatory_project_title": "Windenergie-auf-See-Gesetz - WindSeeG",
+      "sending_date": "2026-11-24",
+      "upload_date": "2026-12-07",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/67/1f/882915/Stellungnahme-Gutachten-SG2612070015.pdf",
+      "pdf_pages": 4,
+      "sg_number": "SG2612070015",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612070015",
+      "summary": "Der AquaVentus Förderverein e.V. <b>begrüßt</b> den Gesetzesentwurf zur Optimierung des WindSeeG, <b>schlägt</b> jedoch vier spezifische Anpassungen zur Beschleunigung des Wasserstoff-Markthochlaufs vor. Die Organisation <b>fordert</b> eine Anrechnung von netzangeschlossenen Windenergieanlagen in sonstigen Energiegewinnungsbereichen auf das 70-GW-Ausbauziel. Zudem soll die starre Pilotgrenze für Elektrolyseure gestrichen und durch eine flächenscharfe Festlegung im Flächenentwicklungsplan ersetzt werden. Ein expliziter <b>Anschlussanspruch</b> gegenüber Übertragungsnetzbetreibern soll die Investitionssicherheit für Projekte wie SEN-1 gewährleisten. Schließlich wird ein <b>einheitliches Genehmigungsregime</b> für hybride Wasserstoffleitungen innerhalb der ausschließlichen Wirtschaftszone gefordert, um die Infrastrukturkosten durch eine effizientere Auslastung der Seekabel zu senken.",
+      "register_description": "Der AquaVentus Förderverein e.V. begrüßt den vorliegenden Gesetzesentwurf, mit dem eine Beschleunigung des Wasserstoff-Markthochlaufes ermöglicht wird. Weiterhin ist es zu befürworten, dass die Errichtung von Anlagen für die Wasserstofferzeugung auf See mit Blick auf das zukünftige Energiegesamtsystem im überragenden öffentlichen Interesse liegen. Das passende Auktionsdesign, das den erheblichen Risiken der ersten Projekte Rechnung trägt, ist eine entscheidende Voraussetzung für den erfolgreichen Hochlauf dieser Technologie. Damit ist die Realisierung der Projekte auf den SEN-1 Flächen und der Abtransport der Mengen über eine europäisch angebundene nationale Sammelpipeline sicherzustellen. ",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument adressiert direkt die Ausgestaltung des WindSeeG im Hinblick auf die Anbindung von Wasserstofferzeugungsanlagen auf See, was unter die Themenfelder 'Erneuerbare Energien (national)' und 'Stromerzeugung & Kraftwerke' der Unterabteilung IIIA fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R004009",
+      "org_name": "AquaVentus Förderverein e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R004009/89820",
+      "regulatory_project_title": "Windenergie-auf-See-Gesetz - WindSeeG",
+      "sending_date": "2026-11-16",
+      "upload_date": "2026-12-07",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/a9/2e/882913/Stellungnahme-Gutachten-SG2612070014.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612070014",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612070014",
+      "summary": "Der AquaVentus Förderverein e.V. <b>begrüßt die Öffnung der Offshore-Sektorenkopplung</b> im novellierten WindSeeG-Entwurf, fordert jedoch vier gezielte Anpassungen zur Sicherung der Investierbarkeit. Die Organisation verlangt die <b>Anrechnung netzangeschlossener Anlagen</b> auf das 70-GW-Ausbauziel sowie die Streichung starrer Pilotgrenzen für Wasserstoffprojekte. Zudem wird ein <b>Anschlussanspruch gegenüber Übertragungsnetzbetreibern</b> gefordert, um die Finanzierung von Vorhaben wie SEN-1 zu gewährleisten. Ein <b>einheitliches Genehmigungsregime</b> für Wasserstoffleitungen soll zudem die regulatorische Sicherheit erhöhen. Die Unterzeichner betonen, dass eine hybride Anbindung von Strom und Wasserstoff die <b>Netzauslastung steigert</b> und die Infrastrukturkosten signifikant senkt.",
+      "register_description": "Der AquaVentus Förderverein e.V. begrüßt den vorliegenden Gesetzesentwurf, mit dem eine Beschleunigung des Wasserstoff-Markthochlaufes ermöglicht wird. Weiterhin ist es zu befürworten, dass die Errichtung von Anlagen für die Wasserstofferzeugung auf See mit Blick auf das zukünftige Energiegesamtsystem im überragenden öffentlichen Interesse liegen. Das passende Auktionsdesign, das den erheblichen Risiken der ersten Projekte Rechnung trägt, ist eine entscheidende Voraussetzung für den erfolgreichen Hochlauf dieser Technologie. Damit ist die Realisierung der Projekte auf den SEN-1 Flächen und der Abtransport der Mengen über eine europäisch angebundene nationale Sammelpipeline sicherzustellen. ",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument adressiert direkt die Novelle des WindSeeG und schlägt spezifische Änderungen zur Förderung der Offshore-Sektorenkopplung und Wasserstofferzeugung vor, was in den Zuständigkeitsbereich der Unterabteilung IIIA fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R004009",
+      "org_name": "AquaVentus Förderverein e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R004009/89820",
+      "regulatory_project_title": "Windenergie-auf-See-Gesetz - WindSeeG",
+      "sending_date": "2026-11-04",
+      "upload_date": "2026-12-07",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/53/e0/882911/Stellungnahme-Gutachten-SG2612070013.pdf",
+      "pdf_pages": 1,
+      "sg_number": "SG2612070013",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612070013",
+      "summary": "Der AquaVentus Förderverein e.V. <b>unterstützt</b> die WindSeeG-Novelle und <b>fordert</b> spezifische Anpassungen zur Beschleunigung der Offshore-Wasserstofferzeugung. Der Verein argumentiert, dass die Erzeugung von Wasserstoff auf See industrielle Arbeitsplätze sichert und die Transformation der Stahlindustrie unterstützt. Zudem wird betont, dass kombinierte Anschlusskonzepte den <b>Meeresschutz</b> verbessern, da weniger Konverterplattformen und Kabeltrassen erforderlich sind. Als weiteren Vorteil führt der Verein die <b>Resilienz</b> durch eine physische Absicherung gegen volatile Importmärkte an. Zur Umsetzung werden vier Änderungen vorgeschlagen, darunter die <b>Sektorenkopplung auf Flächen</b> ohne starre Pilotgrenzen. Zudem wird ein <b>Anschlussanspruch</b> an bestehende Konverterstationen sowie ein einheitliches Genehmigungsregime für Wasserstoffleitungen gefordert.",
+      "register_description": "Der AquaVentus Förderverein e.V. begrüßt den vorliegenden Gesetzesentwurf, mit dem eine Beschleunigung des Wasserstoff-Markthochlaufes ermöglicht wird. Weiterhin ist es zu befürworten, dass die Errichtung von Anlagen für die Wasserstofferzeugung auf See mit Blick auf das zukünftige Energiegesamtsystem im überragenden öffentlichen Interesse liegen. Das passende Auktionsdesign, das den erheblichen Risiken der ersten Projekte Rechnung trägt, ist eine entscheidende Voraussetzung für den erfolgreichen Hochlauf dieser Technologie. Damit ist die Realisierung der Projekte auf den SEN-1 Flächen und der Abtransport der Mengen über eine europäisch angebundene nationale Sammelpipeline sicherzustellen. ",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument adressiert zentrale Aspekte der WindSeeG-Novelle, insbesondere die Offshore-Elektrolyse, kombinierte Netzanschlüsse und die Sektorenkopplung, welche direkt in den Zuständigkeitsbereich der Unterabteilung IIIA fallen.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R004009",
+      "org_name": "AquaVentus Förderverein e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R004009/89820",
+      "regulatory_project_title": "Windenergie-auf-See-Gesetz - WindSeeG",
+      "sending_date": "2026-10-16",
+      "upload_date": "2026-12-07",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/be/6b/882909/Stellungnahme-Gutachten-SG2612070012.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612070012",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612070012",
+      "summary": "Der AquaVentus Förderverein e.V. <b>begrüßt die Öffnung der Offshore-Sektorenkopplung</b> im vorliegenden Gesetzentwurf zur WindSeeG-Novelle. Die Organisation betont, dass die <b>Offshore-Wasserstoffproduktion</b> die Auslastung der Seekabel erhöht und die Netto-Infrastrukturkosten signifikant senken kann. Zur praktischen Umsetzung fordert der Verein die <b>Streichung der starren Pilotgrenze</b> von 2,5 Prozent für Elektrolyseure auf See. Zudem wird eine <b>Anrechnung auf das 70-GW-Ziel</b> sowie ein gesicherter Anspruch auf Netzanschluss für sonstige Energiegewinnungsbereiche verlangt. Abschließend plädiert der Verein für ein <b>einheitliches Genehmigungsregime</b> für Wasserstoffleitungen. Die Organisation bietet ihre Expertise für die öffentliche Anhörung im Ausschuss für Wirtschaft und Energie an.",
+      "register_description": "Der AquaVentus Förderverein e.V. begrüßt den vorliegenden Gesetzesentwurf, mit dem eine Beschleunigung des Wasserstoff-Markthochlaufes ermöglicht wird. Weiterhin ist es zu befürworten, dass die Errichtung von Anlagen für die Wasserstofferzeugung auf See mit Blick auf das zukünftige Energiegesamtsystem im überragenden öffentlichen Interesse liegen. Das passende Auktionsdesign, das den erheblichen Risiken der ersten Projekte Rechnung trägt, ist eine entscheidende Voraussetzung für den erfolgreichen Hochlauf dieser Technologie. Damit ist die Realisierung der Projekte auf den SEN-1 Flächen und der Abtransport der Mengen über eine europäisch angebundene nationale Sammelpipeline sicherzustellen. ",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument adressiert direkt die Novellierung des WindSeeG und die regulatorischen Rahmenbedingungen für die Offshore-Wasserstofferzeugung, was in den Zuständigkeitsbereich der Unterabteilung IIIA fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R004009",
+      "org_name": "AquaVentus Förderverein e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R004009/89820",
+      "regulatory_project_title": "Windenergie-auf-See-Gesetz - WindSeeG",
+      "sending_date": "2026-10-09",
+      "upload_date": "2026-12-07",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/d4/d1/882907/Stellungnahme-Gutachten-SG2612070010.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612070010",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612070010",
+      "summary": "Der AquaVentus Förderverein e.V. <b>begrüßt den Gesetzesentwurf</b> zur Offshore-Sektorkopplung, fordert jedoch vier spezifische Anpassungen für den Wasserstoff-Markthochlauf. Der Verein <b>plädiert für die Streichung der starren Pilotgrenze</b> für Elektrolyseure auf regulären Flächen, um einen industriellen Maßstab zu ermöglichen. Zudem wird eine <b>Anrechnung von Windenergieanlagen</b> in sonstigen Energiegewinnungsbereichen auf das 70-GW-Ausbauziel verlangt. Ein weiterer Punkt ist die Schaffung eines <b>Anschlussanspruchs gegenüber Übertragungsnetzbetreibern</b> für diese Bereiche. Abschließend fordert der Verein ein <b>einheitliches Genehmigungsregime</b> für Wasserstoffleitungen, um parallele Verfahren zu vermeiden. Diese Maßnahmen sollen laut Verein die Auslastung der Seekabel erhöhen, Infrastrukturkosten senken und Eingriffe in die Natur minimieren.",
+      "register_description": "Der AquaVentus Förderverein e.V. begrüßt den vorliegenden Gesetzesentwurf, mit dem eine Beschleunigung des Wasserstoff-Markthochlaufes ermöglicht wird. Weiterhin ist es zu befürworten, dass die Errichtung von Anlagen für die Wasserstofferzeugung auf See mit Blick auf das zukünftige Energiegesamtsystem im überragenden öffentlichen Interesse liegen. Das passende Auktionsdesign, das den erheblichen Risiken der ersten Projekte Rechnung trägt, ist eine entscheidende Voraussetzung für den erfolgreichen Hochlauf dieser Technologie. Damit ist die Realisierung der Projekte auf den SEN-1 Flächen und der Abtransport der Mengen über eine europäisch angebundene nationale Sammelpipeline sicherzustellen. ",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument nimmt direkt Stellung zur Novelle des WindSeeG und adressiert zentrale Aspekte der Offshore-Windenergie und Wasserstofferzeugung, welche in den Themenfeldern der Unterabteilung IIIA (Erneuerbare Energien, EU-Wasserstoffmarkt) liegen.",
+      "summary_quelle": "pdf_text",
       "gemini_status": "processed"
     },
     {
@@ -150,6 +507,33 @@
       ],
       "priority": 2,
       "gemini_relevanz": "Das Dokument befasst sich ausschließlich mit der gemeinsamen Marktorganisation für Fischerei- und Aquakulturerzeugnisse. Es besteht kein inhaltlicher Bezug zu den Themenfeldern der Unterabteilung IIIA (Energiepolitik, Strommarkt, Klimaschutz, Energiepreise).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R001376",
+      "org_name": "Deutscher Raiffeisenverband e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001376/89233",
+      "regulatory_project_title": "Gemeinsame Agrarpolitik (GAP) - Vernünftige Rahmenbedingungen für die Agrar- und Ernährungsbranche",
+      "sending_date": "2026-11-05",
+      "upload_date": "2026-12-07",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/8b/82/883005/Stellungnahme-Gutachten-SG2612070020.pdf",
+      "pdf_pages": 3,
+      "sg_number": "SG2612070020",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612070020",
+      "summary": "Der <b>Deutscher Raiffeisenverband e.V.</b> <b>fordert</b> für die Gemeinsame Agrarpolitik (GAP) ab 2028 eine <b>gleichberechtigte Förderung</b> von Agrargenossenschaften. Der Verband lehnt eine <b>Kappung und Degression</b> der Basiszahlungen ab, da diese die strukturelle Vielfalt und die gemeinschaftliche unternehmerische Verantwortung in Agrargenossenschaften nicht berücksichtigen. Zudem wird eine <b>gezielte Förderung des Generationswechsels</b> innerhalb dieser Unternehmensform verlangt, um jungen Landwirten den Einstieg ohne familiäre Hofnachfolge zu erleichtern. Zur Entlastung der Betriebe wird ein <b>spürbarer Bürokratieabbau</b> durch die Nutzung vorhandener Nachweise und Zertifizierungen gefordert. Die GAP soll als eigenständiges und finanziell starkes Instrument erhalten bleiben, um die Leistungen der Landwirtschaft für Ernährungssicherheit und Umwelt zu sichern.",
+      "register_description": "Der DRV fordert eine praxisnahe und wettbewerbsfähige Ausgestaltung der europäischen Gemeinsamen Agrarpolitik in Deutschland, die national vor allem über den GAP-Strategieplan geregelt wird. Der DRV setzt sich unter anderem für eine Sektorförderung Obst und Gemüse ein, den Ausbau der Junglandwirteförderung bei juristischen Personen und eine Reduzierung der Bürokratie.",
+      "recipients": [
+        "BMLEH"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument befasst sich ausschließlich mit agrarpolitischen Förderstrukturen und der Gemeinsamen Agrarpolitik (GAP). Es gibt keinen inhaltlichen Bezug zu den Themenfeldern der Unterabteilung IIIA (Energiepolitik, Strommarkt, Klimaschutz im Energiesektor).",
       "summary_quelle": "pdf_text",
       "gemini_status": "filtered"
     },
@@ -11992,6 +12376,33 @@
       "gemini_status": "cached"
     },
     {
+      "register_number": "R002787",
+      "org_name": "terranets bw GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002787/88040",
+      "regulatory_project_title": "Festlegung der Gesamtkapitalverzinsung (WACC) für Gas und Wasserstoff durch die BNetzA",
+      "sending_date": "2026-10-20",
+      "upload_date": "2026-10-27",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/04/18/883494/Stellungnahme-Gutachten-SG2610270006.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2610270006",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2610270006",
+      "summary": "Die <b>terranets bw GmbH kritisiert</b> den von der Bundesnetzagentur vorgeschlagenen <b>Gesamtkapitalzins (WACC)</b> von 3,76 % als unzureichend für die Finanzierung notwendiger Netzinvestitionen. Das Unternehmen führt an, dass dieser Wert die aktuellen Kapitalmarktbedingungen nicht widerspiegelt und unter der Rendite 15-jähriger Bundesanleihen liegt. Ein beauftragtes Gutachten beziffert den sachgerechten Zinssatz auf 4,79 %, bei einer Verschiebung des Festlegungszeitpunkts auf 2027 sogar auf 5,51 %. Die <b>terranets bw GmbH warnt</b> vor einer <b>Gefährdung der Versorgungssicherheit</b> und des Klimaschutzes durch ausbleibende Investitionen in den Netzausbau. Zudem wird befürchtet, dass eine zu niedrige Verzinsung zu einer <b>Investitionsabwanderung</b> aus dem Gasnetzbereich führen könnte. Das Unternehmen fordert daher eine <b>kapitalmarktgerechte Festlegung</b> des WACC auf 5,51 %.",
+      "register_description": "Die Bundesnetzagentur (BNetzA) ist zuständig für die Festlegung der Gesamtkapitalverzinsung (WACC) für Netzbetreiber Gas in der kommenden 5. Regulierungsrunde. Mit Schreiben an ein stellv. Mitglied des BNetzA Beirats (MdB) soll auf die Notwendigkeit einer auskömmlichen Finanzierung hingewiesen werden.",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument betrifft die regulatorischen Rahmenbedingungen für Gas- und Wasserstoffnetze, welche für die Versorgungssicherheit und die Transformation der Energieinfrastruktur (Sektorkopplung/Wasserstoffhochlauf) zentral sind.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
       "register_number": "R000389",
       "org_name": "Verband Internet Reisevertrieb e. V. ",
       "org_url": "https://www.lobbyregister.bundestag.de/suche/R000389/88073",
@@ -19335,7 +19746,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument adressiert zentrale Aspekte der Klimaschutzpolitik und der Transformation des Energiesystems, die in den Zuständigkeitsbereich des BMWK fallen.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001410",
@@ -19374,7 +19785,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument adressiert die Finanzierung von Klimaschutzmaßnahmen, den Klima- und Transformationsfonds sowie Investitionen in die Dekarbonisierung, welche zentrale Themen der Unterabteilung IIIA sind.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002081",
@@ -39612,6 +40023,41 @@
       "abweichung": true,
       "abweichung_hinweis": "Das Dokument behandelt: Verordnungsermächtigung für ein Verbot von Einweg-E-Zigaretten im Kreislaufwirtschaftsgesetz",
       "abweichung_thema": "Verordnungsermächtigung für ein Verbot von Einweg-E-Zigaretten…"
+    },
+    {
+      "register_number": "R000111",
+      "org_name": "Allianz der öffentlichen Wasserwirtschaft e.V. (AöW)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000111/85224",
+      "regulatory_project_title": "Neufassung der UVgO zur Vereinfachung öffentlicher Beschaffung und Stärkung öffentlich-öffentlicher Zusammenarbeit",
+      "sending_date": "2026-08-28",
+      "upload_date": "2026-08-28",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/27/f5/883428/Stellungnahme-Gutachten-SG2608280011.pdf",
+      "pdf_pages": 4,
+      "sg_number": "SG2608280011",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2608280011",
+      "summary": "Die Allianz der öffentlichen Wasserwirtschaft e.V. <b>begrüßt die Verschlankung</b> der UVgO und das Ziel, Vergabeverfahren bürokratieärmer zu gestalten. Der Verband <b>fordert eine Anhebung der Grenze</b> für öffentlich-öffentliche Kooperationen auf 50 Prozent, um den Gestaltungsspielraum im Unterschwellenbereich besser zu nutzen. Zudem wird eine <b>bundesweite Harmonisierung der Wertgrenzen</b> angestrebt, wobei sich die Neuregelung an den höchsten bereits existierenden Länderwerten orientieren sollte. Die AöW <b>plädiert für die Beibehaltung</b> der VOL/B als bewährten Vertragsrahmen in der neuen Verordnung. Des Weiteren wird eine <b>Anhebung der Wertgrenzen</b> für Verhandlungsvergaben ohne Teilnahmewettbewerb bis zum EU-Schwellenwert befürwortet. Abschließend unterstützt der Verband die <b>Vereinfachung der Dokumentationspflichten</b> sowie die stärkere Nutzung von Eigenerklärungen zur Entlastung der Vergabestellen.",
+      "register_description": "Ziel der Interessenvertretung ist eine praxisgerechte Neufassung der Unterschwellenvergabeordnung (UVgO). Die AöW setzt sich dabei insbesondere für weitergehende Spielräume bei der öffentlich-öffentlichen Zusammenarbeit, erleichterte gemeinsame Beschaffungen und die Öffnung von Rahmenvereinbarungen für weitere öffentliche Auftraggeber ein. Zudem sollen bundesweit möglichst einheitliche und höhere Wertgrenzen sowie einfache und verhältnismäßige Dokumentations- und Nachweispflichten geschaffen werden. Die Regelungen sollen den Gestaltungsspielraum im Unterschwellenbereich konsequent nutzen und die Beschaffung öffentlicher Aufgabenträger vereinfachen.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_OTHER",
+          "label": "Sonstige Interessenbereiche"
+        },
+        {
+          "code": "FOI_EU_DOMESTIC_MARKET",
+          "label": "EU-Binnenmarkt"
+        },
+        {
+          "code": "FOI_ECONOMY_COMPETITION_LAW",
+          "label": "Wettbewerbsrecht"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument befasst sich ausschließlich mit vergaberechtlichen Fragestellungen (UVgO) und enthält keinen inhaltlichen Bezug zu den energiepolitischen Themenfeldern der Unterabteilung IIIA (z.B. Strommarkt, Erneuerbare Energien, Versorgungssicherheit).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
     },
     {
       "register_number": "R000828",
@@ -119419,6 +119865,6 @@
       "abweichung_thema": "Gesetzliche Regelung der Berufsbezeichnungen Gutachter und…"
     }
   ],
-  "gemini_filtered_out": 1378,
+  "gemini_filtered_out": 1381,
   "gemini_legacy_open": 0
 }
