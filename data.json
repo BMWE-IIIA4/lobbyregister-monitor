@@ -1,7 +1,203 @@
 {
-  "generated_at": "2026-12-08T12:47:03.600940+01:00",
-  "newly_added": 15,
+  "generated_at": "2026-12-09T13:33:14.457830+01:00",
+  "newly_added": 13,
   "statements": [
+    {
+      "register_number": "R001879",
+      "org_name": "Deutsches Tiefkühlinstitut e.V. ",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001879/89976",
+      "regulatory_project_title": "Weiterentwicklung der staatlichen Tierhaltungskennzeichnung",
+      "sending_date": "2026-11-12",
+      "upload_date": "2026-12-09",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/58/63/884124/Stellungnahme-Gutachten-SG2612090019.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612090019",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612090019",
+      "summary": "Der Eintrag bezieht sich nicht auf den Entwurf eines Ersten Gesetzes zur Änderung des Tierhaltungskennzeichnungsgesetzes, das eine Verschiebung der Anwendung des Gesetzes auf den 1.3.26 vorsieht, sondern auf die in der BT-Drs. 21/555 verabschiedete Entschließung des Bundestages zur Ausweitung der Tierhaltungskennzeichnung auf verarbeitete Produkte und die Außer-Haus-Verpflegung. Das dti spricht sich gegen eine solche Ausweitung aus.",
+      "register_description": "Der Eintrag bezieht sich nicht auf den Entwurf eines Ersten Gesetzes zur Änderung des Tierhaltungskennzeichnungsgesetzes, das eine Verschiebung der Anwendung des Gesetzes auf den 1.3.26 vorsieht, sondern auf die in der BT-Drs. 21/555 verabschiedete Entschließung des Bundestages zur Ausweitung der Tierhaltungskennzeichnung auf verarbeitete Produkte und die Außer-Haus-Verpflegung. Das dti spricht sich gegen eine solche Ausweitung aus.",
+      "recipients": [
+        "BMLEH"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ECONOMY_COMPETITION_LAW",
+          "label": "Wettbewerbsrecht"
+        }
+      ],
+      "priority": 3,
+      "gemini_status": "pending"
+    },
+    {
+      "register_number": "R003565",
+      "org_name": "Deutscher Bund der verbandlichen Wasserwirtschaft e. V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R003565/89974",
+      "regulatory_project_title": "Verbesserung der Rechts- und Finanzbedingungen der Wasserwirtschaft für schnellere Verfahren, sichere Investitionen, Flächen und Wassermanagement.",
+      "sending_date": "2026-12-04",
+      "upload_date": "2026-12-09",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/e6/10/884238/Stellungnahme-Gutachten-SG2612090018.pdf",
+      "pdf_pages": 4,
+      "sg_number": "SG2612090018",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612090018",
+      "summary": "Der DBVW setzt sich für eine zukunftsfähige, resiliente und regional verankerte Wasserwirtschaft ein. Gefordert werden verlässliche Finanzierung, vereinfachte Verfahren, integriertes Wassermanagement und die Stärkung verbandlicher Strukturen als zentrale Umsetzungspartner.",
+      "register_description": "Der DBVW setzt sich für eine zukunftsfähige, resiliente und regional verankerte Wasserwirtschaft ein. Gefordert werden verlässliche Finanzierung, vereinfachte Verfahren, integriertes Wassermanagement und die Stärkung verbandlicher Strukturen als zentrale Umsetzungspartner.",
+      "recipients": [
+        "BMUKN"
+      ],
+      "fields": [
+        {
+          "code": "FOI_OTHER",
+          "label": "Sonstige Interessenbereiche"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        }
+      ],
+      "priority": 2,
+      "gemini_status": "pending"
+    },
+    {
+      "register_number": "R001376",
+      "org_name": "Deutscher Raiffeisenverband e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001376/89971",
+      "regulatory_project_title": "Stärkung des Mittelstandes durch die Stärkung der Wettbewerbsfähigkeit",
+      "sending_date": "2026-09-10",
+      "upload_date": "2026-12-09",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/28/35/884052/Stellungnahme-Gutachten-SG2612090010.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612090010",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612090010",
+      "summary": "Arbeitsmarkt: Arbeitskräftemangel reduzieren, Arbeitszeitausweitung, Erwerbsmigration, Stärkung Selbstständigkeit und Unternehmertum. Finanzierung: Praktikable Kriterien für nachhaltige Finanzen. Energiepolitik: Nachhaltige Energieversorgung sichern, Ausbau Erneuerbarer Energien, Kostensenkungen beim Strombezug.\r\nRegulatorisches Umfeld: Verschlankungen, Mittelstandsfinanzierung fördern, Bürokratiekosten vermeiden, Eigenständigkeit von Institutionssicherungssystemen und finanzielle Funktionsfähigkeit.\r\nSteuern: Belastungen senken, Komplexität reduzieren, Harmonisierung.\r\nInfrastruktur: bedarfsgerecht modernisieren + ausbauen, langfristige Finanzierungskulisse, Ausbau ÖPNV, Fokus Ländliche Räume, Planungs-, Genehmigungs- und Umsetzungsbeschleunigung, Behörden digitalisieren\r\n",
+      "register_description": "Arbeitsmarkt: Arbeitskräftemangel reduzieren, Arbeitszeitausweitung, Erwerbsmigration, Stärkung Selbstständigkeit und Unternehmertum. Finanzierung: Praktikable Kriterien für nachhaltige Finanzen. Energiepolitik: Nachhaltige Energieversorgung sichern, Ausbau Erneuerbarer Energien, Kostensenkungen beim Strombezug.\r\nRegulatorisches Umfeld: Verschlankungen, Mittelstandsfinanzierung fördern, Bürokratiekosten vermeiden, Eigenständigkeit von Institutionssicherungssystemen und finanzielle Funktionsfähigkeit.\r\nSteuern: Belastungen senken, Komplexität reduzieren, Harmonisierung.\r\nInfrastruktur: bedarfsgerecht modernisieren + ausbauen, langfristige Finanzierungskulisse, Ausbau ÖPNV, Fokus Ländliche Räume, Planungs-, Genehmigungs- und Umsetzungsbeschleunigung, Behörden digitalisieren\r\n",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ECONOMY_COMPETITION_LAW",
+          "label": "Wettbewerbsrecht"
+        },
+        {
+          "code": "FOI_EU_DOMESTIC_MARKET",
+          "label": "EU-Binnenmarkt"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        }
+      ],
+      "priority": 1,
+      "gemini_status": "pending"
+    },
+    {
+      "register_number": "R001348",
+      "org_name": "Shell Deutschland GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001348/89959",
+      "regulatory_project_title": "Reform des EU ETS I",
+      "sending_date": "2026-11-24",
+      "upload_date": "2026-12-09",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/db/50/883928/Stellungnahme-Gutachten-SG2612090004.pdf",
+      "pdf_pages": 4,
+      "sg_number": "SG2612090004",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612090004",
+      "summary": "Shell setzt sich für eine Reform des EU-Emissionshandelssystems (EU ETS I) ein, die Klimaschutz, industrielle Wettbewerbsfähigkeit und wirksamen Carbon-Leakage-Schutz miteinander verbindet. Angestrebt werden insbesondere eine wettbewerbsfähige Ausgestaltung der kostenlosen Zuteilung und der Benchmarks ohne unverhältnismäßige zusätzliche Konditionalitäten, eine Weiterentwicklung der Marktstabilitätsreserve und des langfristigen Emissionspfads sowie die Integration von CO2-Entnahmen in das EU ETS. Zudem sollen ein wirksamer Carbon-Leakage-Schutz im Zusammenspiel mit dem CBAM und geeignete Rahmenbedingungen für Investitionen in die industrielle Dekarbonisierung sichergestellt werden.",
+      "register_description": "Shell setzt sich für eine Reform des EU-Emissionshandelssystems (EU ETS I) ein, die Klimaschutz, industrielle Wettbewerbsfähigkeit und wirksamen Carbon-Leakage-Schutz miteinander verbindet. Angestrebt werden insbesondere eine wettbewerbsfähige Ausgestaltung der kostenlosen Zuteilung und der Benchmarks ohne unverhältnismäßige zusätzliche Konditionalitäten, eine Weiterentwicklung der Marktstabilitätsreserve und des langfristigen Emissionspfads sowie die Integration von CO2-Entnahmen in das EU ETS. Zudem sollen ein wirksamer Carbon-Leakage-Schutz im Zusammenspiel mit dem CBAM und geeignete Rahmenbedingungen für Investitionen in die industrielle Dekarbonisierung sichergestellt werden.",
+      "recipients": [
+        "BMUKN",
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        },
+        {
+          "code": "FOI_ENERGY_OTHER",
+          "label": "Energie (sonstige)"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        }
+      ],
+      "priority": 1,
+      "gemini_status": "pending"
+    },
+    {
+      "register_number": "R001354",
+      "org_name": "Deutsche Shell Holding GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001354/89958",
+      "regulatory_project_title": "Reform des EU ETS I",
+      "sending_date": "2026-11-24",
+      "upload_date": "2026-12-09",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/54/39/883915/Stellungnahme-Gutachten-SG2612090003.pdf",
+      "pdf_pages": 4,
+      "sg_number": "SG2612090003",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612090003",
+      "summary": "Shell setzt sich für eine Reform des EU-Emissionshandelssystems (EU ETS I) ein, die Klimaschutz, industrielle Wettbewerbsfähigkeit und wirksamen Carbon-Leakage-Schutz miteinander verbindet. Angestrebt werden insbesondere eine wettbewerbsfähige Ausgestaltung der kostenlosen Zuteilung und der Benchmarks ohne unverhältnismäßige zusätzliche Konditionalitäten, eine Weiterentwicklung der Marktstabilitätsreserve und des langfristigen Emissionspfads sowie die Integration von CO2-Entnahmen in das EU ETS. Zudem sollen ein wirksamer Carbon-Leakage-Schutz im Zusammenspiel mit dem CBAM und geeignete Rahmenbedingungen für Investitionen in die industrielle Dekarbonisierung sichergestellt werden.",
+      "register_description": "Shell setzt sich für eine Reform des EU-Emissionshandelssystems (EU ETS I) ein, die Klimaschutz, industrielle Wettbewerbsfähigkeit und wirksamen Carbon-Leakage-Schutz miteinander verbindet. Angestrebt werden insbesondere eine wettbewerbsfähige Ausgestaltung der kostenlosen Zuteilung und der Benchmarks ohne unverhältnismäßige zusätzliche Konditionalitäten, eine Weiterentwicklung der Marktstabilitätsreserve und des langfristigen Emissionspfads sowie die Integration von CO2-Entnahmen in das EU ETS. Zudem sollen ein wirksamer Carbon-Leakage-Schutz im Zusammenspiel mit dem CBAM und geeignete Rahmenbedingungen für Investitionen in die industrielle Dekarbonisierung sichergestellt werden.",
+      "recipients": [
+        "BMUKN",
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        }
+      ],
+      "priority": 1,
+      "gemini_status": "pending"
+    },
+    {
+      "register_number": "R001376",
+      "org_name": "Deutscher Raiffeisenverband e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001376/89971",
+      "regulatory_project_title": "Marine-Loophole schließen ",
+      "sending_date": "2026-12-03",
+      "upload_date": "2026-12-09",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/06/f5/883885/Stellungnahme-Gutachten-SG2612090002.pdf",
+      "pdf_pages": 3,
+      "sg_number": "SG2612090002",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612090002",
+      "summary": "Die Verzerrung des THG-Quotenhandels durch die legale, jedoch nicht intendierte und sachwidrige Anrechnung von in der Schifffahrt eingesetzten erneuerbaren Energieträgern auf die THG-Quote nimmt an Bedeutung zu. Durch eine Versteuerung dieser Energieträger bei späterer Energiesteuerrückerstattung sind sie sowohl auf die THG-Quote als auch die Verpflichtungen der FuelEU Maritime-Verordnung anrechenbar, wodurch derselbe Energieträger doppelt gezählt wird. Dies schafft u.a. eine widersinnige Quersubventionierung erneuerbarer Energieträger in der Schifffahrt durch den Straßenverkehr und führt weiterhin zu deutlich sinkenden Quotenpreisen. Dies führt wiederum dazu, dass zahlreiche Projekte im Bereich der Erneuerbaren Energie in ihrer Rentabilitä",
+      "register_description": "Die Verzerrung des THG-Quotenhandels durch die legale, jedoch nicht intendierte und sachwidrige Anrechnung von in der Schifffahrt eingesetzten erneuerbaren Energieträgern auf die THG-Quote nimmt an Bedeutung zu. Durch eine Versteuerung dieser Energieträger bei späterer Energiesteuerrückerstattung sind sie sowohl auf die THG-Quote als auch die Verpflichtungen der FuelEU Maritime-Verordnung anrechenbar, wodurch derselbe Energieträger doppelt gezählt wird. Dies schafft u.a. eine widersinnige Quersubventionierung erneuerbarer Energieträger in der Schifffahrt durch den Straßenverkehr und führt weiterhin zu deutlich sinkenden Quotenpreisen. Dies führt wiederum dazu, dass zahlreiche Projekte im Bereich der Erneuerbaren Energie in ihrer Rentabilitä",
+      "recipients": [
+        "BMLEH",
+        "BMUKN",
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        }
+      ],
+      "priority": 1,
+      "gemini_status": "pending"
+    },
     {
       "register_number": "R002787",
       "org_name": "terranets bw GmbH",
@@ -37,7 +233,127 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt die Auswirkungen des EU-Industrial Accelerator Acts auf die Wettbewerbsfähigkeit öffentlicher Energieunternehmen bei der Beschaffung von Netto-Null-Technologien und Netzinfrastruktur, was in den Zuständigkeitsbereich der Unterabteilung IIIA (EU-Energiepolitik/Strommarkt) fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
+    },
+    {
+      "register_number": "R007414",
+      "org_name": "Bundesarbeitsgemeinschaft der Schwerbehindertenvertretungen in Deutschland e. V. (BSD)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R007414/89935",
+      "regulatory_project_title": "Schutz von Beschäftigten mit Schwerbehinderung bei der Ausweitung der sachgrundlosen Befristung (BR-Drs. 707/26)",
+      "sending_date": "2026-12-02",
+      "upload_date": "2026-12-08",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/43/15/883741/Stellungnahme-Gutachten-SG2612080028.pdf",
+      "pdf_pages": 10,
+      "sg_number": "SG2612080028",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612080028",
+      "summary": "Ziel ist, Beschäftigte mit Schwerbehinderung und ihnen gleichgestellte Menschen mit Behinderung von der erweiterten sachgrundlosen Befristung nach § 24 TzBfG-E auszunehmen, die Beteiligung der Schwerbehindertenvertretung vor Abschluss, Verlängerung und Nichtverlängerung einer Befristung in § 178 Abs. 2 SGB IX zu regeln, eine Anzeige des Befristungsendes an das Integrationsamt in § 173 Abs. 4 SGB IX einzuführen, an der Schriftform der Befristungsabrede festzuhalten, in § 14 Abs. 3 KSchG-E klarzustellen, dass der besondere Kündigungsschutz nach dem SGB IX unberührt bleibt, sowie eine Folgenabschätzung für Menschen mit Behinderung und eine Auswertung bis Ende 2029 zu ergänzen.",
+      "register_description": "Ziel ist, Beschäftigte mit Schwerbehinderung und ihnen gleichgestellte Menschen mit Behinderung von der erweiterten sachgrundlosen Befristung nach § 24 TzBfG-E auszunehmen, die Beteiligung der Schwerbehindertenvertretung vor Abschluss, Verlängerung und Nichtverlängerung einer Befristung in § 178 Abs. 2 SGB IX zu regeln, eine Anzeige des Befristungsendes an das Integrationsamt in § 173 Abs. 4 SGB IX einzuführen, an der Schriftform der Befristungsabrede festzuhalten, in § 14 Abs. 3 KSchG-E klarzustellen, dass der besondere Kündigungsschutz nach dem SGB IX unberührt bleibt, sowie eine Folgenabschätzung für Menschen mit Behinderung und eine Auswertung bis Ende 2029 zu ergänzen.",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_OTHER",
+          "label": "Sonstige Interessenbereiche"
+        }
+      ],
+      "priority": 3,
+      "gemini_status": "pending"
+    },
+    {
+      "register_number": "R007610",
+      "org_name": "Bundesverband Kältemittel Wirtschaft (BVKMW)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R007610/89929",
+      "regulatory_project_title": "Auswirkungen des geplanten PFAS-Verbots für die F-Gas-Branche / PFAS-Beschränkungsverfahren im Rahmen der REACH-Verordnung",
+      "sending_date": "2026-09-23",
+      "upload_date": "2026-12-08",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/9e/a9/883695/Stellungnahme-Gutachten-SG2612080025.pdf",
+      "pdf_pages": 8,
+      "sg_number": "SG2612080025",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612080025",
+      "summary": "Der Bundesverband Kältemittel Wirtschaft verfolgt die laufenden Beratungen zu einer möglichen PFAS-Beschränkung unter REACH. Eine solche Regelung könnte auch zahlreiche fluorierte Kältemittel betreffen und damit die Verfügbarkeit von Kältemitteln für die Branche beeinflussen. Der Verband bringt die Perspektive der Kältemittelwirtschaft in die Diskussion ein und setzt sich dafür ein, die praktischen und wirtschaftlichen Folgen möglicher Beschränkungen angemessen zu berücksichtigen. Mit einer Entscheidung der Europäischen Kommission wird nach derzeitigem Stand 2027 gerechnet.",
+      "register_description": "Der Bundesverband Kältemittel Wirtschaft verfolgt die laufenden Beratungen zu einer möglichen PFAS-Beschränkung unter REACH. Eine solche Regelung könnte auch zahlreiche fluorierte Kältemittel betreffen und damit die Verfügbarkeit von Kältemitteln für die Branche beeinflussen. Der Verband bringt die Perspektive der Kältemittelwirtschaft in die Diskussion ein und setzt sich dafür ein, die praktischen und wirtschaftlichen Folgen möglicher Beschränkungen angemessen zu berücksichtigen. Mit einer Entscheidung der Europäischen Kommission wird nach derzeitigem Stand 2027 gerechnet.",
+      "recipients": [
+        "BKAmt",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        }
+      ],
+      "priority": 2,
+      "gemini_status": "pending"
+    },
+    {
+      "register_number": "R003052",
+      "org_name": "RheinEnergie AG",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R003052/89907",
+      "regulatory_project_title": "Änderung der IAA  sodass Klimaschutz- und Industrieziele verfolgt werden, ohne öffentliche geprägte Energieunternehmen zu benachteiligen ",
+      "sending_date": "2026-12-01",
+      "upload_date": "2026-12-08",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/7f/a5/883558/Stellungnahme-Gutachten-SG2612080017.pdf",
+      "pdf_pages": 4,
+      "sg_number": "SG2612080017",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612080017",
+      "summary": "Ziel der Interessenvertretung ist es, dass sich die Bundesregierung für eine Anpassung des IAA einsetzt. Es sollen faire Wettbewerbsbedingungen zwischen öffentlichen und privaten Unternehmen erhalten bleiben, zusätzliche Kosten und Bürokratie reduziert werden,\r\nder Ausbau der Energie- und Netzinfrastruktur nicht verteuert oder verzögert wird und industriepolitische Ziele stärker über Förderprogramme und Investitionsanreize statt über Vergabevorgaben erreicht werden. Wesentliche Forderungen sind, dass Batteriespeicher von Art. 25 a ausgenommen werden, der Ausschluss von Stromnetztechnologien aus den Union-Origin-Anforderungen des Art. 25 a und das öffentliche Energieunternehmen wesentlichen geringere Kostenobergrenzen benötigen.",
+      "register_description": "Ziel der Interessenvertretung ist es, dass sich die Bundesregierung für eine Anpassung des IAA einsetzt. Es sollen faire Wettbewerbsbedingungen zwischen öffentlichen und privaten Unternehmen erhalten bleiben, zusätzliche Kosten und Bürokratie reduziert werden,\r\nder Ausbau der Energie- und Netzinfrastruktur nicht verteuert oder verzögert wird und industriepolitische Ziele stärker über Förderprogramme und Investitionsanreize statt über Vergabevorgaben erreicht werden. Wesentliche Forderungen sind, dass Batteriespeicher von Art. 25 a ausgenommen werden, der Ausschluss von Stromnetztechnologien aus den Union-Origin-Anforderungen des Art. 25 a und das öffentliche Energieunternehmen wesentlichen geringere Kostenobergrenzen benötigen.",
+      "recipients": [
+        "BKAmt",
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        },
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        }
+      ],
+      "priority": 1,
+      "gemini_status": "pending"
+    },
+    {
+      "register_number": "R000534",
+      "org_name": "Bundesverband der Deutschen Industrie e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000534/89876",
+      "regulatory_project_title": "Nationale Luftfahrtstrategie: Wettbewerbsfähigkeit stärken, Klimaneutralität ermöglichen",
+      "sending_date": "2026-05-11",
+      "upload_date": "2026-12-08",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/51/5a/883896/Stellungnahme-Gutachten-SG2612080006.pdf",
+      "pdf_pages": 9,
+      "sg_number": "SG2612080006",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612080006",
+      "summary": "Hohe Standortkosten und eine einseitige Regulierung belasten die Luftverkehrswirtschaft und führen zu einem Rückgang an Konnektivität. Die Transformation zur Klimaneutralität erfordert gleichzeitig Investitionen seitens Fluggesellschaften, Flughäfen, Flugzeug- und Triebwerkherstellern und deren vorgelagerter Zuliefererkette. Darüber müssen militärische Fähigkeiten gestärkt werden. Damit die deutsche Luftfahrt im Wettbewerb bestehen kann, braucht es wettbewerbsfähige Standortkosten, eine leistungsfähige Forschungs- und Technologieförderung, eine wettbewerbsneutrale europäische Klimaschutzregulierung im Luftverkehr, Rahmenbedingungen, die den Hochlauf nachhaltiger Flugkraftstoffe unterstützen sowie einen konsequenten Bürokratieabbau und den Verzicht auf nationale Sonderwege.",
+      "register_description": "Hohe Standortkosten und eine einseitige Regulierung belasten die Luftverkehrswirtschaft und führen zu einem Rückgang an Konnektivität. Die Transformation zur Klimaneutralität erfordert gleichzeitig Investitionen seitens Fluggesellschaften, Flughäfen, Flugzeug- und Triebwerkherstellern und deren vorgelagerter Zuliefererkette. Darüber müssen militärische Fähigkeiten gestärkt werden. Damit die deutsche Luftfahrt im Wettbewerb bestehen kann, braucht es wettbewerbsfähige Standortkosten, eine leistungsfähige Forschungs- und Technologieförderung, eine wettbewerbsneutrale europäische Klimaschutzregulierung im Luftverkehr, Rahmenbedingungen, die den Hochlauf nachhaltiger Flugkraftstoffe unterstützen sowie einen konsequenten Bürokratieabbau und den Verzicht auf nationale Sonderwege.",
+      "recipients": [
+        "BMVg",
+        "BMV",
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_status": "pending"
     },
     {
       "register_number": "R000111",
@@ -69,6 +385,66 @@
       "abweichung": true,
       "abweichung_hinweis": "Das Dokument behandelt wasserpolitische Forderungen für die UN-Wasserkonferenz 2026 und hat keinen inhaltlichen Bezug zu den Themenfeldern der Unterabteilung IIIA des BMWK.",
       "abweichung_thema": "Wasserressourcen und Menschenrechte",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R002288",
+      "org_name": "Deutscher Mieterbund e.V. (DMB)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002288/89932",
+      "regulatory_project_title": "Mieterschutz bei der Umsetzung der Grüngasquote berücksichtigen",
+      "sending_date": "2026-10-29",
+      "upload_date": "2026-12-08",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/40/6e/883710/Stellungnahme-Gutachten-SG2612080026.pdf",
+      "pdf_pages": 8,
+      "sg_number": "SG2612080026",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612080026",
+      "summary": "Laut Registerangabe zum Regelungsvorhaben fordert der Deutsche Mieterbund eine <b>hälftige Aufteilung der Kosten</b> der Grüngasquote in vermieteten Wohngebäuden. Damit soll sichergestellt werden, dass die <b>Mieterschutzregelungen</b> des Gebäudemodernisierungsgesetzes durch die Anrechnung der <b>Grüngasquote</b> nicht ausgehebelt werden.",
+      "register_description": "Das Bundeskabinett hat im Oktober 2026 die Eckpunkte für die Grüngasquote vorgestellt. Diese sehen unter anderem vor, dass die Grüngasquote auf die Biotreppe des Gebäudemodernisierungsgesetz angerechnet werden kann. Es muss sichergestellt werden, dass damit nicht die bestehenden Mieterschutzregelungen des GModG ausgehebelt werden. Der DMB fordert daher eine hälftige Aufteilung der Kosten der Grüngasquote in vermieteten Wohngebäuden, sowohl für neu eingebaute Heizungen als auch Bestandsheizungen.",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Vorhaben betrifft primär mietrechtliche Aspekte und das Gebäudemodernisierungsgesetz, welche explizit als nicht relevant für die Unterabteilung IIIA definiert sind.",
+      "summary_quelle": "register",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R000534",
+      "org_name": "Bundesverband der Deutschen Industrie e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000534/89876",
+      "regulatory_project_title": "NIS-2-Änderungsrichtlinie vereinfachen und europäische Cybersicherheitsanforderungen harmonisieren",
+      "sending_date": "2026-04-20",
+      "upload_date": "2026-12-08",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/3e/b9/883898/Stellungnahme-Gutachten-SG2612080007.pdf",
+      "pdf_pages": 12,
+      "sg_number": "SG2612080007",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612080007",
+      "summary": "Der Bundesverband der Deutschen Industrie <b>begrüßt</b> den Kommissionsvorschlag zur <b>Vereinfachung</b> und Harmonisierung der NIS-2-Richtlinie. Der Verband <b>fordert</b> eine <b>maximale Harmonisierung</b> bei Meldefristen und Schwellenwerten für Cybervorfälle, um bürokratische Belastungen zu reduzieren. Zudem wird eine <b>risikobasierte Differenzierung</b> zwischen wesentlichen und wichtigen Einrichtungen sowie ein robusterer <b>Haftungsschutz</b> für Unternehmen angemahnt. Die Nutzung europäischer Cybersicherheits-Zertifizierungssysteme soll weiterhin auf <b>freiwilliger Basis</b> erfolgen. Schließlich wird eine klare Abgrenzung der Zuständigkeiten zwischen nationalen Behörden und der ENISA verlangt, um Doppelstrukturen zu vermeiden.",
+      "register_description": "Im Rahmen der Vereinfachungsagenda hat die Europäische Kommission die NIS-2-Änderungsrichtlinie vorgeschlagen. Der BDI unterstützt das Ansinnen der EU-Kommission, die Umsetzung der NIS-2-Richtlinie zu entbürokratisieren. Um dieses Ziel zu erreichen, sind weitere Anpassungen erforderlich, wie beispielsweise die Harmonisierung der Schwellenwerte und Fristen für die Meldung von Cybervorfällen, die Gewährleistung einer einheitlichen Anwendung des Grundsatzes der Hauptniederlassung, die Verbesserung des vorgeschlagenen Rahmens für die Erhebung von Daten zu Ransomware-Angriffen, die Einführung eines robusteren Haftungsschutzes für Unternehmen sowie die Beibehaltung des freiwilligen Charakters der europäischen Zertifizierungssysteme für Cybersicherheit.",
+      "recipients": [
+        "BMI",
+        "BMDS",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument befasst sich mit der Cybersicherheit von Unternehmen und der NIS-2-Richtlinie. Diese Themen fallen nicht in die Zuständigkeit der Unterabteilung IIIA des BMWK, die sich auf Energiepolitik, Strommarktregulierung und Erneuerbare Energien konzentriert.",
+      "summary_quelle": "pdf_text",
       "gemini_status": "filtered"
     },
     {
@@ -227,7 +603,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument nimmt direkt Stellung zum Referentenentwurf der KWKG-Novelle, welche unter die Themenfelder 'Stromerzeugung & Kraftwerke' sowie 'Klimaschutz & Energiewende' der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002571",
@@ -256,7 +632,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument adressiert direkt die EU-Emissionshandelsrichtlinie (ETS 1) sowie die Wettbewerbsfähigkeit der Industrie durch Strompreise und Dekarbonisierungsvorgaben, was in den Zuständigkeitsbereich der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001376",
@@ -283,7 +659,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert die EEG-Novelle und die Förderung von Biogasanlagen, was direkt unter die Themenfelder 'Erneuerbare Energien (national)' und 'Stromerzeugung & Kraftwerke' der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001376",
@@ -314,7 +690,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die Treibhausgasminderungsquote im Verkehr und damit die EU-Klimapolitik sowie die Rahmenbedingungen für erneuerbare Kraftstoffe, welche in den Themenfeldern der Unterabteilung IIIA verankert sind.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001376",
@@ -341,7 +717,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument betrifft die Ausgestaltung des nationalen Emissionshandels (nEHS) und damit die Energie- und Klimapolitik, welche in den Zuständigkeitsbereich der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R004009",
@@ -368,7 +744,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt die Ausgestaltung des WindSeeG im Hinblick auf die Anbindung von Wasserstofferzeugungsanlagen auf See, was unter die Themenfelder 'Erneuerbare Energien (national)' und 'Stromerzeugung & Kraftwerke' der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R004009",
@@ -395,7 +771,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt die Novelle des WindSeeG und schlägt spezifische Änderungen zur Förderung der Offshore-Sektorenkopplung und Wasserstofferzeugung vor, was in den Zuständigkeitsbereich der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R004009",
@@ -422,7 +798,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert zentrale Aspekte der WindSeeG-Novelle, insbesondere die Offshore-Elektrolyse, kombinierte Netzanschlüsse und die Sektorenkopplung, welche direkt in den Zuständigkeitsbereich der Unterabteilung IIIA fallen.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R004009",
@@ -449,7 +825,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt die Novellierung des WindSeeG und die regulatorischen Rahmenbedingungen für die Offshore-Wasserstofferzeugung, was in den Zuständigkeitsbereich der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R004009",
@@ -476,7 +852,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument nimmt direkt Stellung zur Novelle des WindSeeG und adressiert zentrale Aspekte der Offshore-Windenergie und Wasserstofferzeugung, welche in den Themenfeldern der Unterabteilung IIIA (Erneuerbare Energien, EU-Wasserstoffmarkt) liegen.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R007116",
@@ -1160,6 +1536,34 @@
       ],
       "priority": 2,
       "gemini_relevanz": "Das Dokument befasst sich ausschließlich mit abfallwirtschaftlichen Regelungen zur Vermeidung von Lebensmittelverschwendung. Es besteht kein inhaltlicher Bezug zu den Themenfeldern der Unterabteilung IIIA (Energiepolitik, Strommarkt, Erneuerbare Energien, Klimaschutz im Sinne der Energiewende).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R005670",
+      "org_name": "Bosch Health Campus GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R005670/89427",
+      "regulatory_project_title": "Weiterentwicklung und Neuausrichtung von Prävention und Gesundheitsförderung",
+      "sending_date": "2026-10-13",
+      "upload_date": "2026-12-03",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/c8/6f/883584/Stellungnahme-Gutachten-SG2612030003.pdf",
+      "pdf_pages": 18,
+      "sg_number": "SG2612030003",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612030003",
+      "summary": "Die <b>Bosch Health Campus GmbH unterstützt</b> die geplante <b>Neuausrichtung der Prävention</b> und Gesundheitsförderung im Rahmen des Präventionsgesetzes. Das Unternehmen <b>fordert</b>, das Ziel <b>„Mehr gesunde Lebensjahre für alle“</b> als übergeordneten Maßstab für das Gesundheitssystem zu verankern. Zudem wird eine Abkehr von der rein krankheitsorientierten Logik hin zu einer <b>Investition in Gesundheitszugewinne</b> empfohlen. Zur Umsetzung werden fünf Hebel identifiziert, darunter die Stärkung der <b>Gesundheitskompetenz</b> sowie die Nutzung von <b>Digitalisierung und KI</b>. Abschließend plädiert das Unternehmen für <b>populationsbezogene Finanzierungsmodelle</b> und eine stärkere Einbindung kommunaler Strukturen in die Primärversorgung.",
+      "register_description": "Der Bosch Health Campus unterstützt die Weiterentwicklung des PrävG (§ 20 ff. SGB V) zur Neuausrichtung und nachhaltigen Verankerung wirksamer Prävention und Gesundheitsförderung. Im Fokus stehen: „Mehr gesunde Lebensjahre für alle“ als messbares strategisches Ziel, klare Verantwortlichkeiten und ressortübergreifende Zusammenarbeit, personalisierte und datengestützte Prävention durch Digitalisierung und KI, Stärkung der Gesundheitskompetenz, Einführung populationsbezogener Finanzierungsmodelle, Orientierung an patienten- und bevölkerungsbezogenen Gesundheitsgewinnen, Stärkung der multiprofessionellen Primärversorgung sowie verbindliche Einbindung von Kommunen, ÖGD, Schulen, Betrieben und weiteren Lebenswelten in regionale Präventionsstrukturen.",
+      "recipients": [
+        "BMG",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_OTHER",
+          "label": "Sonstige Interessenbereiche"
+        }
+      ],
+      "priority": 3,
+      "gemini_relevanz": "Das Dokument befasst sich ausschließlich mit gesundheitspolitischen Maßnahmen und der Reform des Präventionsgesetzes. Es gibt keinen inhaltlichen Bezug zu den Themenfeldern der Unterabteilung IIIA (Energiepolitik, Strommarkt, Klimaschutz im Energiesektor).",
       "summary_quelle": "pdf_text",
       "gemini_status": "filtered"
     },
@@ -12400,7 +12804,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die regulatorischen Rahmenbedingungen für Gas- und Wasserstoffnetze, welche für die Versorgungssicherheit und die Transformation der Energieinfrastruktur (Sektorkopplung/Wasserstoffhochlauf) zentral sind.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000389",
@@ -38472,7 +38876,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert Wettbewerbsverzerrungen durch EU-Vergabevorgaben für Energieunternehmen, was direkt die Themenfelder EU-Energiepolitik, Strommarktregulierung und Infrastrukturausbau betrifft.",
       "gemini_status": "cached",
-      "register_description": "Ziel der Interessenvertretung ist es, dass sich die Bundesregierung für eine Anpassung des IAA einsetzt. Es sollen faire Wettbewerbsbedingungen zwischen öffentlichen und privaten Unternehmen erhalten bleiben, zusätzliche Kosten und Bürokratie reduziert werden,\r\nder Ausbau der Energie- und Netzinfrastruktur nicht verteuert oder verzögert wird und industriepolitische Ziele stärker über Förderprogramme und Investitionsanreize statt über Vergabevorgaben erreicht werden.",
+      "register_description": "Ziel der Interessenvertretung ist es, dass sich die Bundesregierung für eine Anpassung des IAA einsetzt. Es sollen faire Wettbewerbsbedingungen zwischen öffentlichen und privaten Unternehmen erhalten bleiben, zusätzliche Kosten und Bürokratie reduziert werden,\r\nder Ausbau der Energie- und Netzinfrastruktur nicht verteuert oder verzögert wird und industriepolitische Ziele stärker über Förderprogramme und Investitionsanreize statt über Vergabevorgaben erreicht werden. Wesentliche Forderungen sind, dass Batteriespeicher von Art. 25 a ausgenommen werden, der Ausschluss von Stromnetztechnologien aus den Union-Origin-Anforderungen des Art. 25 a und das öffentliche Energieunternehmen wesentlichen geringere Kostenobergrenzen benötigen.",
       "summary_quelle": "pdf_text"
     },
     {
@@ -47861,7 +48265,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument nimmt detailliert Stellung zum Referentenentwurf des EEG 2027, welches ein zentrales Regelungsvorhaben der Unterabteilung IIIA (Erneuerbare Energien) darstellt.",
       "gemini_status": "cached",
-      "register_description": "Novelle des EEG",
+      "register_description": "In einer Stellungnahme hat das IKEM den vorliegenden Referentenentwurf für das EEG 2027 untersucht und bewertet ihn trotz einzelner Verbesserungen weiterhin als unzureichend. Aus Sicht des IKEM besteht insbesondere bei kleinen Photovoltaikanlagen das Risiko, dass die regulatorische Transformation schneller erfolgt als die Entwicklung der hierfür notwendigen Marktstrukturen.",
       "summary_quelle": "pdf_text"
     },
     {
@@ -119865,6 +120269,6 @@
       "abweichung_thema": "Gesetzliche Regelung der Berufsbezeichnungen Gutachter und…"
     }
   ],
-  "gemini_filtered_out": 1381,
+  "gemini_filtered_out": 1384,
   "gemini_legacy_open": 0
 }

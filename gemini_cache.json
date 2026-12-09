@@ -44610,5 +44610,44 @@
     "abweichung": false,
     "abweichung_hinweis": "",
     "geprueft_am": "2026-12-08"
+  },
+  "SG2612080026": {
+    "relevant": false,
+    "relevanz_grund": "Das Vorhaben betrifft primär mietrechtliche Aspekte und das Gebäudemodernisierungsgesetz, welche explizit als nicht relevant für die Unterabteilung IIIA definiert sind.",
+    "zusammenfassung": "Laut Registerangabe zum Regelungsvorhaben fordert der Deutsche Mieterbund eine <b>hälftige Aufteilung der Kosten</b> der Grüngasquote in vermieteten Wohngebäuden. Damit soll sichergestellt werden, dass die <b>Mieterschutzregelungen</b> des Gebäudemodernisierungsgesetzes durch die Anrechnung der <b>Grüngasquote</b> nicht ausgehebelt werden.",
+    "quelle": "register",
+    "hauptgegenstand": "",
+    "bezug": "unbekannt",
+    "hauptgesetz": "",
+    "thema_kurz": "",
+    "abweichung": false,
+    "abweichung_hinweis": "",
+    "geprueft_am": "2026-12-09"
+  },
+  "SG2612080007": {
+    "relevant": false,
+    "relevanz_grund": "Das Dokument befasst sich mit der Cybersicherheit von Unternehmen und der NIS-2-Richtlinie. Diese Themen fallen nicht in die Zuständigkeit der Unterabteilung IIIA des BMWK, die sich auf Energiepolitik, Strommarktregulierung und Erneuerbare Energien konzentriert.",
+    "zusammenfassung": "Der Bundesverband der Deutschen Industrie <b>begrüßt</b> den Kommissionsvorschlag zur <b>Vereinfachung</b> und Harmonisierung der NIS-2-Richtlinie. Der Verband <b>fordert</b> eine <b>maximale Harmonisierung</b> bei Meldefristen und Schwellenwerten für Cybervorfälle, um bürokratische Belastungen zu reduzieren. Zudem wird eine <b>risikobasierte Differenzierung</b> zwischen wesentlichen und wichtigen Einrichtungen sowie ein robusterer <b>Haftungsschutz</b> für Unternehmen angemahnt. Die Nutzung europäischer Cybersicherheits-Zertifizierungssysteme soll weiterhin auf <b>freiwilliger Basis</b> erfolgen. Schließlich wird eine klare Abgrenzung der Zuständigkeiten zwischen nationalen Behörden und der ENISA verlangt, um Doppelstrukturen zu vermeiden.",
+    "quelle": "pdf_text",
+    "hauptgegenstand": "Änderung der NIS-2-Richtlinie",
+    "bezug": "kern",
+    "hauptgesetz": "NIS-2",
+    "thema_kurz": "NIS-2-Änderungsrichtlinie Cybersicherheit",
+    "abweichung": false,
+    "abweichung_hinweis": "",
+    "geprueft_am": "2026-12-09"
+  },
+  "SG2612030003": {
+    "relevant": false,
+    "relevanz_grund": "Das Dokument befasst sich ausschließlich mit gesundheitspolitischen Maßnahmen und der Reform des Präventionsgesetzes. Es gibt keinen inhaltlichen Bezug zu den Themenfeldern der Unterabteilung IIIA (Energiepolitik, Strommarkt, Klimaschutz im Energiesektor).",
+    "zusammenfassung": "Die <b>Bosch Health Campus GmbH unterstützt</b> die geplante <b>Neuausrichtung der Prävention</b> und Gesundheitsförderung im Rahmen des Präventionsgesetzes. Das Unternehmen <b>fordert</b>, das Ziel <b>„Mehr gesunde Lebensjahre für alle“</b> als übergeordneten Maßstab für das Gesundheitssystem zu verankern. Zudem wird eine Abkehr von der rein krankheitsorientierten Logik hin zu einer <b>Investition in Gesundheitszugewinne</b> empfohlen. Zur Umsetzung werden fünf Hebel identifiziert, darunter die Stärkung der <b>Gesundheitskompetenz</b> sowie die Nutzung von <b>Digitalisierung und KI</b>. Abschließend plädiert das Unternehmen für <b>populationsbezogene Finanzierungsmodelle</b> und eine stärkere Einbindung kommunaler Strukturen in die Primärversorgung.",
+    "quelle": "pdf_text",
+    "hauptgegenstand": "Weiterentwicklung des Präventionsgesetzes (PrävG)",
+    "bezug": "kern",
+    "hauptgesetz": "PrävG",
+    "thema_kurz": "Neuausrichtung der Prävention",
+    "abweichung": false,
+    "abweichung_hinweis": "",
+    "geprueft_am": "2026-12-09"
   }
 }
