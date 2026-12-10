@@ -1,7 +1,748 @@
 {
-  "generated_at": "2026-12-09T13:33:14.457830+01:00",
-  "newly_added": 13,
+  "generated_at": "2026-12-10T16:13:16.543924+01:00",
+  "newly_added": 25,
   "statements": [
+    {
+      "register_number": "R002747",
+      "org_name": "Vereinigung der Fernleitungsnetzbetreiber Gas e.V. (FNB Gas e.V.)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002747/90077",
+      "regulatory_project_title": "Weiterentwicklung der Instrumente zur Gewährleistung der Versorgungssicherheit mit Erdgas",
+      "sending_date": "2026-12-08",
+      "upload_date": "2026-12-10",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/bc/ba/885119/Stellungnahme-Gutachten-SG2612100064.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612100064",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612100064",
+      "summary": "FNB Gas setzt sich für die Weiterentwicklung der gesetzlichen und regulatorischen Rahmenbedingungen zur Gewährleistung der Versorgungssicherheit mit Erdgas ein. Vor dem Hintergrund veränderter Marktbedingungen und geopolitischer Herausforderungen werden Vorschläge für geeignete Instrumente zur Stärkung der Krisenvorsorge und der marktlichen Wintervorsorge unterbreitet. Neben einer speicherbasierten Sicherheitsreserve fordert FNB Gas eine Lieferantenverpflichtung zur Gasspeicherung. ",
+      "register_description": "FNB Gas setzt sich für die Weiterentwicklung der gesetzlichen und regulatorischen Rahmenbedingungen zur Gewährleistung der Versorgungssicherheit mit Erdgas ein. Vor dem Hintergrund veränderter Marktbedingungen und geopolitischer Herausforderungen werden Vorschläge für geeignete Instrumente zur Stärkung der Krisenvorsorge und der marktlichen Wintervorsorge unterbreitet. Neben einer speicherbasierten Sicherheitsreserve fordert FNB Gas eine Lieferantenverpflichtung zur Gasspeicherung. ",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ENERGY_FOSSILE",
+          "label": "Fossile Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_status": "pending"
+    },
+    {
+      "register_number": "R000567",
+      "org_name": "DIRK - Deutscher Investor Relations Verband e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000567/90034",
+      "regulatory_project_title": "BürMoG: Neufassung des Paragraf 34 WpHG: Schaffung rechtssicherer Übergangsregelungen für Altfälle und Vermeidung rückwirkender Meldepflichten",
+      "sending_date": "2026-12-10",
+      "upload_date": "2026-12-10",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/02/ca/885073/Stellungnahme-Gutachten-SG2612100060.pdf",
+      "pdf_pages": 4,
+      "sg_number": "SG2612100060",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612100060",
+      "summary": "Der DIRK setzt sich im Rahmen des BürMoG für rechtssichere Übergangsregelungen bei der Neufassung des § 34 WpHG ein. Ziel ist die Schaffung eines Bestandsschutzes für Altfälle, der Ausschluss rückwirkender Nachmelde- und Korrekturpflichten sowie die Einbeziehung sämtlicher betroffener Zurechnungstatbestände. Darüber hinaus werden die gesetzliche Bestätigung der Einzelfallausnahme und eine Beschränkung des Rechtsverlusts nach § 44 WpHG auf das Stimmrecht oder zumindest eine Anknüpfung an Vorsatz angestrebt.",
+      "register_description": "Der DIRK setzt sich im Rahmen des BürMoG für rechtssichere Übergangsregelungen bei der Neufassung des § 34 WpHG ein. Ziel ist die Schaffung eines Bestandsschutzes für Altfälle, der Ausschluss rückwirkender Nachmelde- und Korrekturpflichten sowie die Einbeziehung sämtlicher betroffener Zurechnungstatbestände. Darüber hinaus werden die gesetzliche Bestätigung der Einzelfallausnahme und eine Beschränkung des Rechtsverlusts nach § 44 WpHG auf das Stimmrecht oder zumindest eine Anknüpfung an Vorsatz angestrebt.",
+      "recipients": [
+        "BMF"
+      ],
+      "fields": [
+        {
+          "code": "FOI_OTHER",
+          "label": "Sonstige Interessenbereiche"
+        }
+      ],
+      "priority": 3,
+      "gemini_status": "pending"
+    },
+    {
+      "register_number": "R000872",
+      "org_name": "Zentralverband der deutschen Werbewirtschaft ZAW e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000872/90064",
+      "regulatory_project_title": "Digital Fairness Act (DFA)",
+      "sending_date": "2026-12-02",
+      "upload_date": "2026-12-10",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/e6/ad/884975/Stellungnahme-Gutachten-SG2612100049.pdf",
+      "pdf_pages": 21,
+      "sg_number": "SG2612100049",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612100049",
+      "summary": "Interessenvertretung im Zusammenhang mit der Erarbeitung und Ausgestaltung des Digital Fairness Act (DFA) der Europäischen Union. Die Werbewirtschaft setzt sich dafür ein, auf eine praxisgerechte, rechtssichere und verhältnismäßige Ausgestaltung der geplanten Regelungen hinzuwirken, sowie Doppelungen zu bereits bestehenden Vorschriften zu vermeiden. Besonderes Interesse hat der ZAW an der Ausgestaltung der Regelungen zum Thema Influencer Marketing, Dark Patterns und Personalisierung. Die Umwandlung der UGP-Richtlinie in eine Verordnung hält der ZAW nicht für notwendig.",
+      "register_description": "Interessenvertretung im Zusammenhang mit der Erarbeitung und Ausgestaltung des Digital Fairness Act (DFA) der Europäischen Union. Die Werbewirtschaft setzt sich dafür ein, auf eine praxisgerechte, rechtssichere und verhältnismäßige Ausgestaltung der geplanten Regelungen hinzuwirken, sowie Doppelungen zu bereits bestehenden Vorschriften zu vermeiden. Besonderes Interesse hat der ZAW an der Ausgestaltung der Regelungen zum Thema Influencer Marketing, Dark Patterns und Personalisierung. Die Umwandlung der UGP-Richtlinie in eine Verordnung hält der ZAW nicht für notwendig.",
+      "recipients": [
+        "BKAmt",
+        "BMJV",
+        "BMDS",
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_status": "pending"
+    },
+    {
+      "register_number": "R001063",
+      "org_name": "Germanwatch",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001063/90058",
+      "regulatory_project_title": "Umweltschützer*innen und andere Betroffene vor Einschüchterungsklagen schützen - Nationale Umsetzung der europäischen Anti-SLAPP-Richtlinie",
+      "sending_date": "2026-11-03",
+      "upload_date": "2026-12-10",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/69/9d/884948/Stellungnahme-Gutachten-SG2612100046.pdf",
+      "pdf_pages": 1,
+      "sg_number": "SG2612100046",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612100046",
+      "summary": "Germanwatch setzt sich für einen wirksamen Schutz von Betroffenen vor Einschüchterungsklagen ein und für eine ambitionierte Umsetzung der europäischen Richtlinie 2024/1069 des Europäischen Parlaments und des Rates vom 11. April 2024 über den Schutz von Personen, die sich öffentlich beteiligen, vor offensichtlich unbegründeten Klagen oder missbräuchlichen Gerichtsverfahren („strategische Klagen gegen öffentliche Beteiligung“) in nationales Recht.",
+      "register_description": "Germanwatch setzt sich für einen wirksamen Schutz von Betroffenen vor Einschüchterungsklagen ein und für eine ambitionierte Umsetzung der europäischen Richtlinie 2024/1069 des Europäischen Parlaments und des Rates vom 11. April 2024 über den Schutz von Personen, die sich öffentlich beteiligen, vor offensichtlich unbegründeten Klagen oder missbräuchlichen Gerichtsverfahren („strategische Klagen gegen öffentliche Beteiligung“) in nationales Recht.",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        }
+      ],
+      "priority": 2,
+      "gemini_status": "pending"
+    },
+    {
+      "register_number": "R001063",
+      "org_name": "Germanwatch",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001063/90058",
+      "regulatory_project_title": "Schutz von Klima, Menschenrechten und Umwelt im Mehrjährigen Finanzrahmen der EU",
+      "sending_date": "2026-09-14",
+      "upload_date": "2026-12-10",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/b6/76/884946/Stellungnahme-Gutachten-SG2612100044.pdf",
+      "pdf_pages": 3,
+      "sg_number": "SG2612100044",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612100044",
+      "summary": "Zukunft gestalten mit Verantwortung: Ein fairer und effektiver EU-Haushalt im Dienst von Mensch, Klima, Natur und Umwelt",
+      "register_description": "Zukunft gestalten mit Verantwortung: Ein fairer und effektiver EU-Haushalt im Dienst von Mensch, Klima, Natur und Umwelt",
+      "recipients": [
+        "BKAmt",
+        "BMF",
+        "BMZ"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        }
+      ],
+      "priority": 2,
+      "gemini_status": "pending"
+    },
+    {
+      "register_number": "R001063",
+      "org_name": "Germanwatch",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001063/90058",
+      "regulatory_project_title": "Einführung einer Übergewinnsteuer auf Einnahmen aus fossilen Brennstoffen",
+      "sending_date": "2026-11-24",
+      "upload_date": "2026-12-10",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/7a/cf/884954/Stellungnahme-Gutachten-SG2612100043.pdf",
+      "pdf_pages": 26,
+      "sg_number": "SG2612100043",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612100043",
+      "summary": "Germanwatch fordert, dass von EU-Ebene aus Übergewinne fossiler Energieunternehmen besteuert werden. Eine europäische Lösung bleibt die beste Option: Sie ist schwerer zu umgehen, sichert gleiche Wettbewerbsbedingungen im Binnenmarkt und erschließt höhere Einnahmen. Das heißt nicht, dass Deutschland nicht auch eigenständig handeln kann, wie es mehrere andere europäische Länder bereits getan haben.",
+      "register_description": "Germanwatch fordert, dass von EU-Ebene aus Übergewinne fossiler Energieunternehmen besteuert werden. Eine europäische Lösung bleibt die beste Option: Sie ist schwerer zu umgehen, sichert gleiche Wettbewerbsbedingungen im Binnenmarkt und erschließt höhere Einnahmen. Das heißt nicht, dass Deutschland nicht auch eigenständig handeln kann, wie es mehrere andere europäische Länder bereits getan haben.",
+      "recipients": [
+        "BKAmt",
+        "BMF",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        }
+      ],
+      "priority": 2,
+      "gemini_status": "pending"
+    },
+    {
+      "register_number": "R001063",
+      "org_name": "Germanwatch",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001063/90058",
+      "regulatory_project_title": "Ausbau und Modernisierung der Stromverteilnetze im Sinne der Energiewende beschleunigen",
+      "sending_date": "2026-11-06",
+      "upload_date": "2026-12-10",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/4f/a4/884952/Stellungnahme-Gutachten-SG2612100042.pdf",
+      "pdf_pages": 9,
+      "sg_number": "SG2612100042",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612100042",
+      "summary": "Germanwatch setzt sich dafür ein, das Netzanschlusspaket der Bundesregierung sowie das geplante Verteilnetzpaket möglichst ambitioniert ausgestaltet werden, um die Integration neuer Verbraucher, Erzeuger und Stromspeicher in das Netz zu beschleunigen und die Kosten der Stromnetztransformation zu reduzieren.",
+      "register_description": "Germanwatch setzt sich dafür ein, das Netzanschlusspaket der Bundesregierung sowie das geplante Verteilnetzpaket möglichst ambitioniert ausgestaltet werden, um die Integration neuer Verbraucher, Erzeuger und Stromspeicher in das Netz zu beschleunigen und die Kosten der Stromnetztransformation zu reduzieren.",
+      "recipients": [
+        "BMF",
+        "BMUKN",
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        }
+      ],
+      "priority": 2,
+      "gemini_status": "pending"
+    },
+    {
+      "register_number": "R001063",
+      "org_name": "Germanwatch",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001063/90058",
+      "regulatory_project_title": "Ausbau und Modernisierung der Stromverteilnetze im Sinne der Energiewende beschleunigen",
+      "sending_date": "2026-10-05",
+      "upload_date": "2026-12-10",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/ce/e6/884950/Stellungnahme-Gutachten-SG2612100040.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612100040",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612100040",
+      "summary": "Germanwatch setzt sich dafür ein, das Netzanschlusspaket der Bundesregierung sowie das geplante Verteilnetzpaket möglichst ambitioniert ausgestaltet werden, um die Integration neuer Verbraucher, Erzeuger und Stromspeicher in das Netz zu beschleunigen und die Kosten der Stromnetztransformation zu reduzieren.",
+      "register_description": "Germanwatch setzt sich dafür ein, das Netzanschlusspaket der Bundesregierung sowie das geplante Verteilnetzpaket möglichst ambitioniert ausgestaltet werden, um die Integration neuer Verbraucher, Erzeuger und Stromspeicher in das Netz zu beschleunigen und die Kosten der Stromnetztransformation zu reduzieren.",
+      "recipients": [
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        }
+      ],
+      "priority": 2,
+      "gemini_status": "pending"
+    },
+    {
+      "register_number": "R001510",
+      "org_name": "Stiftung KlimaWirtschaft",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001510/90053",
+      "regulatory_project_title": "EEG-Novelle 2027: Investitionsrahmen für erneuerbare Energien sichern, Dach-PV erhalten, Ausbau systemdienlich steuern",
+      "sending_date": "2026-06-03",
+      "upload_date": "2026-12-10",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/39/04/884903/Stellungnahme-Gutachten-SG2612100036.pdf",
+      "pdf_pages": 88,
+      "sg_number": "SG2612100036",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612100036",
+      "summary": "Änderung des Regierungsentwurfs: Differenzverträge (CfD) mit Erlöskorridor und Übergangsregeln ausgestalten; staatliche Absicherung für Stromlieferverträge (PPA) schaffen; Drei-Parteien-Verträge zwischen Staat, Erzeugern und energieintensiver Industrie verankern; Förderung kleiner Dach-PV-Anlagen beibehalten statt streichen; zusätzliche Ausschreibungsmengen für Wind an Land absichern; Strommengenpfad (§ 4a EEG) weiterentwickeln statt streichen; Resilienzausschreibungen für Freiflächen-PV auf mindestens 6.000 MW jährlich aufstocken.",
+      "register_description": "Änderung des Regierungsentwurfs: Differenzverträge (CfD) mit Erlöskorridor und Übergangsregeln ausgestalten; staatliche Absicherung für Stromlieferverträge (PPA) schaffen; Drei-Parteien-Verträge zwischen Staat, Erzeugern und energieintensiver Industrie verankern; Förderung kleiner Dach-PV-Anlagen beibehalten statt streichen; zusätzliche Ausschreibungsmengen für Wind an Land absichern; Strommengenpfad (§ 4a EEG) weiterentwickeln statt streichen; Resilienzausschreibungen für Freiflächen-PV auf mindestens 6.000 MW jährlich aufstocken.",
+      "recipients": [
+        "BKAmt"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_status": "pending"
+    },
+    {
+      "register_number": "R001510",
+      "org_name": "Stiftung KlimaWirtschaft",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001510/90053",
+      "regulatory_project_title": "Mobilisierung öffentlicher und privater Investitionen für Modernisierung und Klimaneutralität (Doppelte Investitionsoffensive)",
+      "sending_date": "2026-11-09",
+      "upload_date": "2026-12-10",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/79/78/884836/Stellungnahme-Gutachten-SG2612100029.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612100029",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612100029",
+      "summary": "Änderung des SVIKG: verbindliche Definition der Zusätzlichkeit (Referenzpfad mittelfristige Finanzplanung vor Auflage des Sondervermögens), jährliche Prüfung durch unabhängiges Gremium mit automatischer Nachsteuerung, Anhebung der Investitionsquote, verbindliche Klima- und Nachhaltigkeitskriterien auch für SVIK-Mittel von Ländern und Kommunen. Rücknahme der Umleitung von 2,7 Mrd. Euro ETS-Erlösen aus dem KTF in den Kernhaushalt, deutliche Erhöhung der Verpflichtungsermächtigungen für Klimaschutzverträge und Industriedekarbonisierung. KTFG: gesetzliche Verstetigung der Zweckbindung der Emissionshandelserlöse, Ausrichtung der Ausgaben an nachweisbarer Klimawirkung. Reform der Fiskalregeln: investitionsfreundliche Fiskalregel mit Unterscheidung investiver und konsumtiver Ausgaben.",
+      "register_description": "Änderung des SVIKG: verbindliche Definition der Zusätzlichkeit (Referenzpfad mittelfristige Finanzplanung vor Auflage des Sondervermögens), jährliche Prüfung durch unabhängiges Gremium mit automatischer Nachsteuerung, Anhebung der Investitionsquote, verbindliche Klima- und Nachhaltigkeitskriterien auch für SVIK-Mittel von Ländern und Kommunen. Rücknahme der Umleitung von 2,7 Mrd. Euro ETS-Erlösen aus dem KTF in den Kernhaushalt, deutliche Erhöhung der Verpflichtungsermächtigungen für Klimaschutzverträge und Industriedekarbonisierung. KTFG: gesetzliche Verstetigung der Zweckbindung der Emissionshandelserlöse, Ausrichtung der Ausgaben an nachweisbarer Klimawirkung. Reform der Fiskalregeln: investitionsfreundliche Fiskalregel mit Unterscheidung investiver und konsumtiver Ausgaben.",
+      "recipients": [
+        "BKAmt",
+        "BMF",
+        "BMUKN",
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_OTHER",
+          "label": "Sonstige Interessenbereiche"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        },
+        {
+          "code": "FOI_ENERGY_FOSSILE",
+          "label": "Fossile Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_status": "pending"
+    },
+    {
+      "register_number": "R001510",
+      "org_name": "Stiftung KlimaWirtschaft",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001510/90053",
+      "regulatory_project_title": "Netzanschlusspaket: Netzanschlüsse beschleunigen und nach klaren Kriterien priorisieren, Belastungen für Erzeuger begrenzen",
+      "sending_date": "2026-10-05",
+      "upload_date": "2026-12-10",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/2b/59/884838/Stellungnahme-Gutachten-SG2612100028.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612100028",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612100028",
+      "summary": "Änderung des Regierungsentwurfs: knappe Netzkapazitäten nach Planungsreife, Realisierungswahrscheinlichkeit und Systemnutzen statt nach dem Windhundprinzip vergeben; Priorisierungskriterien politisch festlegen, mit Vorrang für ortsgebundene Transformationsprojekte; bundesweit einheitliche Anschlussverfahren mit verbindlichen Fristen; Redispatch-Vorbehalte deckeln und Entschädigung regeln; Baukostenzuschüsse klar zwischen Gesetzgeber und Bundesnetzagentur abgrenzen; Überbauung von Netzverknüpfungspunkten erleichtern; Dialogprozess zum Verteilnetzpaket aufsetzen.",
+      "register_description": "Änderung des Regierungsentwurfs: knappe Netzkapazitäten nach Planungsreife, Realisierungswahrscheinlichkeit und Systemnutzen statt nach dem Windhundprinzip vergeben; Priorisierungskriterien politisch festlegen, mit Vorrang für ortsgebundene Transformationsprojekte; bundesweit einheitliche Anschlussverfahren mit verbindlichen Fristen; Redispatch-Vorbehalte deckeln und Entschädigung regeln; Baukostenzuschüsse klar zwischen Gesetzgeber und Bundesnetzagentur abgrenzen; Überbauung von Netzverknüpfungspunkten erleichtern; Dialogprozess zum Verteilnetzpaket aufsetzen.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_status": "pending"
+    },
+    {
+      "register_number": "R001510",
+      "org_name": "Stiftung KlimaWirtschaft",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001510/90053",
+      "regulatory_project_title": "Mobilisierung öffentlicher und privater Investitionen für Modernisierung und Klimaneutralität (Doppelte Investitionsoffensive)",
+      "sending_date": "2026-09-29",
+      "upload_date": "2026-12-10",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/50/b7/884834/Stellungnahme-Gutachten-SG2612100027.pdf",
+      "pdf_pages": 7,
+      "sg_number": "SG2612100027",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612100027",
+      "summary": "Änderung des SVIKG: verbindliche Definition der Zusätzlichkeit (Referenzpfad mittelfristige Finanzplanung vor Auflage des Sondervermögens), jährliche Prüfung durch unabhängiges Gremium mit automatischer Nachsteuerung, Anhebung der Investitionsquote, verbindliche Klima- und Nachhaltigkeitskriterien auch für SVIK-Mittel von Ländern und Kommunen. Rücknahme der Umleitung von 2,7 Mrd. Euro ETS-Erlösen aus dem KTF in den Kernhaushalt, deutliche Erhöhung der Verpflichtungsermächtigungen für Klimaschutzverträge und Industriedekarbonisierung. KTFG: gesetzliche Verstetigung der Zweckbindung der Emissionshandelserlöse, Ausrichtung der Ausgaben an nachweisbarer Klimawirkung. Reform der Fiskalregeln: investitionsfreundliche Fiskalregel mit Unterscheidung investiver und konsumtiver Ausgaben.",
+      "register_description": "Änderung des SVIKG: verbindliche Definition der Zusätzlichkeit (Referenzpfad mittelfristige Finanzplanung vor Auflage des Sondervermögens), jährliche Prüfung durch unabhängiges Gremium mit automatischer Nachsteuerung, Anhebung der Investitionsquote, verbindliche Klima- und Nachhaltigkeitskriterien auch für SVIK-Mittel von Ländern und Kommunen. Rücknahme der Umleitung von 2,7 Mrd. Euro ETS-Erlösen aus dem KTF in den Kernhaushalt, deutliche Erhöhung der Verpflichtungsermächtigungen für Klimaschutzverträge und Industriedekarbonisierung. KTFG: gesetzliche Verstetigung der Zweckbindung der Emissionshandelserlöse, Ausrichtung der Ausgaben an nachweisbarer Klimawirkung. Reform der Fiskalregeln: investitionsfreundliche Fiskalregel mit Unterscheidung investiver und konsumtiver Ausgaben.",
+      "recipients": [
+        "BMF"
+      ],
+      "fields": [
+        {
+          "code": "FOI_OTHER",
+          "label": "Sonstige Interessenbereiche"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        },
+        {
+          "code": "FOI_ENERGY_FOSSILE",
+          "label": "Fossile Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_status": "pending"
+    },
+    {
+      "register_number": "R001510",
+      "org_name": "Stiftung KlimaWirtschaft",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001510/90053",
+      "regulatory_project_title": "Mobilisierung öffentlicher und privater Investitionen für Modernisierung und Klimaneutralität (Doppelte Investitionsoffensive)",
+      "sending_date": "2026-08-28",
+      "upload_date": "2026-12-10",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/6d/31/884832/Stellungnahme-Gutachten-SG2612100025.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612100025",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612100025",
+      "summary": "Änderung des SVIKG: verbindliche Definition der Zusätzlichkeit (Referenzpfad mittelfristige Finanzplanung vor Auflage des Sondervermögens), jährliche Prüfung durch unabhängiges Gremium mit automatischer Nachsteuerung, Anhebung der Investitionsquote, verbindliche Klima- und Nachhaltigkeitskriterien auch für SVIK-Mittel von Ländern und Kommunen. Rücknahme der Umleitung von 2,7 Mrd. Euro ETS-Erlösen aus dem KTF in den Kernhaushalt, deutliche Erhöhung der Verpflichtungsermächtigungen für Klimaschutzverträge und Industriedekarbonisierung. KTFG: gesetzliche Verstetigung der Zweckbindung der Emissionshandelserlöse, Ausrichtung der Ausgaben an nachweisbarer Klimawirkung. Reform der Fiskalregeln: investitionsfreundliche Fiskalregel mit Unterscheidung investiver und konsumtiver Ausgaben.",
+      "register_description": "Änderung des SVIKG: verbindliche Definition der Zusätzlichkeit (Referenzpfad mittelfristige Finanzplanung vor Auflage des Sondervermögens), jährliche Prüfung durch unabhängiges Gremium mit automatischer Nachsteuerung, Anhebung der Investitionsquote, verbindliche Klima- und Nachhaltigkeitskriterien auch für SVIK-Mittel von Ländern und Kommunen. Rücknahme der Umleitung von 2,7 Mrd. Euro ETS-Erlösen aus dem KTF in den Kernhaushalt, deutliche Erhöhung der Verpflichtungsermächtigungen für Klimaschutzverträge und Industriedekarbonisierung. KTFG: gesetzliche Verstetigung der Zweckbindung der Emissionshandelserlöse, Ausrichtung der Ausgaben an nachweisbarer Klimawirkung. Reform der Fiskalregeln: investitionsfreundliche Fiskalregel mit Unterscheidung investiver und konsumtiver Ausgaben.",
+      "recipients": [
+        "BMF",
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_OTHER",
+          "label": "Sonstige Interessenbereiche"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        },
+        {
+          "code": "FOI_ENERGY_FOSSILE",
+          "label": "Fossile Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_status": "pending"
+    },
+    {
+      "register_number": "R001510",
+      "org_name": "Stiftung KlimaWirtschaft",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001510/90053",
+      "regulatory_project_title": "Vergabebeschleunigungsgesetz zur Schaffung von Leitmärkten für klimafreundliche Produkte",
+      "sending_date": "2026-08-06",
+      "upload_date": "2026-12-10",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/85/2c/884830/Stellungnahme-Gutachten-SG2612100024.pdf",
+      "pdf_pages": 6,
+      "sg_number": "SG2612100024",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612100024",
+      "summary": "Ziel des Regelungsvorhabens ist es, die im Koalitionsvertrag angelegte Schaffung von Leitmärkten für klimafreundliche Produkte umzusetzen. Mit dem Vergabebeschleunigungsgesetz wird die Bundesregierung ermächtigt, durch Rechtsverordnungen mit Zustimmung des Bundesrates die Einzelheiten zur Vergabe von öffentlichen Aufträgen zu regeln. Dies umfasst unter anderem die Regelung verpflichtender Anforderungen an die Klimafreundlichkeit bei der Beschaffung von Leistungen.",
+      "register_description": "Ziel des Regelungsvorhabens ist es, die im Koalitionsvertrag angelegte Schaffung von Leitmärkten für klimafreundliche Produkte umzusetzen. Mit dem Vergabebeschleunigungsgesetz wird die Bundesregierung ermächtigt, durch Rechtsverordnungen mit Zustimmung des Bundesrates die Einzelheiten zur Vergabe von öffentlichen Aufträgen zu regeln. Dies umfasst unter anderem die Regelung verpflichtender Anforderungen an die Klimafreundlichkeit bei der Beschaffung von Leistungen.",
+      "recipients": [
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        }
+      ],
+      "priority": 2,
+      "gemini_status": "pending"
+    },
+    {
+      "register_number": "R000552",
+      "org_name": "Verband der Hersteller von Textil-, Papier-, Leder- und Pelzhilfs- und -farbmitteln, Tensiden, Komplexbildnern, Antimikrobiellen Mitteln, Polymeren Flockungsmitteln, Kosmetischen Rohstoffen und Pharmazeutischen Hilfsstoffen oder verwandten Produkten e. V. - Verband TEGEWA e. V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000552/90038",
+      "regulatory_project_title": "Regelungsvorhaben zur Detergenzien-Verordnung",
+      "sending_date": "2026-11-20",
+      "upload_date": "2026-12-10",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/0b/9b/884768/Stellungnahme-Gutachten-SG2612100021.pdf",
+      "pdf_pages": 10,
+      "sg_number": "SG2612100021",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612100021",
+      "summary": "Am 28.4.23 hat die EU KOM einen Vorschlag zur Revision der VO über Detergenzien vorgelegt. Ziel der Revision ist es, die derzeitigen Vorschriften für den Verkauf und den freien Verkehr von Detergenzien in der EU zu vereinfachen.\r\nEine wichtige Ergänzung in der überarbeiteten VO ist die explizite Nennung von Tensiden. Tenside sind jedoch bereits in einem hohen Maß über EU REACH and EU CLP gut geregelt. \r\nTEGEWA arbeitet in dieser Revision eng mit der CESIO, dem Europäischen Verband für Tenside, zusammen und möchte die Behörden in Bezug auf eine praktikable und praktische Implementierung auf nationaler und europäischer Ebene begleiten, kommentieren und unterstützen.",
+      "register_description": "Am 28.4.23 hat die EU KOM einen Vorschlag zur Revision der VO über Detergenzien vorgelegt. Ziel der Revision ist es, die derzeitigen Vorschriften für den Verkauf und den freien Verkehr von Detergenzien in der EU zu vereinfachen.\r\nEine wichtige Ergänzung in der überarbeiteten VO ist die explizite Nennung von Tensiden. Tenside sind jedoch bereits in einem hohen Maß über EU REACH and EU CLP gut geregelt. \r\nTEGEWA arbeitet in dieser Revision eng mit der CESIO, dem Europäischen Verband für Tenside, zusammen und möchte die Behörden in Bezug auf eine praktikable und praktische Implementierung auf nationaler und europäischer Ebene begleiten, kommentieren und unterstützen.",
+      "recipients": [
+        "BMUKN",
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_status": "pending"
+    },
+    {
+      "register_number": "R001510",
+      "org_name": "Stiftung KlimaWirtschaft",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001510/90053",
+      "regulatory_project_title": "Netzanschlusspaket: Netzanschlüsse beschleunigen und nach klaren Kriterien priorisieren, Belastungen für Erzeuger begrenzen",
+      "sending_date": "2026-07-22",
+      "upload_date": "2026-12-10",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/f4/8e/884750/Stellungnahme-Gutachten-SG2612100020.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612100020",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612100020",
+      "summary": "Änderung des Regierungsentwurfs: knappe Netzkapazitäten nach Planungsreife, Realisierungswahrscheinlichkeit und Systemnutzen statt nach dem Windhundprinzip vergeben; Priorisierungskriterien politisch festlegen, mit Vorrang für ortsgebundene Transformationsprojekte; bundesweit einheitliche Anschlussverfahren mit verbindlichen Fristen; Redispatch-Vorbehalte deckeln und Entschädigung regeln; Baukostenzuschüsse klar zwischen Gesetzgeber und Bundesnetzagentur abgrenzen; Überbauung von Netzverknüpfungspunkten erleichtern; Dialogprozess zum Verteilnetzpaket aufsetzen.",
+      "register_description": "Änderung des Regierungsentwurfs: knappe Netzkapazitäten nach Planungsreife, Realisierungswahrscheinlichkeit und Systemnutzen statt nach dem Windhundprinzip vergeben; Priorisierungskriterien politisch festlegen, mit Vorrang für ortsgebundene Transformationsprojekte; bundesweit einheitliche Anschlussverfahren mit verbindlichen Fristen; Redispatch-Vorbehalte deckeln und Entschädigung regeln; Baukostenzuschüsse klar zwischen Gesetzgeber und Bundesnetzagentur abgrenzen; Überbauung von Netzverknüpfungspunkten erleichtern; Dialogprozess zum Verteilnetzpaket aufsetzen.",
+      "recipients": [
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_status": "pending"
+    },
+    {
+      "register_number": "R001510",
+      "org_name": "Stiftung KlimaWirtschaft",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001510/90053",
+      "regulatory_project_title": "Netzanschlusspaket: Netzanschlüsse beschleunigen und nach klaren Kriterien priorisieren, Belastungen für Erzeuger begrenzen",
+      "sending_date": "2026-07-22",
+      "upload_date": "2026-12-10",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/92/e9/884748/Stellungnahme-Gutachten-SG2612100018.pdf",
+      "pdf_pages": 3,
+      "sg_number": "SG2612100018",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612100018",
+      "summary": "Änderung des Regierungsentwurfs: knappe Netzkapazitäten nach Planungsreife, Realisierungswahrscheinlichkeit und Systemnutzen statt nach dem Windhundprinzip vergeben; Priorisierungskriterien politisch festlegen, mit Vorrang für ortsgebundene Transformationsprojekte; bundesweit einheitliche Anschlussverfahren mit verbindlichen Fristen; Redispatch-Vorbehalte deckeln und Entschädigung regeln; Baukostenzuschüsse klar zwischen Gesetzgeber und Bundesnetzagentur abgrenzen; Überbauung von Netzverknüpfungspunkten erleichtern; Dialogprozess zum Verteilnetzpaket aufsetzen.",
+      "register_description": "Änderung des Regierungsentwurfs: knappe Netzkapazitäten nach Planungsreife, Realisierungswahrscheinlichkeit und Systemnutzen statt nach dem Windhundprinzip vergeben; Priorisierungskriterien politisch festlegen, mit Vorrang für ortsgebundene Transformationsprojekte; bundesweit einheitliche Anschlussverfahren mit verbindlichen Fristen; Redispatch-Vorbehalte deckeln und Entschädigung regeln; Baukostenzuschüsse klar zwischen Gesetzgeber und Bundesnetzagentur abgrenzen; Überbauung von Netzverknüpfungspunkten erleichtern; Dialogprozess zum Verteilnetzpaket aufsetzen.",
+      "recipients": [
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_status": "pending"
+    },
+    {
+      "register_number": "R000552",
+      "org_name": "Verband der Hersteller von Textil-, Papier-, Leder- und Pelzhilfs- und -farbmitteln, Tensiden, Komplexbildnern, Antimikrobiellen Mitteln, Polymeren Flockungsmitteln, Kosmetischen Rohstoffen und Pharmazeutischen Hilfsstoffen oder verwandten Produkten e. V. - Verband TEGEWA e. V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000552/90038",
+      "regulatory_project_title": "Verordnung (EU) 2023/1115 (EUDR)",
+      "sending_date": "2026-11-20",
+      "upload_date": "2026-12-10",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/0f/2d/884770/Stellungnahme-Gutachten-SG2612100017.pdf",
+      "pdf_pages": 6,
+      "sg_number": "SG2612100017",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612100017",
+      "summary": "Die EU-Kommission plant eine Änderung der Verordnung (EU) 2023/1115 (EUDR), die verbindliche Sorgfaltspflichten für entwaldungsfreie Lieferketten vorsieht. TEGEWA begleitet die Anpassung der EU-Entwaldungsverordnung, insbesondere die Überprüfung des Anwendungsbereichs und die Ausgestaltung praktikabler Übergangsregelungen, um Umweltziele mit der Wettbewerbsfähigkeit der chemischen Industrie in Einklang zu bringen.",
+      "register_description": "Die EU-Kommission plant eine Änderung der Verordnung (EU) 2023/1115 (EUDR), die verbindliche Sorgfaltspflichten für entwaldungsfreie Lieferketten vorsieht. TEGEWA begleitet die Anpassung der EU-Entwaldungsverordnung, insbesondere die Überprüfung des Anwendungsbereichs und die Ausgestaltung praktikabler Übergangsregelungen, um Umweltziele mit der Wettbewerbsfähigkeit der chemischen Industrie in Einklang zu bringen.",
+      "recipients": [
+        "BMLEH",
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_status": "pending"
+    },
+    {
+      "register_number": "R006792",
+      "org_name": "VDE Verband der Elektrotechnik Elektronik Informationstechnik e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R006792/90032",
+      "regulatory_project_title": "Seitens BMWE abgefragte Stellungnahme des VDE zum RE KWKG-Novelle",
+      "sending_date": "2026-12-09",
+      "upload_date": "2026-12-10",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/22/f3/884703/Stellungnahme-Gutachten-SG2612100013.pdf",
+      "pdf_pages": 4,
+      "sg_number": "SG2612100013",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612100013",
+      "summary": "Ziel der Interessenvertretung: Angestrebt wird, gesetzliche Anforderungen an KWK-Anlagen, insbesondere hinsichtlich Wasserstofffähigkeit, Sicherheit, Interoperabilität, Prüfverfahren und Nachweisführung, technologieoffen und auf funktionale Ziele beschränkt auszugestalten. Technische Detailanforderungen sollen durch anerkannte Regeln der Technik sowie europäische und internationale Normen und Standards konkretisiert werden. Zudem soll eine ausdrückliche Berücksichtigung bestehender europäischer Rechtsrahmen und Normungsaktivitäten im Gesetz verankert werden.",
+      "register_description": "Ziel der Interessenvertretung: Angestrebt wird, gesetzliche Anforderungen an KWK-Anlagen, insbesondere hinsichtlich Wasserstofffähigkeit, Sicherheit, Interoperabilität, Prüfverfahren und Nachweisführung, technologieoffen und auf funktionale Ziele beschränkt auszugestalten. Technische Detailanforderungen sollen durch anerkannte Regeln der Technik sowie europäische und internationale Normen und Standards konkretisiert werden. Zudem soll eine ausdrückliche Berücksichtigung bestehender europäischer Rechtsrahmen und Normungsaktivitäten im Gesetz verankert werden.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        }
+      ],
+      "priority": 1,
+      "gemini_status": "pending"
+    },
+    {
+      "register_number": "R002739",
+      "org_name": "Arbeitsgemeinschaft der Wasserwirtschaftsverbände NRW e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002739/90031",
+      "regulatory_project_title": "KWKG-Novelle 2027: Erhalt der Förderung von Klärgas-KWK-Anlagen in der öffentlichen Wasserwirtschaft",
+      "sending_date": "2026-12-09",
+      "upload_date": "2026-12-10",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/b8/39/884686/Stellungnahme-Gutachten-SG2612100012.pdf",
+      "pdf_pages": 3,
+      "sg_number": "SG2612100012",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612100012",
+      "summary": "Ziel der agw ist der Erhalt der Eigenstromförderung für Klärgas-KWK-Anlagen. Außerdem soll der Schwellenwert für Börsenstrompreise analog zu § 51b EEG auf höchstens 2ct/kWh angesetzt werden und die Abweichung von den seitens des BMWE veröffentlichten Eckpunkten bei den Leistungsanteilen bis 500 kW korrigiert werden. Des Weiteren muss gewährleistet werden, dass auch neue BHKW an Standorten mit früherer EEG-Vergütung nicht ausgeschlossen sind.",
+      "register_description": "Ziel der agw ist der Erhalt der Eigenstromförderung für Klärgas-KWK-Anlagen. Außerdem soll der Schwellenwert für Börsenstrompreise analog zu § 51b EEG auf höchstens 2ct/kWh angesetzt werden und die Abweichung von den seitens des BMWE veröffentlichten Eckpunkten bei den Leistungsanteilen bis 500 kW korrigiert werden. Des Weiteren muss gewährleistet werden, dass auch neue BHKW an Standorten mit früherer EEG-Vergütung nicht ausgeschlossen sind.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OTHER",
+          "label": "Energie (sonstige)"
+        },
+        {
+          "code": "FOI_OTHER",
+          "label": "Sonstige Interessenbereiche"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_status": "pending"
+    },
+    {
+      "register_number": "R000916",
+      "org_name": "DVGW Deutscher Verein des Gas- und Wasserfaches e.V. - Technisch-wissenschaftlicher Verein",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000916/90027",
+      "regulatory_project_title": "Weiterentwicklung des KWKG zur Stärkung von Versorgungssicherheit und Klimaneutralität",
+      "sending_date": "2026-12-09",
+      "upload_date": "2026-12-10",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/88/4b/884648/Stellungnahme-Gutachten-SG2612100005.pdf",
+      "pdf_pages": 3,
+      "sg_number": "SG2612100005",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612100005",
+      "summary": "Stellungnahme zum Referentenentwurf des BMWE für die Novelle des Kraft-Wärme-Kopplungsgesetzes (KWKG) 2027. Der DVGW unterstützt das Ziel, einen verlässlichen Rahmen für Ausbau, Modernisierung und Dekarbonisierung der Kraft-Wärme-Kopplung zu schaffen. Angeregt werden insbesondere die Verlängerung der KWKG-Förderung über 2033 hinaus, der Erhalt der Förderung für kleine und dezentrale KWK-Anlagen sowie eine stärkere Berücksichtigung ihres Beitrags zu Versorgungssicherheit, Resilienz und Systemstabilität. Zudem werden zusätzliche Anreize für die tatsächliche Nutzung von Wasserstoff und anderen erneuerbaren Gasen, eine technologieoffene Ausgestaltung der Förderkulisse sowie eine bessere Verzahnung von KWK-, Wasserstoff- und Infrastrukturplanung vorgeschlagen.",
+      "register_description": "Stellungnahme zum Referentenentwurf des BMWE für die Novelle des Kraft-Wärme-Kopplungsgesetzes (KWKG) 2027. Der DVGW unterstützt das Ziel, einen verlässlichen Rahmen für Ausbau, Modernisierung und Dekarbonisierung der Kraft-Wärme-Kopplung zu schaffen. Angeregt werden insbesondere die Verlängerung der KWKG-Förderung über 2033 hinaus, der Erhalt der Förderung für kleine und dezentrale KWK-Anlagen sowie eine stärkere Berücksichtigung ihres Beitrags zu Versorgungssicherheit, Resilienz und Systemstabilität. Zudem werden zusätzliche Anreize für die tatsächliche Nutzung von Wasserstoff und anderen erneuerbaren Gasen, eine technologieoffene Ausgestaltung der Förderkulisse sowie eine bessere Verzahnung von KWK-, Wasserstoff- und Infrastrukturplanung vorgeschlagen.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_FOSSILE",
+          "label": "Fossile Energie"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_status": "pending"
+    },
+    {
+      "register_number": "R002297",
+      "org_name": "EnBW Energie Baden-Württemberg AG",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002297/90076",
+      "regulatory_project_title": "Gesetz zur Optimierung und Absicherung des Ausbaus der Windenergie auf See (WindseeG)",
+      "sending_date": "2026-10-10",
+      "upload_date": "2026-12-09",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/50/d5/884433/Stellungnahme-Gutachten-SG2612090053.pdf",
+      "pdf_pages": 9,
+      "sg_number": "SG2612090053",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612090053",
+      "summary": "Gegenstand der Interessenvertretung ist das parlamentarische und ministerielle Verfahren zur Änderung des Gesetzes zur Entwicklung und Förderung der Windenergie auf See (WindSeeG) sowie der damit verbundenen energiewirtschaftsrechtlichen Regelungen. Die Interessenvertretung bezieht sich insbesondere auf die gesetzlichen Rahmenbedingungen für Ausschreibungen, Flächenentwicklung, Offshore-Netzanbindung, internationale Offshore-Kooperationsprojekte, Überbauung von Windparkflächen, Wasserstoffinfrastruktur auf See sowie weitere Vorgaben zur Planung, Genehmigung und Umsetzung des Offshore-Windenergieausbaus in Deutschland.",
+      "register_description": "Gegenstand der Interessenvertretung ist das parlamentarische und ministerielle Verfahren zur Änderung des Gesetzes zur Entwicklung und Förderung der Windenergie auf See (WindSeeG) sowie der damit verbundenen energiewirtschaftsrechtlichen Regelungen. Die Interessenvertretung bezieht sich insbesondere auf die gesetzlichen Rahmenbedingungen für Ausschreibungen, Flächenentwicklung, Offshore-Netzanbindung, internationale Offshore-Kooperationsprojekte, Überbauung von Windparkflächen, Wasserstoffinfrastruktur auf See sowie weitere Vorgaben zur Planung, Genehmigung und Umsetzung des Offshore-Windenergieausbaus in Deutschland.",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OTHER",
+          "label": "Energie (sonstige)"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        },
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        },
+        {
+          "code": "FOI_EU_DOMESTIC_MARKET",
+          "label": "EU-Binnenmarkt"
+        }
+      ],
+      "priority": 1,
+      "gemini_status": "pending"
+    },
+    {
+      "register_number": "R000111",
+      "org_name": "Allianz der öffentlichen Wasserwirtschaft e.V. (AöW)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000111/90067",
+      "regulatory_project_title": "KWKG-Novelle 2027: Erhalt und Weiterentwicklung der Förderung von Klärgas-KWK-Anlagen in der öffentlichen Abwasserwirtschaft",
+      "sending_date": "2026-12-09",
+      "upload_date": "2026-12-09",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/a1/1d/884270/Stellungnahme-Gutachten-SG2612090039.pdf",
+      "pdf_pages": 7,
+      "sg_number": "SG2612090039",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612090039",
+      "summary": "Ziel ist eine leistungsunabhängige, ausschreibungsfreie und wirtschaftlich tragfähige Förderung von Klärgas-KWK-Anlagen der öffentlichen Abwasserwirtschaft im Rahmen der KWKG-Novelle 2027. Hierzu sollen die Eigenstromförderung erhalten und weiterentwickelt (§ 6 Abs. 3 KWKG), Klärgas-KWK-Anlagen von der Ausschreibungspflicht ausgenommen (§ 5 KWKG), die bisherigen wirtschaftlichen Förderbedingungen gesichert (§§ 7 und 8 KWKG) und die Förderung von Anlagen unter 25 kW über 2028 hinaus ermöglicht werden (§ 6 Abs. 1 KWKG). Zudem soll KWK-Strom aus Klärgas von den strompreisabhängigen Förderbeschränkungen einschließlich der Kürzung der förderfähigen Vollbenutzungsstunden ausgenommen werden. Die Mitteilungs- und Nachweispflichten sind entsprechend anzupassen (§ 7 Abs. 5 und § 15 Abs. 4 KWKG).",
+      "register_description": "Ziel ist eine leistungsunabhängige, ausschreibungsfreie und wirtschaftlich tragfähige Förderung von Klärgas-KWK-Anlagen der öffentlichen Abwasserwirtschaft im Rahmen der KWKG-Novelle 2027. Hierzu sollen die Eigenstromförderung erhalten und weiterentwickelt (§ 6 Abs. 3 KWKG), Klärgas-KWK-Anlagen von der Ausschreibungspflicht ausgenommen (§ 5 KWKG), die bisherigen wirtschaftlichen Förderbedingungen gesichert (§§ 7 und 8 KWKG) und die Förderung von Anlagen unter 25 kW über 2028 hinaus ermöglicht werden (§ 6 Abs. 1 KWKG). Zudem soll KWK-Strom aus Klärgas von den strompreisabhängigen Förderbeschränkungen einschließlich der Kürzung der förderfähigen Vollbenutzungsstunden ausgenommen werden. Die Mitteilungs- und Nachweispflichten sind entsprechend anzupassen (§ 7 Abs. 5 und § 15 Abs. 4 KWKG).",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_OTHER",
+          "label": "Sonstige Interessenbereiche"
+        }
+      ],
+      "priority": 1,
+      "gemini_status": "pending"
+    },
     {
       "register_number": "R001879",
       "org_name": "Deutsches Tiefkühlinstitut e.V. ",
@@ -853,6 +1594,32 @@
       "gemini_relevanz": "Das Dokument nimmt direkt Stellung zur Novelle des WindSeeG und adressiert zentrale Aspekte der Offshore-Windenergie und Wasserstofferzeugung, welche in den Themenfeldern der Unterabteilung IIIA (Erneuerbare Energien, EU-Wasserstoffmarkt) liegen.",
       "summary_quelle": "pdf_text",
       "gemini_status": "cached"
+    },
+    {
+      "register_number": "R002275",
+      "org_name": "Verbraucherzentrale Sachsen e. V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002275/89674",
+      "regulatory_project_title": "Diskussionspunktepapier von BMJV und BMF Elementarschäden besser absichern",
+      "sending_date": "2026-12-02",
+      "upload_date": "2026-12-07",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/07/d9/884887/Stellungnahme-Gutachten-SG2612070017.pdf",
+      "pdf_pages": 19,
+      "sg_number": "SG2612070017",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612070017",
+      "summary": "Die Verbraucherzentrale Sachsen e. V. begrüßt die Initiative der Bundesregierung, den Schutz von Wohngebäudeeigentümern und Mietern vor den finanziellen Folgen von Extremwetterereignissen gesetzlich neu zu regeln, ausdrücklich. Die verheerenden Flutkatastrophen der vergangenen Jahre sowie die spürbare Zunahme von lokalem Starkregen machen eine flächendeckende Absicherung dringend erforderlich. \r\nDie Verbraucherzentrale Sachsen adressiert mit der Stellungnahme zentrale Forderungen für die Ausgestaltung einer Elementarschadenversicherung",
+      "register_description": "Die Verbraucherzentrale Sachsen e. V. begrüßt die Initiative der Bundesregierung, den Schutz von Wohngebäudeeigentümern und Mietern vor den finanziellen Folgen von Extremwetterereignissen gesetzlich neu zu regeln, ausdrücklich. Die verheerenden Flutkatastrophen der vergangenen Jahre sowie die spürbare Zunahme von lokalem Starkregen machen eine flächendeckende Absicherung dringend erforderlich. \r\nDie Verbraucherzentrale Sachsen adressiert mit der Stellungnahme zentrale Forderungen für die Ausgestaltung einer Elementarschadenversicherung",
+      "recipients": [
+        "BMF",
+        "BMJV"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        }
+      ],
+      "priority": 2,
+      "gemini_status": "pending"
     },
     {
       "register_number": "R007116",
@@ -8611,6 +9378,31 @@
       "gemini_relevanz": "Das Dokument analysiert kritisch den AgNes-Prozess der Bundesnetzagentur zur Reform der Stromnetzentgelte, was direkt in die Zuständigkeit der Unterabteilung IIIA (Strommarktregulierung/Netzentgelte) fällt.",
       "summary_quelle": "pdf_text",
       "gemini_status": "cached"
+    },
+    {
+      "register_number": "R001238",
+      "org_name": "Vitako Bundes-Arbeitsgemeinschaft der Kommunalen IT-Dienstleister e. V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001238/88531",
+      "regulatory_project_title": "Praxistaugliche Ausgestaltung des Durchführungsgesetzes der KI-Verordnung (AI Act) auf nationaler Ebene",
+      "sending_date": "2026-06-11",
+      "upload_date": "2026-11-06",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/05/36/884593/Stellungnahme-Gutachten-SG2611060026.pdf",
+      "pdf_pages": 6,
+      "sg_number": "SG2611060026",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2611060026",
+      "summary": "Berücksichtigung der Interessen kommunalen IT-Dienstleister bei der Umsetzung der europäischen KI-Verordnung (AI Act). Wir fordern, folgende Punkte zu berücksichtigen, um KI in der Verwaltung effektiv in den Rollout zu bekommen:\r\n\r\n- Erweiterte Kompetenzen der Marktüberwachungsbehörde zur Schaffung praxisnaher Checklisten und zentralem Wissensmanagement.\r\n- Kostenlosen Zugang zu KI-Reallaboren für Kommunen und IT-Dienstleister zur ressourcenschonenden Erprobung, Kosten-Nutzen-Kategorisierung und Zertifizierung von KI-Projekten.\r\n-  Die digitale Souveränität muss gestärkt und künftige Anforderungen an KI-Lösungen für Verwaltungen müssen durch vorab definierte Standards vorausgedacht werden. Ebenso muss die Energieeffizienz dauerhaft berücksichtigt werden.\r\n",
+      "register_description": "Berücksichtigung der Interessen kommunalen IT-Dienstleister bei der Umsetzung der europäischen KI-Verordnung (AI Act). Wir fordern, folgende Punkte zu berücksichtigen, um KI in der Verwaltung effektiv in den Rollout zu bekommen:\r\n\r\n- Erweiterte Kompetenzen der Marktüberwachungsbehörde zur Schaffung praxisnaher Checklisten und zentralem Wissensmanagement.\r\n- Kostenlosen Zugang zu KI-Reallaboren für Kommunen und IT-Dienstleister zur ressourcenschonenden Erprobung, Kosten-Nutzen-Kategorisierung und Zertifizierung von KI-Projekten.\r\n-  Die digitale Souveränität muss gestärkt und künftige Anforderungen an KI-Lösungen für Verwaltungen müssen durch vorab definierte Standards vorausgedacht werden. Ebenso muss die Energieeffizienz dauerhaft berücksichtigt werden.\r\n",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_status": "pending"
     },
     {
       "register_number": "R002081",
