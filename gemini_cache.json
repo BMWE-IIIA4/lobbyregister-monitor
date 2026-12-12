@@ -45364,5 +45364,70 @@
     "abweichung": false,
     "abweichung_hinweis": "",
     "geprueft_am": "2026-12-11"
+  },
+  "SG2612110050": {
+    "relevant": false,
+    "relevanz_grund": "Das Dokument befasst sich mit der Definition von KI-Systemen im Rahmen der EU-KI-Verordnung. Dies betrifft horizontale regulatorische Fragen der Digitalpolitik und Finanzmarktregulierung, weist jedoch keinen inhaltlichen Bezug zu den spezifischen energiepolitischen Themenfeldern der Unterabteilung IIIA (z.B. Strommarkt, Erneuerbare Energien, Versorgungssicherheit) auf.",
+    "zusammenfassung": "Die Deutsche Kreditwirtschaft und die deutsche Versicherungswirtschaft <b>fordern eine präzise Abgrenzung</b> etablierter statistischer Verfahren von der Definition als <b>KI-System</b> im Sinne der KI-Verordnung. Die Organisationen kritisieren die geplante Einordnung generalisierter linearer Modelle als KI-Systeme durch die Europäische Kommission. Sie argumentieren, dass diese Modelle auf nachvollziehbaren mathematischen Zusammenhängen beruhen und sich durch ihre <b>Beherrschbarkeit</b> wesentlich von selbstlernenden Systemen unterscheiden. Eine pauschale Einstufung als KI-System würde für Finanzinstitute zu <b>überlappenden regulatorischen Pflichten</b> und unnötigen Kosten führen. Die Verbände verweisen darauf, dass statistische Modelle bereits umfassenden sektoralen Aufsichtsanforderungen unterliegen. Sie appellieren an die Bundesregierung, sich für eine <b>technologieneutrale Auslegung</b> einzusetzen, bei der die Einstufung auf der konkreten Funktionsweise des Systems basiert. Zudem wird eine <b>Herausnahme aus der Hochrisiko-Klassifizierung</b> für spezifische Anwendungsfälle wie Kreditscoring oder Risikobewertung angestrebt.",
+    "quelle": "pdf_text",
+    "hauptgegenstand": "KI-Verordnung (KI-VO)",
+    "bezug": "kern",
+    "hauptgesetz": "KI-VO",
+    "thema_kurz": "KI-Definition statistischer Verfahren",
+    "abweichung": false,
+    "abweichung_hinweis": "",
+    "geprueft_am": "2026-12-12"
+  },
+  "SG2612110049": {
+    "relevant": false,
+    "relevanz_grund": "Das Dokument befasst sich mit dem allgemeinen EU-Vergaberecht (Public Procurement Act) und dessen Auswirkungen auf IKT-Infrastrukturvergaben. Es besteht kein direkter inhaltlicher Bezug zu den energiepolitischen Themenfeldern der Unterabteilung IIIA (z.B. Strommarkt, Erneuerbare Energien, Versorgungssicherheit).",
+    "zusammenfassung": "Die <b>Nokia Solutions and Networks GmbH & Co.KG begruesst</b> den Vorschlag der EU-Kommission fuer einen <b>Public Procurement Act</b>, um die Fragmentierung des Binnenmarktes durch eine einheitliche Verordnung zu ueberwinden. Das Unternehmen fordert, das <b>beste Preis-Leistungs-Verhältnis</b> als verbindlichen Regelfall festzulegen und die Gewichtung von <b>Qualitätskriterien auf mindestens 50 %</b> zu erhoehen. Zudem wird kritisiert, dass die Regelungen zum <b>Schutz geistigen Eigentums</b> und zur finanziellen Eignung fuer innovative Unternehmen unzureichend sind. Nokia plaediert fuer eine staerkere Harmonisierung bei <b>F&E-Vergaben</b> durch den European Innovation Act, um einen einheitlichen EU-weiten Rahmen zu schaffen. Abschliessend mahnt das Unternehmen eine flexiblere Gestaltung von Vertragsanpassungen sowie eine umfassendere Regelung fuer <b>Vorauszahlungen</b> an, um Liquiditaetsengpaesse bei Bietern zu vermeiden.",
+    "quelle": "pdf_text",
+    "hauptgegenstand": "EU Public Procurement Act (PPA)",
+    "bezug": "kern",
+    "hauptgesetz": "",
+    "thema_kurz": "EU-Vergaberechtsreform",
+    "abweichung": false,
+    "abweichung_hinweis": "",
+    "geprueft_am": "2026-12-12"
+  },
+  "SG2612110047": {
+    "relevant": false,
+    "relevanz_grund": "Das Dokument befasst sich mit einer allgemeinen IP-Strategie (geistiges Eigentum, Patentrecht, Standardisierung) und weist keinen inhaltlichen Bezug zu den energiepolitischen Themenfeldern der Unterabteilung IIIA (BMWE) auf.",
+    "zusammenfassung": "Die Nokia Solutions and Networks GmbH & Co.KG <b>begrüßt die Erarbeitung einer IP-Strategie</b> der Bundesregierung und fordert eine <b>robuste Rechtsdurchsetzung</b> als Basis für Innovationen. Das Unternehmen betont die Bedeutung von <b>standardessenziellen Patenten</b> und warnt vor einer Schwächung des Unterlassungsanspruchs durch europäische Initiativen. Nokia <b>lehnt behördliche Bewertungsverfahren</b> für geistiges Eigentum ab und plädiert stattdessen für eine marktbasierte Bewertung. Zudem wird eine <b>ganzheitliche Betrachtung des Innovationsökosystems</b> gefordert, die den gesamten Zyklus von der Forschung bis zur Verwertung umfasst. Abschließend mahnt das Unternehmen eine höhere <b>Politikkohärenz</b> zwischen nationalen Zielen und europäischen Rechtsrahmen an.",
+    "quelle": "pdf_text",
+    "hauptgegenstand": "IP-Strategie der Bundesregierung",
+    "bezug": "kern",
+    "hauptgesetz": "",
+    "thema_kurz": "Schutz geistigen Eigentums",
+    "abweichung": false,
+    "abweichung_hinweis": "",
+    "geprueft_am": "2026-12-12"
+  },
+  "SG2612110021": {
+    "relevant": false,
+    "relevanz_grund": "Das Dokument befasst sich ausschließlich mit der EU-Richtlinie über unlautere Handelspraktiken (UTP-Richtlinie) im Agrar- und Lebensmittelsektor. Es besteht kein inhaltlicher Bezug zu den Themenfeldern der Unterabteilung IIIA des BMWK (Energiepolitik, Strommarkt, Klimaschutz).",
+    "zusammenfassung": "Der Deutsche Kartoffelhandelsverband e.V. <b>begrüßt die Überarbeitung</b> der UTP-Richtlinie zur Förderung fairer Geschäftsbeziehungen in der Agrar- und Lebensmittelversorgungskette. Der Verband fordert eine <b>wirksamere Durchsetzung</b> bestehender Schutzvorschriften gegen einseitige Vertragsänderungen und unbegründete Kostenübertragungen. Eine pauschale gesetzliche <b>Preisuntergrenze</b> wird als nicht praktikabel abgelehnt, da sie die marktorientierte Preisbildung gefährden würde. Zudem warnt der Verband vor starren Vorgaben, die bewährte <b>Lager- und Poolmodelle</b> sowie etablierte Branchenregelwerke beeinträchtigen könnten. Bei grenzüberschreitenden Geschäften wird eine <b>einheitliche Durchsetzung</b> durch nationale Behörden angestrebt. Abschließend mahnt der Verband eine verhältnismäßige Ausgestaltung an, um <b>zusätzliche Bürokratie</b> zu vermeiden.",
+    "quelle": "pdf_text",
+    "hauptgegenstand": "Überarbeitung der EU-Richtlinie über unlautere Handelspraktiken (UTP-Richtlinie)",
+    "bezug": "kern",
+    "hauptgesetz": "",
+    "thema_kurz": "UTP-Richtlinie Agrarhandel",
+    "abweichung": false,
+    "abweichung_hinweis": "",
+    "geprueft_am": "2026-12-12"
+  },
+  "SG2612090053": {
+    "relevant": true,
+    "relevanz_grund": "Das Dokument adressiert direkt die gesetzlichen Rahmenbedingungen für Ausschreibungen im Rahmen des WindSeeG, was ein zentrales Themenfeld der Unterabteilung IIIA (Erneuerbare Energien/Offshore-Ausbau) darstellt.",
+    "zusammenfassung": "Die EnBW Energie Baden-Württemberg AG <b>schlägt eine Reform des Auktionsdesigns</b> für Offshore-Windenergie vor, um die Wirtschaftlichkeit von Projekten zu verbessern und die Akteursvielfalt zu stärken. Das Unternehmen fordert die <b>Einführung einer Zuschlagsbegrenzung</b>, nach der jedem Teilnehmer pro Auktion nur eine Fläche zugeteilt werden darf. Zudem wird die <b>Etablierung eines transparenten, rundenbasierten Auktionsverfahrens</b> empfohlen, um Wettbewerb zu fördern und eine marktgerechte Preisbildung zu ermöglichen. Ab 2029 sollen laut EnBW <b>ausschließlich zentral voruntersuchte Flächen</b> angeboten werden, um Entwicklungsrisiken zu minimieren. Zur Vermeidung von Ineffizienzen bei der Flächenvergabe wird eine <b>Bündelung der jährlichen Ausschreibungen</b> angeregt. Ziel dieser Maßnahmen ist es, die Abhängigkeit von wenigen großen Projektentwicklern zu reduzieren und die Erreichung der Offshore-Ausbauziele abzusichern.",
+    "quelle": "pdf_text",
+    "hauptgegenstand": "Reform des Offshore-Wind-Auktionsdesigns",
+    "bezug": "kern",
+    "hauptgesetz": "WindSeeG",
+    "thema_kurz": "Offshore-Auktionsdesign Reform",
+    "abweichung": false,
+    "abweichung_hinweis": "",
+    "geprueft_am": "2026-12-12"
   }
 }

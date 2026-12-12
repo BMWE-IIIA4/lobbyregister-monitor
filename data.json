@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T17:15:25.809497+01:00",
-  "newly_added": 22,
+  "generated_at": "2026-12-12T16:30:40.309135+01:00",
+  "newly_added": 3,
   "statements": [
     {
       "register_number": "R000598",
@@ -27,7 +27,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument nimmt direkt Stellung zum Referentenentwurf der KWKG-Novelle und adressiert spezifische Förderbedingungen für Altholzheizkraftwerke, was unter die Themenfelder 'Stromerzeugung & Kraftwerke' sowie 'KWK' fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000888",
@@ -64,7 +64,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt die Novellierung des WindSeeG, insbesondere Ausschreibungsdesigns, Rückgabemechanismen für Flächen und Realisierungsbedingungen für Offshore-Windparks, was zentrale Themen der Unterabteilung IIIA (Erneuerbare Energien) sind.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002822",
@@ -95,7 +95,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die Energiepreisgestaltung und Versorgungssicherheit im Kraftstoffsektor, was unter die Themenfelder 'Energiepreise & -kosten' sowie 'Versorgungssicherheit' der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001232",
@@ -138,7 +138,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument enthält detaillierte Stellungnahmen und Änderungsvorschläge zu einem zentralen Regelungsvorhaben der Unterabteilung IIIA (KWKG-Novelle).",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000553",
@@ -169,7 +169,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt die Novellierung des WindSeeG und die regulatorischen Rahmenbedingungen für Offshore-Wasserstoff, was in den Zuständigkeitsbereich der Unterabteilung IIIA (EU-Energiepolitik, Stromerzeugung, Erneuerbare Energien) fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000553",
@@ -200,7 +200,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt die regulatorischen Rahmenbedingungen für Offshore-Wasserstoff und Sektorkopplung im Rahmen der WindSeeG-Novellierung, was zentrale Themen der Unterabteilung IIIA (Erneuerbare Energien, Strommarktdesign) betrifft.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002034",
@@ -228,7 +228,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument betrifft die EU-Klimapolitik und die Dekarbonisierung des Verkehrssektors, was unter die Zuständigkeit für EU-Energiepolitik und Klimaschutz fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002034",
@@ -256,32 +256,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument betrifft die EU-Energie- und Klimapolitik sowie die Wettbewerbsfähigkeit im EU-Binnenmarkt, insbesondere im Kontext der Dekarbonisierung des Verkehrssektors und der Nutzung erneuerbarer Kraftstoffe (RFNBO/Biokraftstoffe).",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
-    },
-    {
-      "register_number": "R003483",
-      "org_name": "Deutscher Kartoffelhandelsverband e.V. (DKHV)",
-      "org_url": "https://www.lobbyregister.bundestag.de/suche/R003483/88301",
-      "regulatory_project_title": "EU-Richtlinie über unlautere Handelspraktiken (UTP-Richtlinie)",
-      "sending_date": "2026-12-11",
-      "upload_date": "2026-12-11",
-      "pdf_url": "https://www.lobbyregister.bundestag.de/media/60/c2/885879/Stellungnahme-Gutachten-SG2612110021.pdf",
-      "pdf_pages": 2,
-      "sg_number": "SG2612110021",
-      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612110021",
-      "summary": "Ziel der Interessenvertretung ist es, die Positionen und Anliegen des deutschen Kartoffelhandels in die Überarbeitung der EU-Richtlinie über unlautere Handelspraktiken (UTP-Richtlinie) und deren anschließende Umsetzung einzubringen. Im Mittelpunkt steht die Mitwirkung an der Ausgestaltung der künftigen rechtlichen Rahmenbedingungen für den Handel mit landwirtschaftlichen Erzeugnissen und Lebensmitteln. Dazu gehören insbesondere Regelungen zum Anwendungsbereich, zu vertraglichen Anforderungen, zur Preisgestaltung und zur Durchsetzung.",
-      "register_description": "Ziel der Interessenvertretung ist es, die Positionen und Anliegen des deutschen Kartoffelhandels in die Überarbeitung der EU-Richtlinie über unlautere Handelspraktiken (UTP-Richtlinie) und deren anschließende Umsetzung einzubringen. Im Mittelpunkt steht die Mitwirkung an der Ausgestaltung der künftigen rechtlichen Rahmenbedingungen für den Handel mit landwirtschaftlichen Erzeugnissen und Lebensmitteln. Dazu gehören insbesondere Regelungen zum Anwendungsbereich, zu vertraglichen Anforderungen, zur Preisgestaltung und zur Durchsetzung.",
-      "recipients": [
-        "BMLEH"
-      ],
-      "fields": [
-        {
-          "code": "FOI_EU_LAWS",
-          "label": "EU-Gesetzgebung"
-        }
-      ],
-      "priority": 2,
-      "gemini_status": "pending"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002191",
@@ -520,6 +495,121 @@
       "gemini_status": "filtered"
     },
     {
+      "register_number": "R000654",
+      "org_name": "Verband deutscher Pfandbriefbanken (vdp) e. V. ",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000654/90158",
+      "regulatory_project_title": "Klarstellung, dass Regressionsmodelle und vergleichbare statistische Verfahren kein KI-System im Sinne von Art. 3 Nr. 1 KI-Verordnung sind.",
+      "sending_date": "2026-10-27",
+      "upload_date": "2026-12-11",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/74/8f/886294/Stellungnahme-Gutachten-SG2612110050.pdf",
+      "pdf_pages": 3,
+      "sg_number": "SG2612110050",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612110050",
+      "summary": "Die Deutsche Kreditwirtschaft und die deutsche Versicherungswirtschaft <b>fordern eine präzise Abgrenzung</b> etablierter statistischer Verfahren von der Definition als <b>KI-System</b> im Sinne der KI-Verordnung. Die Organisationen kritisieren die geplante Einordnung generalisierter linearer Modelle als KI-Systeme durch die Europäische Kommission. Sie argumentieren, dass diese Modelle auf nachvollziehbaren mathematischen Zusammenhängen beruhen und sich durch ihre <b>Beherrschbarkeit</b> wesentlich von selbstlernenden Systemen unterscheiden. Eine pauschale Einstufung als KI-System würde für Finanzinstitute zu <b>überlappenden regulatorischen Pflichten</b> und unnötigen Kosten führen. Die Verbände verweisen darauf, dass statistische Modelle bereits umfassenden sektoralen Aufsichtsanforderungen unterliegen. Sie appellieren an die Bundesregierung, sich für eine <b>technologieneutrale Auslegung</b> einzusetzen, bei der die Einstufung auf der konkreten Funktionsweise des Systems basiert. Zudem wird eine <b>Herausnahme aus der Hochrisiko-Klassifizierung</b> für spezifische Anwendungsfälle wie Kreditscoring oder Risikobewertung angestrebt.",
+      "register_description": "Wir setzen uns dafür ein, dass die Verwendung traditioneller statistischer Verfahren in ihrer stand-alone-Anwendung nicht als KI im Sinne von Art. 3 Nr. 1 KI-Verordnung eingeordnet wird. Dies gilt insbesondere für Verfahren, die keine Formen des maschinellen Lernens oder der Selbstoptimierung aufweisen. Erfasst sind dabei insbesondere lineare Modelle, verallgemeinerte lineare Modelle (GLMs), logistische Regression sowie vergleichbare etablierte statistische Methoden, sofern sie als eigenständige Modelle eingesetzt werden und ihre Entscheidungslogik vollständig nachvollziehbar und reproduzierbar ist, um die Verhältnismäßigkeit und praktische Anwendbarkeit der EU-Vorschriften nachhaltig zu gewährleisten. ",
+      "recipients": [
+        "BKAmt",
+        "BMF",
+        "BMDS"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument befasst sich mit der Definition von KI-Systemen im Rahmen der EU-KI-Verordnung. Dies betrifft horizontale regulatorische Fragen der Digitalpolitik und Finanzmarktregulierung, weist jedoch keinen inhaltlichen Bezug zu den spezifischen energiepolitischen Themenfeldern der Unterabteilung IIIA (z.B. Strommarkt, Erneuerbare Energien, Versorgungssicherheit) auf.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R002994",
+      "org_name": "Nokia Solutions and Networks GmbH & Co.KG",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002994/90159",
+      "regulatory_project_title": "EU-Vergaberechtsreform (Public Procurement Act): Qualität, Sicherheit und Innovation in der öffentlichen Beschaffung",
+      "sending_date": "2026-11-25",
+      "upload_date": "2026-12-11",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/8c/1a/886265/Stellungnahme-Gutachten-SG2612110049.pdf",
+      "pdf_pages": 4,
+      "sg_number": "SG2612110049",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612110049",
+      "summary": "Die <b>Nokia Solutions and Networks GmbH & Co.KG begruesst</b> den Vorschlag der EU-Kommission fuer einen <b>Public Procurement Act</b>, um die Fragmentierung des Binnenmarktes durch eine einheitliche Verordnung zu ueberwinden. Das Unternehmen fordert, das <b>beste Preis-Leistungs-Verhältnis</b> als verbindlichen Regelfall festzulegen und die Gewichtung von <b>Qualitätskriterien auf mindestens 50 %</b> zu erhoehen. Zudem wird kritisiert, dass die Regelungen zum <b>Schutz geistigen Eigentums</b> und zur finanziellen Eignung fuer innovative Unternehmen unzureichend sind. Nokia plaediert fuer eine staerkere Harmonisierung bei <b>F&E-Vergaben</b> durch den European Innovation Act, um einen einheitlichen EU-weiten Rahmen zu schaffen. Abschliessend mahnt das Unternehmen eine flexiblere Gestaltung von Vertragsanpassungen sowie eine umfassendere Regelung fuer <b>Vorauszahlungen</b> an, um Liquiditaetsengpaesse bei Bietern zu vermeiden.",
+      "register_description": "Die EU-Kommission hat mit dem Public Procurement Act vorgeschlagen, das EU-Vergaberecht in einer Verordnung zusammenzuführen; der Vorschlag wird in Rat und Parlament beraten. Nokia setzt sich dafür ein, dass die Bundesregierung die Verordnungsform und die Grundausrichtung unterstützt und auf Verbesserungen hinwirkt: das beste Preis-Leistungs-Verhältnis als Regelfall mit mindestens 50 % Qualitätsgewichtung, insbesondere bei komplexen IKT- und Infrastrukturvergaben, Schutz vorbestehender Schutzrechte in allen Verfahren, verhältnismäßige Eignungs-, Vertrags- und Zahlungsbedingungen, innovationsfreundliche Verfahren sowie ein einheitliches europäisches Vorgehen bei EU-Präferenz und Sicherheit. Für F&E-Vergaben soll der European Innovation Act einen EU-weiten Rahmen schaffen.",
+      "recipients": [
+        "BMFTR",
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_DOMESTIC_MARKET",
+          "label": "EU-Binnenmarkt"
+        },
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument befasst sich mit dem allgemeinen EU-Vergaberecht (Public Procurement Act) und dessen Auswirkungen auf IKT-Infrastrukturvergaben. Es besteht kein direkter inhaltlicher Bezug zu den energiepolitischen Themenfeldern der Unterabteilung IIIA (z.B. Strommarkt, Erneuerbare Energien, Versorgungssicherheit).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R002994",
+      "org_name": "Nokia Solutions and Networks GmbH & Co.KG",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002994/90159",
+      "regulatory_project_title": "IP-Strategie der Bundesregierung: Verlässlicher Schutz geistigen Eigentums als Grundlage für Innovation und Standardisierung",
+      "sending_date": "2026-12-03",
+      "upload_date": "2026-12-11",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/7e/9e/886261/Stellungnahme-Gutachten-SG2612110047.pdf",
+      "pdf_pages": 6,
+      "sg_number": "SG2612110047",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612110047",
+      "summary": "Die Nokia Solutions and Networks GmbH & Co.KG <b>begrüßt die Erarbeitung einer IP-Strategie</b> der Bundesregierung und fordert eine <b>robuste Rechtsdurchsetzung</b> als Basis für Innovationen. Das Unternehmen betont die Bedeutung von <b>standardessenziellen Patenten</b> und warnt vor einer Schwächung des Unterlassungsanspruchs durch europäische Initiativen. Nokia <b>lehnt behördliche Bewertungsverfahren</b> für geistiges Eigentum ab und plädiert stattdessen für eine marktbasierte Bewertung. Zudem wird eine <b>ganzheitliche Betrachtung des Innovationsökosystems</b> gefordert, die den gesamten Zyklus von der Forschung bis zur Verwertung umfasst. Abschließend mahnt das Unternehmen eine höhere <b>Politikkohärenz</b> zwischen nationalen Zielen und europäischen Rechtsrahmen an.",
+      "register_description": "Die Bundesregierung erarbeitet unter Federführung des BMFTR eine IP-Strategie für Deutschland. Nokia setzt sich dafür ein, dass die Strategie eine verlässliche Durchsetzung von Schutzrechten einschließlich des Unterlassungsanspruchs als Grundlage für Innovation und Investitionen bekräftigt, die Bewertung geistigen Eigentums marktbasiert ausgestaltet und das Innovations- und Standardisierungsökosystem ganzheitlich betrachtet – von der F&E-Investition über offene Standardisierung und FRAND-Lizenzierung bis zur Verwertung. Zudem setzt sich Nokia für eine evidenzbasierte deutsche Position zu den EU-Initiativen zur Durchsetzungsrichtlinie (IPRED), zu standardessenziellen Patenten und zum European Innovation Act ein.",
+      "recipients": [
+        "BMFTR"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ECONOMY_COMPETITION_LAW",
+          "label": "Wettbewerbsrecht"
+        }
+      ],
+      "priority": 3,
+      "gemini_relevanz": "Das Dokument befasst sich mit einer allgemeinen IP-Strategie (geistiges Eigentum, Patentrecht, Standardisierung) und weist keinen inhaltlichen Bezug zu den energiepolitischen Themenfeldern der Unterabteilung IIIA (BMWE) auf.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R003483",
+      "org_name": "Deutscher Kartoffelhandelsverband e.V. (DKHV)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R003483/88301",
+      "regulatory_project_title": "EU-Richtlinie über unlautere Handelspraktiken (UTP-Richtlinie)",
+      "sending_date": "2026-12-11",
+      "upload_date": "2026-12-11",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/60/c2/885879/Stellungnahme-Gutachten-SG2612110021.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612110021",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612110021",
+      "summary": "Der Deutsche Kartoffelhandelsverband e.V. <b>begrüßt die Überarbeitung</b> der UTP-Richtlinie zur Förderung fairer Geschäftsbeziehungen in der Agrar- und Lebensmittelversorgungskette. Der Verband fordert eine <b>wirksamere Durchsetzung</b> bestehender Schutzvorschriften gegen einseitige Vertragsänderungen und unbegründete Kostenübertragungen. Eine pauschale gesetzliche <b>Preisuntergrenze</b> wird als nicht praktikabel abgelehnt, da sie die marktorientierte Preisbildung gefährden würde. Zudem warnt der Verband vor starren Vorgaben, die bewährte <b>Lager- und Poolmodelle</b> sowie etablierte Branchenregelwerke beeinträchtigen könnten. Bei grenzüberschreitenden Geschäften wird eine <b>einheitliche Durchsetzung</b> durch nationale Behörden angestrebt. Abschließend mahnt der Verband eine verhältnismäßige Ausgestaltung an, um <b>zusätzliche Bürokratie</b> zu vermeiden.",
+      "register_description": "Ziel der Interessenvertretung ist es, die Positionen und Anliegen des deutschen Kartoffelhandels in die Überarbeitung der EU-Richtlinie über unlautere Handelspraktiken (UTP-Richtlinie) und deren anschließende Umsetzung einzubringen. Im Mittelpunkt steht die Mitwirkung an der Ausgestaltung der künftigen rechtlichen Rahmenbedingungen für den Handel mit landwirtschaftlichen Erzeugnissen und Lebensmitteln. Dazu gehören insbesondere Regelungen zum Anwendungsbereich, zu vertraglichen Anforderungen, zur Preisgestaltung und zur Durchsetzung.",
+      "recipients": [
+        "BMLEH"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_status": "filtered",
+      "gemini_relevanz": "Das Dokument befasst sich ausschließlich mit der EU-Richtlinie über unlautere Handelspraktiken (UTP-Richtlinie) im Agrar- und Lebensmittelsektor. Es besteht kein inhaltlicher Bezug zu den Themenfeldern der Unterabteilung IIIA des BMWK (Energiepolitik, Strommarkt, Klimaschutz).",
+      "summary_quelle": "pdf_text"
+    },
+    {
       "register_number": "R002297",
       "org_name": "EnBW Energie Baden-Württemberg AG",
       "org_url": "https://www.lobbyregister.bundestag.de/suche/R002297/90083",
@@ -548,7 +638,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt die Beschleunigung von Planungs- und Genehmigungsverfahren für Stromspeicher und Kraftwerke, was ein zentrales Themenfeld der Unterabteilung IIIA (Stromerzeugung & Kraftwerke / Strommarktdesign) darstellt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002297",
@@ -582,7 +672,7 @@
       "abweichung": true,
       "abweichung_hinweis": "Das Dokument behandelt: Gesetz zur Beschleunigung von Planungs- und Genehmigungsverfahren für mehr Flexibilität im Stromsystem (StromFlexG)",
       "abweichung_thema": "Beschleunigung Genehmigungsverfahren Stromsystem",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002297",
@@ -616,7 +706,7 @@
       "abweichung": true,
       "abweichung_hinweis": "Das Dokument behandelt: Flexibilitätsbeschleunigungsgesetz (FlexG)",
       "abweichung_thema": "Verfahrensbeschleunigung Strominfrastruktur",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002747",
@@ -649,7 +739,7 @@
         }
       ],
       "priority": 1,
-      "gemini_status": "processed",
+      "gemini_status": "cached",
       "gemini_relevanz": "Das Dokument adressiert die Versorgungssicherheit mit Erdgas, was ein zentrales Thema der Energiepolitik und Infrastrukturplanung darstellt.",
       "summary_quelle": "pdf_text"
     },
@@ -678,7 +768,7 @@
         }
       ],
       "priority": 2,
-      "gemini_status": "processed",
+      "gemini_status": "cached",
       "gemini_relevanz": "Das Dokument analysiert die rechtliche Machbarkeit einer EU-weiten Übergewinnsteuer für fossile Energieunternehmen, was direkt in den Bereich EU-Energiepolitik und Wettbewerbsfähigkeit im EU-Binnenmarkt fällt.",
       "summary_quelle": "pdf_text"
     },
@@ -708,7 +798,7 @@
         }
       ],
       "priority": 2,
-      "gemini_status": "processed",
+      "gemini_status": "cached",
       "gemini_relevanz": "Das Dokument adressiert direkt die Ausgestaltung des Verteilnetzpakets, welches für die Stromnetztransformation und die Integration erneuerbarer Energien zentral ist.",
       "summary_quelle": "pdf_text"
     },
@@ -736,7 +826,7 @@
         }
       ],
       "priority": 2,
-      "gemini_status": "processed",
+      "gemini_status": "cached",
       "gemini_relevanz": "Das Dokument adressiert die Reform der Netzanschlussverfahren und das Verteilnetzpaket, welche zentrale Instrumente zur Umsetzung der Energiewende und zur Sicherung der Versorgungsinfrastruktur darstellen.",
       "summary_quelle": "pdf_text"
     },
@@ -771,7 +861,7 @@
         }
       ],
       "priority": 1,
-      "gemini_status": "processed",
+      "gemini_status": "cached",
       "gemini_relevanz": "Das Dokument adressiert direkt die EEG-Novelle 2027, den Ausbau erneuerbarer Energien, Netzanschlussverfahren und industrielle Strompreise, welche zentrale Themen der Unterabteilung IIIA sind.",
       "summary_quelle": "pdf_text"
     },
@@ -818,7 +908,7 @@
         }
       ],
       "priority": 1,
-      "gemini_status": "processed",
+      "gemini_status": "cached",
       "gemini_relevanz": "Das Dokument adressiert zentrale energiepolitische Finanzierungsfragen, die in den Zuständigkeitsbereich des BMWE fallen, insbesondere Industriestrompreise, Netzausbau, Wasserstoffinfrastruktur und die Mittelbindung im Klima- und Transformationsfonds (KTF).",
       "summary_quelle": "pdf_text"
     },
@@ -853,7 +943,7 @@
         }
       ],
       "priority": 1,
-      "gemini_status": "processed",
+      "gemini_status": "cached",
       "gemini_relevanz": "Das Dokument adressiert direkt die Reform der Netzanschlussverfahren, die Priorisierung von Netzanschlüssen sowie das Verteilnetzpaket, welche zentrale Themen der Unterabteilung IIIA (Stromnetz/Versorgungssicherheit) sind.",
       "summary_quelle": "pdf_text"
     },
@@ -896,7 +986,7 @@
         }
       ],
       "priority": 1,
-      "gemini_status": "processed",
+      "gemini_status": "cached",
       "gemini_relevanz": "Das Dokument adressiert direkt die Finanzierung des Klima- und Transformationsfonds (KTF), die Zweckbindung von Emissionshandelserlösen sowie Förderinstrumente für die industrielle Dekarbonisierung, welche zentrale Themen der Unterabteilung IIIA (u.a. Klimaschutz, Energiepreise, Industriepolitik) sind.",
       "summary_quelle": "pdf_text"
     },
@@ -941,7 +1031,7 @@
         }
       ],
       "priority": 1,
-      "gemini_status": "processed",
+      "gemini_status": "cached",
       "gemini_relevanz": "Das Dokument adressiert die Finanzierung des Klima- und Transformationsfonds (KTF) und die Verwendung von Emissionshandelserlösen, was direkt die Themenfelder 'Klimaschutz & Energiewende' sowie 'Energiepreise & -kosten' der Unterabteilung IIIA berührt.",
       "summary_quelle": "pdf_text"
     },
@@ -969,7 +1059,7 @@
         }
       ],
       "priority": 2,
-      "gemini_status": "processed",
+      "gemini_status": "cached",
       "gemini_relevanz": "Das Dokument adressiert die Ausgestaltung des Vergaberechts zur Förderung klimafreundlicher Produkte und Technologien, was direkt mit der industriellen Transformation und den energiepolitischen Zielen des BMWE korrespondiert.",
       "summary_quelle": "pdf_text"
     },
@@ -1005,7 +1095,7 @@
         }
       ],
       "priority": 1,
-      "gemini_status": "processed",
+      "gemini_status": "cached",
       "gemini_relevanz": "Das Dokument adressiert direkt die Reform der Netzanschlussverfahren und die Priorisierung von Netzanschlüssen, was zentrale Themen der Unterabteilung IIIA (Stromnetz/Versorgungssicherheit) sind.",
       "summary_quelle": "pdf_text"
     },
@@ -1041,7 +1131,7 @@
         }
       ],
       "priority": 1,
-      "gemini_status": "processed",
+      "gemini_status": "cached",
       "gemini_relevanz": "Das Dokument nimmt Stellung zur EEG-Novelle 2027 und adressiert dabei direkt die Schnittstellen zum Netzanschlusspaket, was zentrale Themen der Unterabteilung IIIA (Erneuerbare Energien, Strommarkt, Netze) betrifft.",
       "summary_quelle": "pdf_text"
     },
@@ -1068,7 +1158,7 @@
         }
       ],
       "priority": 1,
-      "gemini_status": "processed",
+      "gemini_status": "cached",
       "gemini_relevanz": "Das Dokument nimmt direkt Stellung zum Referentenentwurf der KWKG-Novelle, welche unter die Themenfelder 'Stromerzeugung & Kraftwerke' der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text"
     },
@@ -1107,7 +1197,7 @@
         }
       ],
       "priority": 1,
-      "gemini_status": "processed",
+      "gemini_status": "cached",
       "gemini_relevanz": "Das Dokument nimmt direkt Stellung zum Referentenentwurf für eine KWKG-Novelle, was in den Themenbereich 'Stromerzeugung & Kraftwerke' sowie 'Erneuerbare Energien' der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text"
     },
@@ -1146,7 +1236,7 @@
         }
       ],
       "priority": 1,
-      "gemini_status": "processed",
+      "gemini_status": "cached",
       "gemini_relevanz": "Das Dokument nimmt direkt Stellung zum Referentenentwurf der KWKG-Novelle 2027, welche ein zentrales Instrument der Energiegesetzgebung und Stromerzeugung darstellt.",
       "summary_quelle": "pdf_text"
     },
@@ -1384,7 +1474,7 @@
         }
       ],
       "priority": 1,
-      "gemini_status": "processed",
+      "gemini_status": "cached",
       "gemini_relevanz": "Das Dokument adressiert direkt die KWKG-Novelle 2027 und fordert spezifische Anpassungen für die energetische Nutzung von Klärgas in der öffentlichen Abwasserwirtschaft, was unter die Themenfelder 'Stromerzeugung & Kraftwerke' sowie 'Erneuerbare Energien (national)' fällt.",
       "summary_quelle": "pdf_text"
     },
@@ -1421,7 +1511,7 @@
         }
       ],
       "priority": 1,
-      "gemini_status": "processed",
+      "gemini_status": "cached",
       "gemini_relevanz": "Das Dokument adressiert direkt die EU-Klimapolitik und die Ausgestaltung des EU-Emissionshandels, welche zentrale Bestandteile der EU-Energiepolitik und Klimaschutzvorgaben der Unterabteilung IIIA sind.",
       "summary_quelle": "pdf_text"
     },
@@ -1458,7 +1548,7 @@
         }
       ],
       "priority": 1,
-      "gemini_status": "processed",
+      "gemini_status": "cached",
       "gemini_relevanz": "Das Dokument adressiert direkt die EU-Klimapolitik und die Ausgestaltung des EU-Emissionshandels, welche zentrale Themenfelder der Unterabteilung IIIA sind.",
       "summary_quelle": "pdf_text"
     },
@@ -1491,7 +1581,7 @@
         }
       ],
       "priority": 1,
-      "gemini_status": "processed",
+      "gemini_status": "cached",
       "gemini_relevanz": "Das Dokument betrifft die Ausgestaltung des THG-Quotenhandels und damit ein zentrales Instrument der Klimaschutz- und Energiepolitik, das direkte Auswirkungen auf die Investitionssicherheit bei erneuerbaren Energien hat.",
       "summary_quelle": "pdf_text"
     },
@@ -1506,7 +1596,7 @@
       "pdf_pages": 9,
       "sg_number": "SG2612090053",
       "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612090053",
-      "summary": "Gegenstand der Interessenvertretung ist das parlamentarische und ministerielle Verfahren zur Änderung des Gesetzes zur Entwicklung und Förderung der Windenergie auf See (WindSeeG) sowie der damit verbundenen energiewirtschaftsrechtlichen Regelungen. Die Interessenvertretung bezieht sich insbesondere auf die gesetzlichen Rahmenbedingungen für Ausschreibungen, Flächenentwicklung, Offshore-Netzanbindung, internationale Offshore-Kooperationsprojekte, Überbauung von Windparkflächen, Wasserstoffinfrastruktur auf See sowie weitere Vorgaben zur Planung, Genehmigung und Umsetzung des Offshore-Windenergieausbaus in Deutschland.",
+      "summary": "Die EnBW Energie Baden-Württemberg AG <b>schlägt eine Reform des Auktionsdesigns</b> für Offshore-Windenergie vor, um die Wirtschaftlichkeit von Projekten zu verbessern und die Akteursvielfalt zu stärken. Das Unternehmen fordert die <b>Einführung einer Zuschlagsbegrenzung</b>, nach der jedem Teilnehmer pro Auktion nur eine Fläche zugeteilt werden darf. Zudem wird die <b>Etablierung eines transparenten, rundenbasierten Auktionsverfahrens</b> empfohlen, um Wettbewerb zu fördern und eine marktgerechte Preisbildung zu ermöglichen. Ab 2029 sollen laut EnBW <b>ausschließlich zentral voruntersuchte Flächen</b> angeboten werden, um Entwicklungsrisiken zu minimieren. Zur Vermeidung von Ineffizienzen bei der Flächenvergabe wird eine <b>Bündelung der jährlichen Ausschreibungen</b> angeregt. Ziel dieser Maßnahmen ist es, die Abhängigkeit von wenigen großen Projektentwicklern zu reduzieren und die Erreichung der Offshore-Ausbauziele abzusichern.",
       "register_description": "Gegenstand der Interessenvertretung ist das parlamentarische und ministerielle Verfahren zur Änderung des Gesetzes zur Entwicklung und Förderung der Windenergie auf See (WindSeeG) sowie der damit verbundenen energiewirtschaftsrechtlichen Regelungen. Die Interessenvertretung bezieht sich insbesondere auf die gesetzlichen Rahmenbedingungen für Ausschreibungen, Flächenentwicklung, Offshore-Netzanbindung, internationale Offshore-Kooperationsprojekte, Überbauung von Windparkflächen, Wasserstoffinfrastruktur auf See sowie weitere Vorgaben zur Planung, Genehmigung und Umsetzung des Offshore-Windenergieausbaus in Deutschland.",
       "recipients": [
         "Bundestag"
@@ -1538,7 +1628,9 @@
         }
       ],
       "priority": 1,
-      "gemini_status": "pending"
+      "gemini_status": "processed",
+      "gemini_relevanz": "Das Dokument adressiert direkt die gesetzlichen Rahmenbedingungen für Ausschreibungen im Rahmen des WindSeeG, was ein zentrales Themenfeld der Unterabteilung IIIA (Erneuerbare Energien/Offshore-Ausbau) darstellt.",
+      "summary_quelle": "pdf_text"
     },
     {
       "register_number": "R001879",
@@ -1708,7 +1800,7 @@
         }
       ],
       "priority": 2,
-      "gemini_status": "processed",
+      "gemini_status": "cached",
       "gemini_relevanz": "Das Dokument behandelt die Auswirkungen des geplanten PFAS-Verbots auf die Kälte-, Klima- und Wärmepumpenwirtschaft, was direkt die Sektorkopplung, Wärmewende und die Verfügbarkeit von Kältemitteln für die Energiewende betrifft.",
       "summary_quelle": "pdf_text"
     },
@@ -1744,7 +1836,7 @@
         }
       ],
       "priority": 1,
-      "gemini_status": "processed",
+      "gemini_status": "cached",
       "gemini_relevanz": "Das Dokument behandelt die Auswirkungen des Industrial Accelerator Act (IAA) auf öffentliche Energieunternehmen, insbesondere im Hinblick auf Wettbewerbsverzerrungen bei der Beschaffung von Netto-Null-Technologien und Netzinfrastruktur, was direkt die Themenfelder EU-Energiepolitik und Stromnetze berührt.",
       "summary_quelle": "pdf_text"
     },
@@ -1781,7 +1873,7 @@
         }
       ],
       "priority": 1,
-      "gemini_status": "processed",
+      "gemini_status": "cached",
       "gemini_relevanz": "Das Dokument adressiert energiepolitische Rahmenbedingungen für die Luftfahrt, insbesondere den Hochlauf nachhaltiger Flugkraftstoffe (SAF), Wasserstoffinfrastruktur und die Auswirkungen der EU-Klimaschutzregulierung (ETS/Fit for 55) auf die Wettbewerbsfähigkeit.",
       "summary_quelle": "pdf_text"
     },
@@ -10120,7 +10212,7 @@
         }
       ],
       "priority": 2,
-      "gemini_status": "processed",
+      "gemini_status": "cached",
       "gemini_relevanz": "Das Dokument thematisiert Anforderungen an die Energieeffizienz von KI-Systemen und Rechenzentren im Kontext der nationalen Umsetzung der KI-Verordnung, was Berührungspunkte zu den Themenfeldern Klimaschutz und Energieeffizienz aufweist.",
       "summary_quelle": "pdf_text"
     },
@@ -121809,6 +121901,6 @@
       "abweichung_thema": "Gesetzliche Regelung der Berufsbezeichnungen Gutachter und…"
     }
   ],
-  "gemini_filtered_out": 1405,
+  "gemini_filtered_out": 1409,
   "gemini_legacy_open": 0
 }
