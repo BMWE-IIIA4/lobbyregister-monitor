@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T16:30:40.309135+01:00",
-  "newly_added": 3,
+  "generated_at": "2026-12-13T15:18:58.167697+01:00",
+  "newly_added": 0,
   "statements": [
     {
       "register_number": "R000598",
@@ -1628,7 +1628,7 @@
         }
       ],
       "priority": 1,
-      "gemini_status": "processed",
+      "gemini_status": "cached",
       "gemini_relevanz": "Das Dokument adressiert direkt die gesetzlichen Rahmenbedingungen für Ausschreibungen im Rahmen des WindSeeG, was ein zentrales Themenfeld der Unterabteilung IIIA (Erneuerbare Energien/Offshore-Ausbau) darstellt.",
       "summary_quelle": "pdf_text"
     },
