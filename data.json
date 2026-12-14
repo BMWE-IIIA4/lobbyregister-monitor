@@ -1,7 +1,517 @@
 {
-  "generated_at": "2026-12-13T15:18:58.167697+01:00",
-  "newly_added": 0,
+  "generated_at": "2026-12-14T16:27:54.347768+01:00",
+  "newly_added": 21,
   "statements": [
+    {
+      "register_number": "R002143",
+      "org_name": "Netze BW GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002143/89815",
+      "regulatory_project_title": "Initiierung einer Wasserstoff-Haftungsverordnung ",
+      "sending_date": "2026-11-03",
+      "upload_date": "2026-12-14",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/63/73/887507/Stellungnahme-Gutachten-SG2612140027.pdf",
+      "pdf_pages": 3,
+      "sg_number": "SG2612140027",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612140027",
+      "summary": "Die Netze BW GmbH <b>fordert die zeitnahe Schaffung einer Wasserstoff-Haftungsverordnung</b>, um Rechtssicherheit für den Wasserstoffmarkt zu gewährleisten. Ohne eine solche Verordnung drohen den Netzbetreibern bei der Umsetzung der Kooperationsvereinbarung (KoV H2) <b>unkalkulierbare Haftungsrisiken</b>, die nicht versicherbar sind. Die Standardisierung der Netzzugangsverträge gemäß EnWG erfordert eine klare gesetzliche Risikoverteilung, da eine <b>individualvertragliche Haftungsvereinbarung</b> bei massengeschäftstauglichen Prozessen prozessual nicht umsetzbar ist. Die Netzbetreiber warnen, dass bei fehlender Haftungsbegrenzung die <b>Bereitschaft zur Risikoübernahme</b> bei Kapazitätsermittlung und Netzprozessen entfällt. Dies gefährdet die fristgerechte Umsetzung der regulatorischen Vorgaben zum 01.01.2028. Eine gesetzliche Regelung ist daher zwingend erforderlich, um eine <b>diskriminierungsfreie Abwicklung</b> des Netzzugangs zu ermöglichen.",
+      "register_description": "Die Netze BW regt die zeitnahe Schaffung einer Wasserstoff-Haftungsverordnung an. Eine solche Verordnung würde Rechtssicherheit schaffen, Haftungsrisiken adressieren und hierdurch einen erfolgreichen Start des Wasserstoffmarkts ermöglichen.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument adressiert die regulatorischen Rahmenbedingungen für den Wasserstoffhochlauf und die Netzinfrastruktur, was direkt in die Zuständigkeit der Unterabteilung IIIA fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R002034",
+      "org_name": "Mercedes-Benz Group AG",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002034/90211",
+      "regulatory_project_title": "Industrial Accelerator Act der Europäischen Union",
+      "sending_date": "2026-12-10",
+      "upload_date": "2026-12-14",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/6c/37/887532/Stellungnahme-Gutachten-SG2612140025.pdf",
+      "pdf_pages": 3,
+      "sg_number": "SG2612140025",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612140025",
+      "summary": "Die <b>Mercedes-Benz Group AG</b> <b>warnt vor weitreichenden Folgen</b> der im Industrial Accelerator Act (IAA) geplanten Investitionskontrollen für ausländische Direktinvestitionen. Das Unternehmen <b>fordert einen ausgewogenen Ansatz</b>, um die Investitionsbereitschaft in Zukunftsfelder wie die Batteriewertschöpfungskette nicht zu gefährden. Es wird eine <b>Bestandsschutzklausel (Grandfathering)</b> für bestehende Standorte und Anlagen angemahnt, um die Modernisierung und Planungssicherheit zu gewährleisten. Zudem wird eine <b>gestaffelte Einführung</b> der Anforderungen an die lokale Herkunft von Batteriekomponenten sowie ein <b>Phase-in für Beschäftigungsquoten</b> empfohlen. Die <b>Wettbewerbsfähigkeit des Standorts</b> müsse durch optimierte Rahmenbedingungen wie Energiekosten und Genehmigungsverfahren gestärkt werden. Abschließend wird vor der Schaffung <b>doppelter oder paralleler Strukturen</b> zur nationalen Investitionsprüfung gewarnt.",
+      "register_description": "Im Rahmen des Industrial Accelerator Acts muss sichergestellt werden, dass die EU im Automobilbereich konsequent auf marktverzerrende, protektionistische Maßnahmen verzichtet.\r\nEingriffe sollten strikt auf klar definierte Ausnahmefälle und einen engen, verhältnismäßigen Rahmen beschränkt bleiben. \r\nVorgaben auf Fahrzeug- oder Komponentenebene müssen praktikabel ausgestaltet und umsetzbar sein.\r\nSie dürfen nicht in Konflikt mit bestehenden Freihandelsabkommen geraten.",
+      "recipients": [
+        "BKAmt"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument befasst sich mit den Auswirkungen des EU Industrial Accelerator Acts auf ausländische Direktinvestitionen in der Batteriewertschöpfungskette, was direkt die Themenfelder EU-Energiepolitik, Wettbewerbsfähigkeit und industrielle Transformation berührt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R000594",
+      "org_name": "Bundesverband der Energie-Abnehmer e. V. (VEA)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000594/90208",
+      "regulatory_project_title": "Regelungsvorhaben der Bundesnetzagentur",
+      "sending_date": "2026-12-10",
+      "upload_date": "2026-12-14",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/f5/d9/887477/Stellungnahme-Gutachten-SG2612140024.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612140024",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612140024",
+      "summary": "Der Bundesverband der Energie-Abnehmer e. V. (VEA) <b>kritisiert</b> den Entwurf zur Reform der Allgemeinen Netzentgeltsystematik (AgNes) als mittelstandsfeindlich. Die Organisation warnt vor einer <b>Umverteilung der Netzkosten</b> zulasten mittelständischer Betriebe und fordert einen diskriminierungsfreien <b>Zugang zu Sondernetzentgelten</b> ab der Mittelspannung. Zudem wird eine Begrenzung der Spreizung zwischen Arbeitspreisen gefordert, um <b>Flexibilität zu belohnen</b> statt zu bestrafen. Die Unterzeichner lehnen die geplante Beschränkung der Übergangsregelungen auf die Hochspannungsebene ab. Zur Finanzierung der Sondernetzentgelte wird eine <b>Entlastung aus dem Bundeshaushalt</b> oder dem Klima- und Transformationsfonds verlangt. Abschließend wird betont, dass die Reform zwingend faire Entlastungen auf allen Spannungsebenen gewährleisten muss.",
+      "register_description": "Entwicklung der individuellen Stromnetzentgelte nach § 19 Absatz 2 StromNEV",
+      "recipients": [
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument befasst sich direkt mit der Ausgestaltung von Netzentgelten und Sondernetzentgelten, was unter die Zuständigkeit der Unterabteilung IIIA (Strommarktregulierung/Netzentgelte) fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R004424",
+      "org_name": "IVSH Industrieverband Schneid- und Haushaltwaren e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R004424/90205",
+      "regulatory_project_title": "StromStG - Stromsteuer/-preise",
+      "sending_date": "2026-12-11",
+      "upload_date": "2026-12-14",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/f5/85/887439/Stellungnahme-Gutachten-SG2612140023.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612140023",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612140023",
+      "summary": "Der IVSH <b>kritisiert</b> den Entwurf zur Reform der Allgemeinen Netzentgeltsystematik (AgNes) als mittelstandsfeindlich. Die Verbände <b>warnen vor einer Umverteilung</b> der Netzkosten zulasten mittelständischer Betriebe und einer Hemmung der industriellen Elektrifizierung. Gefordert wird ein <b>diskriminierungsfreier Zugang zu Sondernetzentgelten</b> für alle Unternehmen ab der Mittelspannung. Zudem wird eine <b>Begrenzung der Spreizung</b> des Arbeitspreises verlangt, um Anreize für netzdienliche Flexibilität zu erhalten. Die Finanzierung der Sondernetzentgelte soll aus dem Bundeshaushalt oder dem Klima- und Transformationsfonds erfolgen, um <b>zusätzliche Belastungen</b> für die Wirtschaft zu vermeiden.",
+      "register_description": "Das Problem:\r\nDie geplante Maßnahme erreicht nur einen kleinen Teil der Industrie / Wirtschaft. Viele unserer Mitglieder – insbesondere kleine und mittlere Unternehmen  – bleiben außen vor, obwohl sie ebenfalls stark stromkostenbelastet sind, aber nicht als \"energieintensiv\" gelten.\r\n\r\nDer IVSH fordert:\r\n\r\nEine Stromsteuersenkung für alle Verbrauchergruppen – nicht nur für ausgewählte Branchen.\r\nFaire Rahmenbedingungen für Investitionen in Digitalisierung, Effizienz und Klimaschutz. Keine Bevorzugung / Zweiklassengesellschaft. ",
+      "recipients": [
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Die Stellungnahme betrifft die Netzentgeltreform, welche für die Versorgungssicherheit und Stromkostenbelastung der Industrie (Unterabteilung IIIA) von hoher Relevanz ist.",
+      "summary_quelle": "pdf_text",
+      "abweichung": true,
+      "abweichung_hinweis": "Das Dokument behandelt die Reform der Netzentgeltsystematik (AgNes) und nicht das Stromsteuergesetz.",
+      "abweichung_thema": "Reform Netzentgeltsystematik AgNes",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R000996",
+      "org_name": "ITAD - Interessengemeinschaft der Thermischen Abfallbehandlungsanlagen in Deutschland e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000996/90198",
+      "regulatory_project_title": "Sachgerechte Berücksichtigung thermischer Abfallbehandlungsanlagen bei der KWKG-Novelle 2027",
+      "sending_date": "2026-12-09",
+      "upload_date": "2026-12-14",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/3b/3f/887370/Stellungnahme-Gutachten-SG2612140021.pdf",
+      "pdf_pages": 10,
+      "sg_number": "SG2612140021",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612140021",
+      "summary": "Die Interessengemeinschaft der Thermischen Abfallbehandlungsanlagen (ITAD) <b>kritisiert</b> den Referentenentwurf zur KWKG-Novelle 2027, da dieser die spezifischen Rahmenbedingungen der thermischen Abfallbehandlung (TAB) zur Sicherung der Daseinsvorsorge unzureichend berücksichtigt. Der Verband <b>fordert eine Differenzierung</b> zwischen marktgetriebener Energieerzeugung und der notwendigen Abwärmenutzung aus der Abfallverwertung. Insbesondere wird eine <b>Ausnahme von der positiven Strompreisgrenze</b> für unvermeidbare Stromerzeugung sowie eine Anpassung der Modernisierungsanforderungen verlangt. Zudem warnt die ITAD vor einer Verkürzung der Förderfristen und <b>beantragt die Sicherstellung der Eigenstromversorgung</b> für CO2-Abscheidungsanlagen und Wärmepumpen. Abschließend wird eine <b>konsistente Nachweis- und Bilanzierungssystematik</b> für die Integration von Abwärme in kommunale Wärmenetze angemahnt.",
+      "register_description": "ITAD setzt sich bei der KWKG-Novelle für eine Differenzierung zwischen marktgetriebener Energieerzeugung und der Abwärmenutzung thermischer Abfallbehandlungsanlagen (TAB) ein. Gefordert werden Ausnahmen von der positiven Strompreisgrenze, praxisgerechte Modernisierungs- und Hocheffizienzanforderungen, flexible Anlagenabgrenzungen, investitionssichere Förderfristen und Übergangsregelungen, die Begrenzung des Kumulierungsverbots auf denselben Fördergegenstand, sachgerechte Förderstundenkontingente sowie der Erhalt wirtschaftlicher Flexibilisierungsmöglichkeiten. Zudem sollen die Eigenstromversorgung einschließlich CO2-Abscheidung und die Förderfähigkeit von Wärmenetzen mit erneuerbarer Wärme und unvermeidbarer Abwärme aus TAB sichergestellt werden.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument nimmt direkt Stellung zum Referentenentwurf der KWKG-Novelle 2027 und adressiert zentrale Aspekte der Stromerzeugung und Wärmenutzung aus thermischen Abfallbehandlungsanlagen, die in den Zuständigkeitsbereich der Unterabteilung IIIA fallen.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R002202",
+      "org_name": "Power to X Allianz (PtX Allianz)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002202/90187",
+      "regulatory_project_title": "Anpassung der Rahmenbedingungen für Investitionen in PtX- und Wasserstoffprojekte",
+      "sending_date": "2026-12-09",
+      "upload_date": "2026-12-14",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/97/65/887269/Stellungnahme-Gutachten-SG2612140008.pdf",
+      "pdf_pages": 4,
+      "sg_number": "SG2612140008",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612140008",
+      "summary": "Die <b>Power to X Allianz</b> <b>begrüßt</b> die Impulse des BMWE zum Wasserstoffhochlauf, <b>fordert</b> jedoch eine stärkere <b>Absicherung der Erzeugung</b>, um Investitionssicherheit zu gewährleisten. Die Allianz kritisiert, dass aktuelle Instrumente primär die Nachfrage stärken, während für Erzeuger langfristig bankfähige Erlöse fehlen. Sie <b>empfiehlt</b> die Einführung eines <b>zweiseitigen Differenzvertrags</b> für Erzeugungsanlagen sowie eine <b>Aufstockung des Wasserstoff-Fensters</b>. Zudem wird eine <b>ressortübergreifende Abstimmung</b> der Instrumente gefordert, um einheitliche Anrechnungsregeln für Wasserstoffmengen zu schaffen. Schließlich mahnt die Allianz eine <b>Beschleunigung des Netzausbaus</b> und eine Anpassung der Rahmenbedingungen für Elektrolyseure an, um den Markthochlauf nicht durch Verzögerungen zu gefährden.",
+      "register_description": "Bessere finanzielle Ausstattung bestehender Instrumente zum Hochlauf grüner PtX-Produkte, insbesondere H2Global und European Hydrogen Bank (Auction as a Service)\r\nEntwicklung weiterer Maßnahmen, die insbesondere die Anreize und Finanzierungsperspektiven für die Produktion, den Transport und die Anwendung setzen.",
+      "recipients": [
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        },
+        {
+          "code": "FOI_ENERGY_OTHER",
+          "label": "Energie (sonstige)"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ENERGY_FOSSILE",
+          "label": "Fossile Energie"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument adressiert zentrale Aspekte der Wasserstoffstrategie, Investitionsförderung für Elektrolyseure und regulatorische Rahmenbedingungen, die direkt in den Zuständigkeitsbereich der Unterabteilung IIIA fallen.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R001459",
+      "org_name": "Die Deutsche Kreditwirtschaft",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001459/90242",
+      "regulatory_project_title": "Vorschläge zur Reduzierung der bankaufsichtsrechtlichen Regulierungslast auf europäischer Ebene",
+      "sending_date": "2026-11-19",
+      "upload_date": "2026-12-14",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/19/10/887721/Stellungnahme-Gutachten-SG2612140048.pdf",
+      "pdf_pages": 7,
+      "sg_number": "SG2612140048",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612140048",
+      "summary": "Die <b>Deutsche Kreditwirtschaft schlägt vor</b>, das Kleinbankenregime nicht allein an der Bilanzsumme festzumachen, sondern um qualitative Kriterien für <b>small, less complex institutions (SLCI)</b> zu ergänzen. Sie fordert eine <b>Anpassung der Definition</b> in der CRR auf eine Bilanzsumme von bis zu 10 Mrd. EUR bei gleichzeitig einfachem Geschäftsmodell. Zudem wird eine <b>Reduktion der Reporting- und Offenlegungspflichten</b> sowie eine <b>Befreiung von ESG-Berichtspflichten</b> für diese Institute angestrebt. Die Organisation empfiehlt eine <b>Umkehr der Beweislast</b> bei neuen ESA-Vorgaben, um eine Überregulierung zu vermeiden. Des Weiteren wird eine <b>Lockerung der Governance-Vorgaben</b>, insbesondere bei Eignungsprüfungen und Vergütungsregeln, gefordert. Abschließend plädiert sie für eine <b>Vereinfachung aufsichtlicher Stresstests</b> und eine flexiblere Handhabung bei bankinternen Fusionen.",
+      "register_description": "Vorschläge zur Anpassung des europäischen bankaufsichtsrechlichen Regulierungsrahmens, u.a.Vermeidung negativer ökonomischer Auswirkungen von Regulierung, Verankerung von Proportionalität im Gesetzesrahmen, Vereinfachung der Vorschriften für makroprudenzielle Instrumente, wettbewerbsfähigeres Verbriefungsrahmenwerk, Angleichung KMU-Definition, Reduzierung ESG-Offenlegung, Auschluss von durchgeleiteten Förderdarlehen im Rahmen v. MREL, Aufhebung des Bonus Caps in der Vergütung und Abbau von Redundanzen und Inkonsistenzen, Anwendung der Definition der Baseler Core Principles zur Bestimmung von Schattenbanken, Schaffung der Option der Meldung von Betragsdaten in Mio. EUR statt EUR (EBA-Meldeanford.), Vermeidung Doppelregul. (DORA, Outsourcing), Stärkung des Wirtschaftsstandortes Deutschland. ",
+      "recipients": [
+        "BMF"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument befasst sich ausschließlich mit bankaufsichtsrechtlichen Regelungen (CRR/CRD) und der Ausgestaltung des Kleinbankenregimes für Kreditinstitute. Es besteht kein inhaltlicher Bezug zu den Themenfeldern der Unterabteilung IIIA (Energiepolitik, Strommarkt, Klimaschutz).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R001693",
+      "org_name": "Bundesverband der Deutschen Volksbanken und Raiffeisenbanken e.V. (BVR) ",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001693/90247",
+      "regulatory_project_title": "Vorschläge zur Reduzierung der bankaufsichtsrechtlichen Regulierungslast auf europäischer Ebene",
+      "sending_date": "2026-11-19",
+      "upload_date": "2026-12-14",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/49/2f/887677/Stellungnahme-Gutachten-SG2612140031.pdf",
+      "pdf_pages": 7,
+      "sg_number": "SG2612140031",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612140031",
+      "summary": "Der <b>Bundesverband der Deutschen Volksbanken und Raiffeisenbanken e.V. schlägt vor</b>, das <b>Kleinbankenregime</b> nicht allein auf ein Bilanzsummen-Kriterium zu stützen. Er fordert eine <b>Erweiterung der Kriterien</b> um ein einfaches Geschäftsmodell sowie die Einführung von <b>Opt-in- und Opt-out-Optionen</b> für Institute. Zur Entlastung kleinerer Institute wird eine <b>Reduktion von Reporting- und Offenlegungspflichten</b> sowie eine Anpassung der Governance-Vorgaben angestrebt. Zudem soll die <b>Beweislast für ergänzende Aufsichtsvorgaben</b> umgekehrt werden, um eine <b>Proportionalität</b> im Regulierungsrahmen sicherzustellen. Konkrete <b>Anpassungen der CRR und CRD</b> werden als Anlage beigefügt, um die regulatorische Last für Institute mit einer Bilanzsumme bis 10 Mrd. Euro zu senken.",
+      "register_description": "Vorschläge zur Anpassung des europäischen bankaufsichtsrechlichen Regulierungsrahmens, u.a.Vermeidung negativer ökonomischer Auswirkungen von Regulierung, Verankerung von Proportionalität im Gesetzesrahmen, Vereinfachung der Vorschriften für makroprudenzielle Instrumente, wettbewerbsfähigeres Verbriefungsrahmenwerk und Abbau von Redundanzen und Inkonsistenzen, Stärkung des Wirtschaftsstandortes Deutschland. ",
+      "recipients": [
+        "BMF"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument befasst sich ausschließlich mit bankaufsichtsrechtlichen Regulierungsfragen (CRR/CRD) für Kreditinstitute und enthält keinen inhaltlichen Bezug zu den Themenfeldern der Unterabteilung IIIA des BMWK (Energiepolitik, Strommarkt, Klimaschutz).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R002096",
+      "org_name": "game - Verband der deutschen Games-Branche",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002096/90224",
+      "regulatory_project_title": "EU KIDS Act: Verhältnismäßiger, risikobasierter Jugendschutz für Games statt Übertragung der Regeln für soziale Medien",
+      "sending_date": "2026-12-11",
+      "upload_date": "2026-12-14",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/26/fa/887554/Stellungnahme-Gutachten-SG2612140030.pdf",
+      "pdf_pages": 18,
+      "sg_number": "SG2612140030",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612140030",
+      "summary": "Der game – Verband der deutschen Games-Branche <b>unterstützt</b> das Ziel eines harmonisierten Jugendschutzes, <b>kritisiert</b> jedoch die pauschale Übertragung von Social-Media-Regeln auf Online-Spiele. Der Verband fordert einen <b>risikobasierten Ansatz</b>, der die spezifischen Strukturen von Games berücksichtigt und bewährte <b>Ko-Regulierungssysteme</b> wie USK und PEGI einbindet. Zudem wird eine <b>Entlastung für KMU</b> sowie eine längere Übergangsfrist von mindestens 24 Monaten gefordert. Die Organisation betont, dass <b>Elternrechte</b> gewahrt bleiben müssen und eine strenge Altersverifikation nur für Inhalte ab 18 Jahren verhältnismäßig sei. Abschließend wird eine engere Abstimmung mit anderen Rechtsakten wie dem Digital Fairness Act angemahnt.",
+      "register_description": "Der game begleitet die Meinungsbildung von Bundesregierung und Bundestag zur deutschen Position in den Ratsverhandlungen über den EU KIDS Act (COM(2026) 681 final, 2026/0286 (COD)). Er teilt das Ziel eines wirksamen, unionsweit harmonisierten Schutzes Minderjähriger, wendet sich aber gegen die pauschale Übertragung der für soziale Medien entwickelten Pflichten auf Online-Spiele. Der Verband fordert einen risikobasierten, altersdifferenzierten Ansatz, die Absicherung der Ko-Regulierung durch USK, PEGI und IARC, die Wahrung des Elternrechts und des Rechts von Kindern auf Teilhabe, Kohärenz mit DSA, DFA und KI-Verordnung, Entlastungen für KMU sowie einen Geltungsbeginn von frühestens 24 Monaten nach Inkrafttreten.",
+      "recipients": [
+        "BMJV",
+        "BMBFSFJ",
+        "BMFTR",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_DOMESTIC_MARKET",
+          "label": "EU-Binnenmarkt"
+        },
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument befasst sich mit dem EU KIDS Act und dem Jugendschutz in der Games-Branche. Diese Themen fallen nicht in die Zuständigkeit der Unterabteilung IIIA des BMWK, die sich auf Energiepolitik, Strommarktregulierung und Klimaschutz konzentriert.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R000952",
+      "org_name": "Deutscher Anwaltverein e.V. ",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000952/88283",
+      "regulatory_project_title": "Der DAV begrüßt das Verhandlungsmandat des Rates zum Verordnungsvorschlag für die EU Inc., sieht im Detail jedoch noch Regelungslücken.",
+      "sending_date": "2026-11-13",
+      "upload_date": "2026-12-14",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/47/20/887603/Stellungnahme-Gutachten-SG2612140029.pdf",
+      "pdf_pages": 36,
+      "sg_number": "SG2612140029",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612140029",
+      "summary": "Der <b>Deutsche Anwaltverein</b> <b>begrüßt</b> das Verhandlungsmandat des Rates zur <b>EU Inc.</b>, sieht jedoch weiterhin <b>Regelungslücken</b> im Innenverhältnis. Die Organisation <b>lehnt</b> zusätzliche Gestaltungsvarianten wie die 'steward-owned EU Inc.' sowie Branchenausschlüsse ab, da diese die Komplexität erhöhen und die Realisierungschancen gefährden. Kritisiert wird die Beschränkung des Fast-track-Verfahrens auf gründungen ohne Kapitaleinlage sowie die verpflichtende Nutzung von NACE-Codes für den Unternehmensgegenstand. Der DAV <b>fordert</b> eine eigenständige Regelung der 'Public Phase' für börsennotierte EU Incs, um Anleger- und Minderheitenschutz zu gewährleisten. Zudem wird die <b>Streichung</b> des zentralen digitalen Registers bedauert, da dies die angestrebte Verwaltungsvereinfachung schwächt. Abschließend wird die <b>Kodifizierung</b> von Treuepflichten als nicht erforderlich erachtet, während eine Klarstellung zum Beschlussmängelrecht angemahnt wird.",
+      "register_description": "as Mandat des Rates ist ein bedeutender Schritt hin zu einer wirklich europäischen Rechtsform: Es regelt das Innenverhältnis der Gesellschaft deutlich dichter, klärt die Normenhierarchie und hält an der EU Inc. als vielseitig einsetzbarer Rechtsform für alle Unternehmen und Branchen fest. Gleichwohl verbleiben Regelungslücken und klärungsbedürftige Punkte und wir verweisen hierzu auf unsere Stellungnahme und die darin enthaltene Zusammenfassung in den Randnummern 1-10. ",
+      "recipients": [
+        "BMF",
+        "BMJV",
+        "BMAS",
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument befasst sich ausschließlich mit gesellschaftsrechtlichen Fragestellungen zur Einführung der Rechtsform 'EU Inc.' und enthält keinen inhaltlichen Bezug zu den Themenfeldern der Unterabteilung IIIA (Energiepolitik, Strommarkt, Klimaschutz).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R000952",
+      "org_name": "Deutscher Anwaltverein e.V. ",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000952/88283",
+      "regulatory_project_title": " Der DAV begrüßt den Vorschlag der EU-Kommission für eine Cloud- und AI Development Act (CADA), sieht jedoch im Einzelnen Anpassungsbedarf.",
+      "sending_date": "2026-11-11",
+      "upload_date": "2026-12-14",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/0d/29/887601/Stellungnahme-Gutachten-SG2612140028.pdf",
+      "pdf_pages": 13,
+      "sg_number": "SG2612140028",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612140028",
+      "summary": "Der <b>Deutsche Anwaltverein</b> <b>begrüßt</b> den Vorschlag für einen <b>Cloud and AI Development Act</b> (CADA) als wichtigen Baustein für digitale Souveränität, sieht jedoch erheblichen <b>Präzisierungsbedarf</b>. Die Organisation fordert eine klarere Definition der <b>Souveränitätsstufen</b> sowie harmonisierte Standards für deren Nachweis, um Rechtsunsicherheit zu vermeiden. Zudem wird eine zentrale, verbindliche <b>Länderliste</b> zur Bewertung drittstaatlicher Rechtsordnungen angeregt, um die fortlaufende Einhaltung der Anforderungen zu erleichtern. Der DAV kritisiert das in Art. 29 CADA-E vorgesehene Verfahren zur Risikoanalyse als zu bürokratisch und zeitaufwändig. Abschließend wird eine <b>Ausnahme für Open-Source-Komponenten</b> empfohlen, um die Innovationsfähigkeit nicht durch zu starre Kontrollvorgaben zu gefährden.",
+      "register_description": "Der DAV begrüßt grundsätzlich die Bemühungen der Europäischen Kommission um digitale Souveränität und Datenhoheit in Europa. Der vorgeschlagene Cloud and AI Development Act kann hierzu einen wichtigen Beitrag leisten.\r\nAus Sicht des DAV bedarf der Verordnungsvorschlag jedoch weiterer Präzisierungen. Dies betrifft insbesondere die Ausgestaltung der Souveränitätsstufen sowie die Anforderungen an deren Nachweis und dauerhafte Einhaltung. Auch einzelne Begriffe und Verfahren sollten klarer definiert werden, um unterschiedliche Auslegungen und eine uneinheitliche Anwendung in den Mitgliedstaaten zu vermeiden.",
+      "recipients": [
+        "BMJV",
+        "BMI",
+        "BMDS",
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument befasst sich mit dem europäischen Cloud- und KI-Ökosystem (CADA). Dies fällt nicht in die Zuständigkeit der Unterabteilung IIIA des BMWK, da kein direkter Bezug zur Energiepolitik, Strommarktregulierung oder Energiewende besteht.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R000008",
+      "org_name": "TÜV-Verband e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000008/90191",
+      "regulatory_project_title": "Reform des Akkreditierungssystems in Deutschland",
+      "sending_date": "2026-10-22",
+      "upload_date": "2026-12-14",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/bf/f8/887332/Stellungnahme-Gutachten-SG2612140019.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612140019",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612140019",
+      "summary": "Der <b>TÜV-Verband kritisiert</b> die zunehmenden <b>Marktzugangsbeschränkungen</b> für nicht-chinesische Zertifizierungsstellen in China. Die chinesische Zertifizierungsverwaltung CNCA verweigert vermehrt die Registrierung internationaler Zertifizierungsregeln, insbesondere für den Qualitätsstandard IATF 16949. Diese Praxis führt zu einer <b>Wettbewerbsasymmetrie</b>, die deutsche Automobilhersteller und Zulieferer durch höhere Kosten und Unsicherheiten belastet. Zudem wird der Schutz sensibler Unternehmensdaten durch den eingeschränkten Zugang zu vertrauenswürdigen Zertifizierern gefährdet. Der Verband fordert die Bundesregierung auf, diese Benachteiligungen im deutsch-chinesischen Wirtschaftsdialog aufzugreifen. Ziel sind <b>transparente Entscheidungen</b>, die Anerkennung internationaler Verfahren sowie die Prüfung möglicher <b>Gegenmaßnahmen</b> bei fortbestehenden Ungleichgewichten.",
+      "register_description": "Ziel muss ein leistungsfähiges, unabhängiges und zukunftsfestes Akkreditierungssystem in Deutschland sein, mit bürokratiearmen, schnelleren, transparenten Akkreditierungsverfahren, digitalen Prozessen, einer angemessenen Ressourcen- und Gebührenstruktur, klarer Governance der DAkkS sowie bessere europäische und internationale Anschlussfähigkeit zur Sicherung eines Level-Playing-Fields in der europäischen Akkreditierungslandschaft.",
+      "recipients": [
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_DOMESTIC_MARKET",
+          "label": "EU-Binnenmarkt"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument befasst sich mit außenwirtschaftlichen Handelsfragen und Zertifizierungshemmnissen in China. Es besteht kein inhaltlicher Bezug zu den energiepolitischen Themenfeldern der Unterabteilung IIIA des BMWK.",
+      "summary_quelle": "pdf_text",
+      "abweichung": true,
+      "abweichung_hinweis": "Das Dokument behandelt Handelshemmnisse und Marktzugangsbeschränkungen für deutsche Zertifizierungsstellen in China, nicht die Reform des deutschen Akkreditierungssystems.",
+      "abweichung_thema": "Marktzugang Zertifizierungsstellen China",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R000008",
+      "org_name": "TÜV-Verband e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000008/90191",
+      "regulatory_project_title": "Überarbeitung des New Legislative Framework - Anpassung an Digitalisierung und Kreislaufwirtschaft",
+      "sending_date": "2026-11-05",
+      "upload_date": "2026-12-14",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/c1/aa/887328/Stellungnahme-Gutachten-SG2612140017.pdf",
+      "pdf_pages": 7,
+      "sg_number": "SG2612140017",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612140017",
+      "summary": "Der <b>TÜV-Verband lehnt</b> eine geplante <b>EU-Niederlassungspflicht</b> für Unterauftragnehmer notifizierter Stellen im Rahmen des European Product Act ab. Die Organisation argumentiert, dass ein geografisches Kriterium nicht mit der <b>Qualität</b> oder Kompetenz der Konformitätsbewertung korreliert. Stattdessen wird gefordert, am bewährten <b>Verantwortungsprinzip</b> festzuhalten, bei dem die notifizierte Stelle die volle Verantwortung für ihre Unterauftragnehmer trägt. Eine solche Pflicht würde laut Verband zu <b>ineffizienten Prüfstrukturen</b> führen und die internationale Wettbewerbsfähigkeit europäischer Stellen schwächen. Zudem wird die Vereinbarkeit mit den Vorgaben des <b>WTO-TBT-Übereinkommens</b> bezweifelt.",
+      "register_description": "Der New Legislative Framework (NLF) insbesondere bestehend aus dem EU-Beschluss 768/2008 und der EU-Verordnung 765/2008 ist das regulatorsiche Fundament für die harmonisierte Regulierung von Produkten im europäischen Binnenmarkt (z.B. Spielgzeug, Maschinen, Medizinprodukte, Druckbehälter oder Seilbahnen). Ziel der Interessensvertretung ist eine zielgerichtete Weiterentwicklung des bestehenden NLF-Beschlusses 768/2008/EG unter Beibehaltung des risikobasierten Ansatzes (Schutzziele, Vertrauen und Wettbewerbsfähigkeit zusammendenken) und dem Konzept eines regulatorischen Werkzeugkasten, erweitert um digitale Prozesse, neue Prüfmethoden und Transparenzinstrumente wie den digitalen Produktpass.",
+      "recipients": [
+        "BMAS",
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_DOMESTIC_MARKET",
+          "label": "EU-Binnenmarkt"
+        },
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        },
+        {
+          "code": "FOI_OTHER",
+          "label": "Sonstige Interessenbereiche"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument befasst sich mit allgemeinen Anforderungen an Konformitätsbewertungsstellen im Rahmen des europäischen Produktrechts (New Legislative Framework). Es besteht kein inhaltlicher Bezug zu den energiepolitischen Themenfeldern der Unterabteilung IIIA (z.B. Strommarkt, Erneuerbare Energien, Versorgungssicherheit).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R000008",
+      "org_name": "TÜV-Verband e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000008/90191",
+      "regulatory_project_title": "Reform des Akkreditierungssystems in Deutschland",
+      "sending_date": "2026-10-09",
+      "upload_date": "2026-12-14",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/0d/04/887330/Stellungnahme-Gutachten-SG2612140015.pdf",
+      "pdf_pages": 5,
+      "sg_number": "SG2612140015",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612140015",
+      "summary": "Der TÜV-Verband <b>kritisiert die geplante Erhöhung der Akkreditierungsgebühren</b> um 19 bis 27 Prozent als spürbare Mehrbelastung für Konformitätsbewertungsstellen. Die Organisation fordert eine <b>transparente Herleitung der Gebührenkalkulation</b>, da die rechnerische Überleitung der zugrunde gelegten Stundenkapazitäten im Entwurf unklar bleibt. Zudem mahnt der Verband an, dass die Kostenanpassung zwingend mit einer <b>konsequenten Digitalisierung und Effizienzsteigerung</b> der Akkreditierungsverfahren einhergehen muss. Es wird betont, dass die Wettbewerbsfähigkeit der betroffenen Stellen nicht durch unverhältnismäßige Fixkosten beeinträchtigt werden darf. Abschließend empfiehlt der Verband, die Expertise des Akkreditierungsbeirats zur <b>Modernisierung des Akkreditierungssystems</b> zügig umzusetzen.",
+      "register_description": "Ziel muss ein leistungsfähiges, unabhängiges und zukunftsfestes Akkreditierungssystem in Deutschland sein, mit bürokratiearmen, schnelleren, transparenten Akkreditierungsverfahren, digitalen Prozessen, einer angemessenen Ressourcen- und Gebührenstruktur, klarer Governance der DAkkS sowie bessere europäische und internationale Anschlussfähigkeit zur Sicherung eines Level-Playing-Fields in der europäischen Akkreditierungslandschaft.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_DOMESTIC_MARKET",
+          "label": "EU-Binnenmarkt"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument befasst sich mit der Gebührenstruktur der DAkkS und der allgemeinen Akkreditierungspraxis. Dies fällt nicht unter die genannten Themenfelder der Unterabteilung IIIA (Energiepolitik, Strommarkt, Klimaschutz, etc.).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R001458",
+      "org_name": "Bundesverband deutscher Banken e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001458/90199",
+      "regulatory_project_title": "Klarstellung, dass Regressionsmodelle und vergleichbare statistische Verfahren kein KI-System im Sinne von Art. 3 Nr. 1 KI-Verordnung sind",
+      "sending_date": "2026-10-27",
+      "upload_date": "2026-12-14",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/db/2f/887307/Stellungnahme-Gutachten-SG2612140014.pdf",
+      "pdf_pages": 3,
+      "sg_number": "SG2612140014",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612140014",
+      "summary": "Die Deutsche Kreditwirtschaft und die deutsche Versicherungswirtschaft <b>fordern eine klare Abgrenzung</b> etablierter statistischer Verfahren von der Definition als <b>KI-System</b> im Sinne der EU-KI-Verordnung. Die Organisationen kritisieren die beabsichtigte pauschale Einordnung von Modellen wie der linearen Regression als KI. Sie argumentieren, dass diese Verfahren aufgrund ihrer <b>nachvollziehbaren mathematischen Zusammenhänge</b> und menschlich kontrollierten Prozesse keine Selbstoptimierung aufweisen. Eine Einstufung als Hochrisiko-KI würde laut den Verbänden zu <b>überlappenden Pflichten</b> und unnötigen Kosten führen, da der Finanzsektor bereits strengen sektoralen Governance-Anforderungen unterliegt. Die Verbände appellieren an die Bundesregierung, sich gegenüber der Europäischen Kommission für eine <b>sachgerechte Auslegung</b> einzusetzen. Entscheidend für die Einordnung müsse die konkrete Funktionsweise des Systems sein, nicht allein das verwendete statistische Verfahren.",
+      "register_description": "Wir setzen uns dafür ein, dass die Verwendung traditioneller statistischer Verfahren in ihrer stand-alone-Anwendung nicht als KI im Sinne von Art. 3 Nr. 1 KI-Verordnung eingeordnet wird. Dies gilt insbesondere für Verfahren, die keine Formen des maschinellen Lernens oder der Selbstoptimierung aufweisen. Erfasst sind dabei insbesondere lineare Modelle, verallgemeinerte lineare Modelle (GLMs), logistische Regression sowie vergleichbare etablierte statistische Methoden, sofern sie als eigenständige Modelle eingesetzt werden und ihre Entscheidungslogik vollständig nachvollziehbar und reproduzierbar ist, um die Verhältnismäßigkeit und praktische Anwendbarkeit der EU-Vorschriften nachhaltig zu gewährleisten.",
+      "recipients": [
+        "BKAmt",
+        "BMF",
+        "BMDS"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument befasst sich mit der Definition von KI-Systemen im Rahmen der EU-KI-Verordnung. Dies betrifft horizontale regulatorische Fragen der Digitalisierung und Finanzmarktregulierung, weist jedoch keinen inhaltlichen Bezug zu den spezifischen energiepolitischen Themenfeldern der Unterabteilung IIIA (BMWE) auf.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R001458",
+      "org_name": "Bundesverband deutscher Banken e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001458/90199",
+      "regulatory_project_title": "Klarstellung, dass Regressionsmodelle und vergleichbare statistische Verfahren kein KI-System im Sinne von Art. 3 Nr. 1 KI-Verordnung sind",
+      "sending_date": "2026-10-27",
+      "upload_date": "2026-12-14",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/86/f8/887305/Stellungnahme-Gutachten-SG2612140012.pdf",
+      "pdf_pages": 3,
+      "sg_number": "SG2612140012",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612140012",
+      "summary": "Die Deutsche Kreditwirtschaft und die deutsche Versicherungswirtschaft <b>fordern eine klare Abgrenzung</b> etablierter statistischer Verfahren von der Definition als <b>KI-System</b> im Sinne der KI-Verordnung. Die Organisationen kritisieren die geplante Einordnung generalisierter linearer Modelle als KI-Systeme durch die Europäische Kommission. Sie argumentieren, dass diese Modelle auf nachvollziehbaren mathematischen Zusammenhängen beruhen und sich wesentlich von selbstlernenden Systemen unterscheiden. Eine pauschale Einstufung als Hochrisiko-KI würde laut den Verbänden zu <b>überlappenden regulatorischen Pflichten</b> und unnötigen Kosten führen. Stattdessen wird eine <b>differenzierte Bewertung</b> basierend auf der konkreten Funktionsweise des jeweiligen Systems verlangt. Die Verbände betonen, dass bereits umfassende sektorale Governance-Anforderungen für diese Modelle bestehen. Sie bitten die Bundesregierung um Unterstützung bei der Durchsetzung einer <b>rechtssicheren Abgrenzung</b> gegenüber der Kommission.",
+      "register_description": "Wir setzen uns dafür ein, dass die Verwendung traditioneller statistischer Verfahren in ihrer stand-alone-Anwendung nicht als KI im Sinne von Art. 3 Nr. 1 KI-Verordnung eingeordnet wird. Dies gilt insbesondere für Verfahren, die keine Formen des maschinellen Lernens oder der Selbstoptimierung aufweisen. Erfasst sind dabei insbesondere lineare Modelle, verallgemeinerte lineare Modelle (GLMs), logistische Regression sowie vergleichbare etablierte statistische Methoden, sofern sie als eigenständige Modelle eingesetzt werden und ihre Entscheidungslogik vollständig nachvollziehbar und reproduzierbar ist, um die Verhältnismäßigkeit und praktische Anwendbarkeit der EU-Vorschriften nachhaltig zu gewährleisten.",
+      "recipients": [
+        "BKAmt",
+        "BMF",
+        "BMDS"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument befasst sich mit der Auslegung der KI-Verordnung im Finanz- und Versicherungssektor. Es besteht kein inhaltlicher Bezug zu den Themenfeldern der Unterabteilung IIIA (Energiepolitik, Strommarkt, Erneuerbare Energien).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
     {
       "register_number": "R000598",
       "org_name": "BAV - Bundesverband der Altholzaufbereiter und -verwerter e. V.",
@@ -1440,6 +1950,61 @@
       "summary_quelle": "pdf_text"
     },
     {
+      "register_number": "R001116",
+      "org_name": "Prepaid Verband Deutschland e. V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001116/90020",
+      "regulatory_project_title": "Förderung digitaler Bezahloptionen; klare Definition und Abstimmung mit digitalem Euro",
+      "sending_date": "2026-10-29",
+      "upload_date": "2026-12-10",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/4a/f9/887395/Stellungnahme-Gutachten-SG2612100002.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612100002",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612100002",
+      "summary": "Der Prepaid Verband Deutschland e. V. <b>unterstützt</b> die geplante gesetzliche <b>Annahmepflicht</b> für mindestens ein digitales Bezahlverfahren zusätzlich zum Bargeld. Der Verband <b>empfiehlt</b>, den Begriff „Bezahlverfahren“ durch den präziseren Begriff „<b>Zahlungsinstrument</b>“ zu ersetzen. Zudem sollte das Kriterium „europäisch“ an den <b>EWR-Sitz</b> bzw. die EWR-Zulassung des Emittenten geknüpft werden, um Rechtssicherheit zu gewährleisten. Der Verband fordert zudem eine <b>Abstimmung</b> der Regelung mit der geplanten Annahmepflicht für den <b>digitalen Euro</b>. Durch diese Maßnahmen soll eine kohärente und praktikable Umsetzung für Unternehmen sichergestellt werden.",
+      "register_description": "Der PVD unterstützt die geplante Annahmepflicht als sinnvollen Beitrag zu Wahlfreiheit, finanzieller Teilhabe und Steuergerechtigkeit. Der Verband empfiehlt, den Begriff „Bezahlverfahren“ durch „Zahlungsinstrument“ zu ersetzen und das Kriterium „europäisch“ an den EWR-Sitz bzw. die EWR-Zulassung des Emittenten zu knüpfen. Zudem sollte die geplante Annahmepflicht mindestens einer digitalen Bezahloption zusätzlich zum Bargeld mit der geplanten Annahmepflicht für den digitalen Euro abgestimmt werden. Damit würde den betroffenen Unternehmen eine kohärente, rechtssichere und praktikable Grundlage für die Umsetzung an die Hand gegeben.",
+      "recipients": [
+        "BMF"
+      ],
+      "fields": [
+        {
+          "code": "FOI_OTHER",
+          "label": "Sonstige Interessenbereiche"
+        }
+      ],
+      "priority": 3,
+      "gemini_relevanz": "Das Dokument befasst sich mit finanzwirtschaftlichen Regulierungen des Zahlungsverkehrs und der Finanzmarktpolitik, welche in die Zuständigkeit des Bundesministeriums der Finanzen (BMF) fallen und keinen inhaltlichen Bezug zu den energiepolitischen Themenfeldern der Unterabteilung IIIA des BMWK aufweisen.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R001116",
+      "org_name": "Prepaid Verband Deutschland e. V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001116/90020",
+      "regulatory_project_title": "Rahmenbedingungen für Sachbezüge",
+      "sending_date": "2026-10-08",
+      "upload_date": "2026-12-10",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/bb/f8/887393/Stellungnahme-Gutachten-SG2612100001.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612100001",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612100001",
+      "summary": "Der Prepaid Verband Deutschland e. V. und der Verband Betriebliche Sozialleistungen <b>warnen vor einem Wegfall der steuerlichen Begünstigungen</b> für betriebliche Sozialleistungen wie den 50-Euro-Sachbezug und Essensgutscheine. Die Verbände <b>schlagen Vereinfachungen vor</b>, um den administrativen Aufwand für Finanzverwaltungen und Unternehmen zu reduzieren und die moderne Arbeitswelt abzubilden. Sie <b>fordern den Erhalt der bewährten Instrumente</b>, da diese maßgeblich zur Kaufkraft und Wertschöpfung beitragen. Eine Studie belegt, dass bei einem Wegfall der Begünstigungen die ökonomischen Effekte um etwa 70 Prozent sinken würden. Zudem wird eine <b>Anpassung der Verpflegungszuschüsse</b> durch einen kumulativen Einsatz von Gutscheinen angeregt. Die Verbände <b>plädieren für eine digitale Umsetzung</b>, um bürokratische Hürden abzubauen und die lokale Wirtschaft zu stärken.",
+      "register_description": "Positionspapier 2026 und Impulspapier zur Bundestagswahl 2025 - Anregungen des PVD\r\n(betroffenes Recht, v. a. Einkommenssteuergesetz)\r\n1. Steuervereinfachungen bei Mitarbeiter-Benefits & Arbeitnehmereinkünften: Pauschalierungen und Vereinfachungen bei Sachbezügen weiter ausbauen.\r\n2. Steuerfreigrenze für Sachbezüge anpassen; Nutzung von Prepaid-Karten und Gutscheine als Sachbezug ausweiten; makroökonomische Entwicklungen berücksichtigen.\r\n3.  Verpflegungszuschüsse an heutige Arbeitswelt anpassen: kumulativer Einsatz mehrerer Essensgutscheine ermöglichen.\r\n4. Prepaid-Produkte bei staatlichen Leistungen einsetzen: digitale, einfache Ausgabe.\r\n5. Europäische Vorgaben praxisnah umsetzen.",
+      "recipients": [
+        "BMF",
+        "BMAS"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument befasst sich ausschließlich mit steuerrechtlichen Rahmenbedingungen für betriebliche Sozialleistungen (Sachbezüge, Essensgutscheine) und weist keinen inhaltlichen Bezug zu den energiepolitischen Themenfeldern der Unterabteilung IIIA auf.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
       "register_number": "R000111",
       "org_name": "Allianz der öffentlichen Wasserwirtschaft e.V. (AöW)",
       "org_url": "https://www.lobbyregister.bundestag.de/suche/R000111/90067",
@@ -2489,6 +3054,64 @@
       "gemini_status": "filtered",
       "gemini_relevanz": "Das Dokument befasst sich mit der Elementarschadenversicherung für Wohngebäude. Dies fällt unter Versicherungsrecht und Verbraucherschutz, nicht unter die Zuständigkeit der Unterabteilung IIIA des BMWK (Energiepolitik, Strommarkt, Klimaschutz im Sinne der Energiewende).",
       "summary_quelle": "pdf_text"
+    },
+    {
+      "register_number": "R000952",
+      "org_name": "Deutscher Anwaltverein e.V. ",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000952/88283",
+      "regulatory_project_title": "Europäischer RL-Vorschlag: Nachbesserung der vorgeschlagenen Richtlinie zur Europäischen Ermittlungsanordnung und Europäischen Fernteilnahmeanordnung",
+      "sending_date": "2026-11-02",
+      "upload_date": "2026-12-07",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/b4/bc/887593/Stellungnahme-Gutachten-SG2612070028.pdf",
+      "pdf_pages": 20,
+      "sg_number": "SG2612070028",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612070028",
+      "summary": "Der Deutsche Anwaltverein <b>begrüßt das Ziel</b> der Modernisierung der grenzüberschreitenden Strafverfolgung, <b>kritisiert jedoch das Fehlen</b> substanzieller Verteidigungsrechte im vorliegenden Reformpaket. Er <b>fordert verbindliche Mindeststandards</b> für die Fernteilnahme an Strafverfahren, um die Freiwilligkeit der Zustimmung und die Vertraulichkeit der Verteidigerkommunikation zu gewährleisten. Zudem verlangt der Verein eine <b>vorherige richterliche Genehmigung</b> für eingriffsintensive Ermittlungsmaßnahmen wie die grenzüberschreitende Observation oder Telekommunikationsüberwachung. Zur Sicherung rechtsstaatlicher Standards wird die <b>Verankerung des Grundsatzes der doppelten Rechtmäßigkeit</b> sowie ein umfassendes <b>Beweisverwertungsverbot</b> bei schwerwiegenden Rechtsverstößen gefordert. Abschließend mahnt der DAV an, dass die kumulative Wirkung der Reformen nicht zu einer einseitigen Stärkung der Strafverfolgungsbehörden zulasten grundrechtlicher Garantien führen darf.",
+      "register_description": "Die deutsche Bundesregierung sowie die an der Gesetzgebung beteiligten Stellen sollen dazu bewogen werden, sich auf Europäischer Ebene dafür einzusetzen, dass die vorgelegten Vorschläge zur Neufassung der Europäischen Ermittlungsanordnung und zur Europäischen Fernteilnahmeanordnung überarbeitet werden, um einen hinreichenden Schutz der Verteidigungs- und Beschuldigtenrechte sicherzustellen.",
+      "recipients": [
+        "BMJV",
+        "BMI",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument befasst sich ausschließlich mit strafprozessualen Regelungen auf EU-Ebene (Europäische Ermittlungsanordnung, Fernteilnahmeanordnung, Europol/Eurojust-Reform). Es besteht kein inhaltlicher Bezug zu den Themenfeldern der Unterabteilung IIIA des BMWK (Energiepolitik, Strommarkt, Klimaschutz, Versorgungssicherheit).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R000952",
+      "org_name": "Deutscher Anwaltverein e.V. ",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000952/88283",
+      "regulatory_project_title": "Europäischer Verordnungsvorschlag: Keine Einführung von Europäischen Vergaberechtsregelungen in Form einer Verordnung. ",
+      "sending_date": "2026-10-01",
+      "upload_date": "2026-12-07",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/01/8c/887591/Stellungnahme-Gutachten-SG2612070027.pdf",
+      "pdf_pages": 7,
+      "sg_number": "SG2612070027",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612070027",
+      "summary": "Der Deutsche Anwaltverein <b>lehnt die Neuregelung</b> des europäischen Vergaberechts in Form einer unmittelbar geltenden <b>EU-Verordnung</b> ab. Er argumentiert, dass dies dem Subsidiaritätsprinzip widerspreche und die mitgliedstaatlichen Gestaltungsmöglichkeiten unangemessen einschränke. Stattdessen wird die <b>Beibehaltung einer Richtlinien-Struktur</b> gefordert, um die Rechtsanwendung nicht zu verkomplizieren. Positiv bewertet der Verein hingegen die <b>Flexibilisierung durch Verhandlungsmöglichkeiten</b> im offenen Verfahren. Kritisch sieht er hingegen die geplante <b>Zentralisierung und IT-Bürokratie</b>, insbesondere bei elektronischen Eignungsprüfungen und Datenräumen. Der DAV warnt vor einer Überlastung der Vergabestellen durch zusätzliche administrative Anforderungen.",
+      "register_description": "Die deutsche Bundesregierung sowie die an der Gesetzgebung beteiligten Stellen sollen dazu bewogen werden, sich auf Europäischer Ebene gegen die Einführung von neuen Vergaberechtsvorschriften in Form einer unmittelbar geltenden Verordnung einzusetzen. Es soll auf die Wahrung des verfahrensrechtlichen Charakters des Vergaberechts hingewirkt werden.",
+      "recipients": [
+        "BMJV",
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument befasst sich ausschließlich mit vergaberechtlichen Fragestellungen auf EU-Ebene. Diese Materie fällt nicht in die fachliche Zuständigkeit der Unterabteilung IIIA des BMWK, deren Fokus auf Energiepolitik, Strommarktregulierung und Klimaschutz liegt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
     },
     {
       "register_number": "R000389",
@@ -11229,6 +11852,37 @@
       ],
       "priority": 2,
       "gemini_relevanz": "Das Dokument befasst sich mit der Zulassung eines Pestizids (Sulfurylfluorid) und dessen Klimawirkung. Dies fällt nicht in die Zuständigkeit der Unterabteilung IIIA des BMWK, da kein direkter Bezug zu den dort gelisteten Themenfeldern (Strommarkt, Energiegesetzgebung, Versorgungssicherheit, Erneuerbare Energien etc.) besteht.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R000952",
+      "org_name": "Deutscher Anwaltverein e.V. ",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000952/88283",
+      "regulatory_project_title": "Beeinflussung der Leitlinien des Europäischen Datenschutzausschusses zur Anonymisierung",
+      "sending_date": "2026-11-04",
+      "upload_date": "2026-11-05",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/14/f1/887581/Stellungnahme-Gutachten-SG2611050039.pdf",
+      "pdf_pages": 28,
+      "sg_number": "SG2611050039",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2611050039",
+      "summary": "Der <b>Deutsche Anwaltverein</b> <b>begrüßt</b> die Aktualisierung der EDSA-Leitlinien zur Anonymisierung, <b>kritisiert</b> jedoch, dass der Entwurf teilweise über die gesetzlichen Anforderungen der DSGVO hinausgeht. Der Verein <b>fordert</b>, den Wahrscheinlichkeitsmaßstab des EuGH konsequent anzuwenden und hypothetische Risiken als Kriterium zu streichen. Zudem wird <b>angeregt</b>, vertragliche und organisatorische Absicherungen bei der Bewertung der Re-Identifizierungsrisiken stärker zu berücksichtigen. Der DAV <b>warnt</b> vor einem sogenannten „simplified approach“, da dieser in der Praxis zu Rechtsunsicherheit führe und keine Anreize für eine datenschutzfreundliche Anonymisierung setze. Abschließend wird <b>vorgeschlagen</b>, die Anonymisierung als direkte Umsetzung der Datenminimierung anzuerkennen und von einer gesonderten Rechtsgrundlage für diesen Vorgang abzusehen.",
+      "register_description": "Der DAV begrüßt die Aktualisierung der bisherigen Leitlinien, da diese für die Praxis von erheblicher Bedeutung sind. Die Anonymisierung entscheidet darüber, ob Daten in den Anwendungsbereich der DSGVO fallen. Leitlinien erleichtern die Rechtsanwendung und können Rechtssicherheit schaffen, sollten sich dabei jedoch auf die Auslegung des geltenden Rechts beschränken. \r\nKritisch sieht der DAV, dass der Entwurf teilweise über die gesetzlichen Anforderungen der DSGVO hinausgeht und strengere Maßstäbe formuliert. Der DAV fordert, solche Empfehlungen zu streichen oder eindeutig zu kennzeichnen. Weitere Vorschläge betreffen die Rechtsgrundlage der Anonymisierung, die Bewertung von Reidentifizierungsrisiken sowie Fallbeispiele zur Verbesserung der Rechtssicherheit im B2B-Bereich.\r\n",
+      "recipients": [
+        "BMJV",
+        "BMI",
+        "BMDS",
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument befasst sich ausschließlich mit datenschutzrechtlichen Fragestellungen (DSGVO) und der Auslegung von EDSA-Leitlinien. Es besteht kein inhaltlicher Bezug zu den Themenfeldern der Unterabteilung IIIA (Energiepolitik, Strommarkt, Klimaschutz, etc.).",
       "summary_quelle": "pdf_text",
       "gemini_status": "filtered"
     },
@@ -117014,7 +117668,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument nimmt direkt Stellung zur Novellierung des BImSchG und der Ausgestaltung der THG-Quote, was zentrale Themen der Energie- und Klimapolitik sowie der Dekarbonisierung des Verkehrssektors sind.",
       "gemini_status": "cached",
-      "register_description": "Gegenstand ist die Weiterentwicklung der regulatorischen Rahmenbedingungen für die Dekarbonisierung des Verkehrssektors im Zuge der Umsetzung der Erneuerbare-Energien-Richtlinie (RED III) in deutsches Recht. Dies umfasst insbesondere die Ausgestaltung der THG-Quote (§§ 37a ff. BImSchG), die Anrechnung erneuerbarer Kraftstoffe, einschließlich Biokraftstoffe und erneuerbarer Kraftstoffe nicht biogenen Ursprungs (RFNBOs), sowie die Umsetzung nachgelagerter Verordnungen. Zudem umfasst das Vorhaben Anforderungen an Nachhaltigkeitsnachweise, Zertifizierungssysteme, Vor-Ort-Kontrollen, Massenbilanzierung und Co-Processing sowie Fragen der Marktintegrität, Betrugsprävention und Anrechnungsmodalitäten erneuerbarer Kraftstoffe im Straßen-, Luft- und Schiffsverkehr.",
+      "register_description": "Gegenstand ist die Weiterentwicklung der regulatorischen Rahmenbedingungen für die Dekarbonisierung des Verkehrssektors im Zuge der nationalen Umsetzung der Erneuerbare-Energien-Richtlinie (RED III) sowie einschlägiger EU-Durchführungsbestimmungen, insb. der Durchführungsverordnung (EU) 2022/996. Dies umfasst die Ausgestaltung der THG-Quote (§§ 37a ff. BImSchG), die Anrechnung erneuerbarer Kraftstoffe (Biokraftstoffe, RFNBOs) und die Umsetzung nachgelagerter Verordnungen. Weitere Schwerpunkte sind Anforderungen an Nachhaltigkeitsnachweise, Zertifizierungssysteme, Vor-Ort-Kontrollen, THG-Bilanzierung, Massenbilanzierung, Co-Processing sowie Fragen der Marktintegrität, Betrugsprävention und Anrechnungsmodalitäten erneuerbarer Kraftstoffe im Straßen-, Luft- und Schiffsverkehr.",
       "summary_quelle": "pdf_text"
     },
     {
@@ -117048,7 +117702,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert die Ausgestaltung der THG-Quote und die Anrechnung erneuerbarer Kraftstoffe (RFNBOs), welche zentrale Bestandteile der EU-Energiepolitik und der nationalen Klimaschutzstrategie des BMWE sind.",
       "gemini_status": "cached",
-      "register_description": "Gegenstand ist die Weiterentwicklung der regulatorischen Rahmenbedingungen für die Dekarbonisierung des Verkehrssektors im Zuge der Umsetzung der Erneuerbare-Energien-Richtlinie (RED III) in deutsches Recht. Dies umfasst insbesondere die Ausgestaltung der THG-Quote (§§ 37a ff. BImSchG), die Anrechnung erneuerbarer Kraftstoffe, einschließlich Biokraftstoffe und erneuerbarer Kraftstoffe nicht biogenen Ursprungs (RFNBOs), sowie die Umsetzung nachgelagerter Verordnungen. Zudem umfasst das Vorhaben Anforderungen an Nachhaltigkeitsnachweise, Zertifizierungssysteme, Vor-Ort-Kontrollen, Massenbilanzierung und Co-Processing sowie Fragen der Marktintegrität, Betrugsprävention und Anrechnungsmodalitäten erneuerbarer Kraftstoffe im Straßen-, Luft- und Schiffsverkehr.",
+      "register_description": "Gegenstand ist die Weiterentwicklung der regulatorischen Rahmenbedingungen für die Dekarbonisierung des Verkehrssektors im Zuge der nationalen Umsetzung der Erneuerbare-Energien-Richtlinie (RED III) sowie einschlägiger EU-Durchführungsbestimmungen, insb. der Durchführungsverordnung (EU) 2022/996. Dies umfasst die Ausgestaltung der THG-Quote (§§ 37a ff. BImSchG), die Anrechnung erneuerbarer Kraftstoffe (Biokraftstoffe, RFNBOs) und die Umsetzung nachgelagerter Verordnungen. Weitere Schwerpunkte sind Anforderungen an Nachhaltigkeitsnachweise, Zertifizierungssysteme, Vor-Ort-Kontrollen, THG-Bilanzierung, Massenbilanzierung, Co-Processing sowie Fragen der Marktintegrität, Betrugsprävention und Anrechnungsmodalitäten erneuerbarer Kraftstoffe im Straßen-, Luft- und Schiffsverkehr.",
       "summary_quelle": "pdf_text"
     },
     {
@@ -117113,7 +117767,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument nimmt direkt Stellung zur Umsetzung der RED III und der Ausgestaltung der THG-Quote im BImSchG, was zentrale Themen der Unterabteilung IIIA (Klimaschutz, Erneuerbare Energien) sind.",
       "gemini_status": "cached",
-      "register_description": "Gegenstand ist die Weiterentwicklung der regulatorischen Rahmenbedingungen für die Dekarbonisierung des Verkehrssektors im Zuge der Umsetzung der Erneuerbare-Energien-Richtlinie (RED III) in deutsches Recht. Dies umfasst insbesondere die Ausgestaltung der THG-Quote (§§ 37a ff. BImSchG), die Anrechnung erneuerbarer Kraftstoffe, einschließlich Biokraftstoffe und erneuerbarer Kraftstoffe nicht biogenen Ursprungs (RFNBOs), sowie die Umsetzung nachgelagerter Verordnungen. Zudem umfasst das Vorhaben Anforderungen an Nachhaltigkeitsnachweise, Zertifizierungssysteme, Vor-Ort-Kontrollen, Massenbilanzierung und Co-Processing sowie Fragen der Marktintegrität, Betrugsprävention und Anrechnungsmodalitäten erneuerbarer Kraftstoffe im Straßen-, Luft- und Schiffsverkehr.",
+      "register_description": "Gegenstand ist die Weiterentwicklung der regulatorischen Rahmenbedingungen für die Dekarbonisierung des Verkehrssektors im Zuge der nationalen Umsetzung der Erneuerbare-Energien-Richtlinie (RED III) sowie einschlägiger EU-Durchführungsbestimmungen, insb. der Durchführungsverordnung (EU) 2022/996. Dies umfasst die Ausgestaltung der THG-Quote (§§ 37a ff. BImSchG), die Anrechnung erneuerbarer Kraftstoffe (Biokraftstoffe, RFNBOs) und die Umsetzung nachgelagerter Verordnungen. Weitere Schwerpunkte sind Anforderungen an Nachhaltigkeitsnachweise, Zertifizierungssysteme, Vor-Ort-Kontrollen, THG-Bilanzierung, Massenbilanzierung, Co-Processing sowie Fragen der Marktintegrität, Betrugsprävention und Anrechnungsmodalitäten erneuerbarer Kraftstoffe im Straßen-, Luft- und Schiffsverkehr.",
       "summary_quelle": "pdf_text"
     },
     {
@@ -117147,7 +117801,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument befasst sich mit der Ausgestaltung der THG-Quote und der Anrechnung erneuerbarer Kraftstoffe (RFNBOs), was direkt unter die Themenfelder EU-Energiepolitik, Erneuerbare Energien und Dekarbonisierung fällt.",
       "gemini_status": "cached",
-      "register_description": "Gegenstand ist die Weiterentwicklung der regulatorischen Rahmenbedingungen für die Dekarbonisierung des Verkehrssektors im Zuge der Umsetzung der Erneuerbare-Energien-Richtlinie (RED III) in deutsches Recht. Dies umfasst insbesondere die Ausgestaltung der THG-Quote (§§ 37a ff. BImSchG), die Anrechnung erneuerbarer Kraftstoffe, einschließlich Biokraftstoffe und erneuerbarer Kraftstoffe nicht biogenen Ursprungs (RFNBOs), sowie die Umsetzung nachgelagerter Verordnungen. Zudem umfasst das Vorhaben Anforderungen an Nachhaltigkeitsnachweise, Zertifizierungssysteme, Vor-Ort-Kontrollen, Massenbilanzierung und Co-Processing sowie Fragen der Marktintegrität, Betrugsprävention und Anrechnungsmodalitäten erneuerbarer Kraftstoffe im Straßen-, Luft- und Schiffsverkehr.",
+      "register_description": "Gegenstand ist die Weiterentwicklung der regulatorischen Rahmenbedingungen für die Dekarbonisierung des Verkehrssektors im Zuge der nationalen Umsetzung der Erneuerbare-Energien-Richtlinie (RED III) sowie einschlägiger EU-Durchführungsbestimmungen, insb. der Durchführungsverordnung (EU) 2022/996. Dies umfasst die Ausgestaltung der THG-Quote (§§ 37a ff. BImSchG), die Anrechnung erneuerbarer Kraftstoffe (Biokraftstoffe, RFNBOs) und die Umsetzung nachgelagerter Verordnungen. Weitere Schwerpunkte sind Anforderungen an Nachhaltigkeitsnachweise, Zertifizierungssysteme, Vor-Ort-Kontrollen, THG-Bilanzierung, Massenbilanzierung, Co-Processing sowie Fragen der Marktintegrität, Betrugsprävention und Anrechnungsmodalitäten erneuerbarer Kraftstoffe im Straßen-, Luft- und Schiffsverkehr.",
       "summary_quelle": "pdf_text"
     },
     {
@@ -121901,6 +122555,6 @@
       "abweichung_thema": "Gesetzliche Regelung der Berufsbezeichnungen Gutachter und…"
     }
   ],
-  "gemini_filtered_out": 1409,
+  "gemini_filtered_out": 1424,
   "gemini_legacy_open": 0
 }
