@@ -1,7 +1,528 @@
 {
-  "generated_at": "2026-12-15T21:09:42.560625+01:00",
-  "newly_added": 86,
+  "generated_at": "2026-12-16T13:13:27.053014+01:00",
+  "newly_added": 22,
   "statements": [
+    {
+      "register_number": "R000479",
+      "org_name": "Handelsverband Deutschland - HDE - e. V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000479/90398",
+      "regulatory_project_title": "Gesetz zur Änderung  des Kraft-Wärme-Kopplungsgesetzes und zur Änderung  weiterer energierechtlicher Vorschriften",
+      "sending_date": "2026-12-09",
+      "upload_date": "2026-12-16",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/0e/fb/889624/Stellungnahme-Gutachten-SG2612160048.pdf",
+      "pdf_pages": 3,
+      "sg_number": "SG2612160048",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612160048",
+      "summary": "Der Handelsverband Deutschland <b>lehnt die Verlängerung der KWKG-Förderung</b> für Neuanlagen bis 2033 ab. Der Verband kritisiert, dass die Kosten der Förderung über die <b>KWKG-Umlage</b> von allen Stromverbrauchern getragen werden müssen. Er bemängelt die geplante <b>Erhöhung der Höchstförderung</b> für Wärmenetzprojekte sowie die fehlende belastbare Prognose zur Umlageentwicklung. Der HDE fordert, <b>keine neuen Förderansprüche</b> mehr zu begründen und die Förderung für Neuanlagen auslaufen zu lassen. Sollte die Förderung fortgesetzt werden, verlangt der Verband eine <b>Absenkung des Gesamtdeckels</b> von 1,8 Milliarden Euro. Zudem fordert der HDE, die Ausweitung der Wärmenetzförderung entweder zu unterlassen oder alternativ aus dem Bundeshaushalt zu finanzieren.",
+      "register_description": "Gesetzes zur Änderung des Kraft-Wärme-Kopplungsgesetzes und zur Änderung \r\nweiterer energierechtlicher Vorschriften",
+      "recipients": [
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument nimmt direkt Stellung zum Referentenentwurf zur Novelle des KWKG, welches ein zentrales Instrument der Energiegesetzgebung und Strommarktregulierung darstellt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R000954",
+      "org_name": "Allianz für Mobilität und Energie e.V. (afm+e)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000954/90393",
+      "regulatory_project_title": "Spritpreisdeckel",
+      "sending_date": "2026-10-22",
+      "upload_date": "2026-12-16",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/46/0b/889519/Stellungnahme-Gutachten-SG2612160035.pdf",
+      "pdf_pages": 3,
+      "sg_number": "SG2612160035",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612160035",
+      "summary": "Die Allianz für Mobilität und Energie e.V. <b>lehnt einen staatlichen Spritpreisdeckel ab</b> und warnt vor negativen Folgen für die Versorgungssicherheit. Der Verband argumentiert, dass ein solcher Deckel die <b>marktwirtschaftlichen Prinzipien</b> untergräbt und insbesondere mittelständische Energiehandelsunternehmen in ihrer Existenz gefährdet. Zudem wird darauf hingewiesen, dass Preisdeckel in anderen Ländern wie Luxemburg nicht auf Deutschland übertragbar sind und die <b>Volatilität der Märkte</b> nicht adäquat abbilden. Statt einer Preisregulierung schlägt der Verband eine <b>Absenkung der regulatorisch bedingten Preisbestandteile</b>, wie etwa der Energiesteuer, vor. Dies würde eine direkte Entlastung der Bürger ermöglichen, ohne die Funktionsfähigkeit des Marktes zu beeinträchtigen. Abschließend betont der Verband die Notwendigkeit, bei der Preisgestaltung auch <b>CO2-Zertifikate und die THG-Quote</b> als preistreibende Faktoren zu berücksichtigen.",
+      "register_description": "Ausgestaltung des Spritpreisdeckels ",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument befasst sich mit der Ausgestaltung und den Auswirkungen eines Spritpreisdeckels auf den Kraftstoffmarkt und die Versorgungssicherheit, was unter die Themenfelder Energiepreise und Wettbewerbsfähigkeit fällt.",
+      "summary_quelle": "pdf_scan",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R000611",
+      "org_name": "Stadtwerke München GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000611/90394",
+      "regulatory_project_title": "KWKG-Novelle",
+      "sending_date": "2026-12-09",
+      "upload_date": "2026-12-16",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/37/a2/889511/Stellungnahme-Gutachten-SG2612160034.pdf",
+      "pdf_pages": 13,
+      "sg_number": "SG2612160034",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612160034",
+      "summary": "Die Stadtwerke München <b>begrüßen die Verlängerung</b> des KWKG, <b>fordern</b> jedoch eine langfristige Absicherung bis 2038, um Investitionssicherheit für große Fernwärmeprojekte zu gewährleisten. Das Unternehmen <b>schlägt vor</b>, die Förderbedingungen für Wärmespeicher und Netzvermaschungen zu verbessern sowie die <b>iKWK-Förderung</b> auf nachhaltige Biomasse auszuweiten. Zudem wird eine <b>praxisgerechte Ausgestaltung</b> der Modernisierungsförderung und eine Anpassung der Schwellenwerte für den flexiblen Anlagenbetrieb verlangt. Die Stadtwerke <b>kritisieren</b> die vorgesehene Verkürzung der Förderdauer und fordern einen <b>investitionssicheren Fördertatbestand</b> für die spätere Umstellung bestehender Anlagen auf Wasserstoff. Abschließend wird eine <b>Beschleunigung der Genehmigungsverfahren</b> für den Kraftwerksumbau angemahnt.",
+      "register_description": "WIR FORDERN FOLGENDE ANPASSUNG FÜR DIE KRAFT-WÄRME-KOPPLUNG (KWK):\r\n1. Langfristige KWK-Förderung\r\n2. Rechts- und Investitionssicherheit der KWK-Förderung für Wärme- und Kältenetze\r\n3. Anhebung maximale Förderhöhen\r\n4. Es braucht eine neue Regelung für die 300-MW-Grenze\r\n5. Weiterführung iKWK nach § 7a und Weiterentwicklung\r\n6. KWK-Anlagen sind schlicht nicht mit 10 Prozent der Kosten auf H2-Betrieb umstellbar\r\n7. Erhöhung des KWK-Zuschusses \r\n8. Verlängerung der Inbetriebnahmefristen für KWK-Anlagen, Wärme- und Kältenetze sowie Wärmespeicher bis 2038\r\n9. Anpassung der Fristen und Bedingungen für Vorbescheide und Zuschläge \r\n10. Beschleunigung der Genehmigungsverfahren ist auch beim Kraftwerksaus- und -umbau äußerst wichtig",
+      "recipients": [
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        },
+        {
+          "code": "FOI_ENERGY_OTHER",
+          "label": "Energie (sonstige)"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument ist eine offizielle Stellungnahme der Stadtwerke München zum Referentenentwurf der KWKG-Novelle, welche direkt in den Zuständigkeitsbereich der Unterabteilung IIIA (Stromerzeugung & Kraftwerke) fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R002477",
+      "org_name": "Amprion GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002477/90264",
+      "regulatory_project_title": "Optimierung Network Codes",
+      "sending_date": "2026-12-07",
+      "upload_date": "2026-12-16",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/90/5e/889501/Stellungnahme-Gutachten-SG2612160033.pdf",
+      "pdf_pages": 21,
+      "sg_number": "SG2612160033",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612160033",
+      "summary": "Die <b>Amprion GmbH schlägt</b> im Rahmen der CACM-Änderungen konkrete <b>Wortlautanpassungen für die SO GL</b> (System Operation Guideline) vor, um technische Anforderungen und Prozesse zu präzisieren. Das Unternehmen <b>fordert die Beibehaltung</b> definierter <b>Datenübermittlungspflichten</b> für Dritte, um die Vollständigkeit und Genauigkeit der Systemzustandsdarstellung sicherzustellen. Zudem <b>beantragt</b> die Amprion GmbH die <b>Überführung von Definitionen</b> aus der CACM-Verordnung in die SO GL, um Informationsverluste bei der Netzmodellierung zu vermeiden. Die Stellungnahme <b>kritisiert</b> zudem die <b>unklare Kostenteilungsregelung</b> bei strukturellen Engpässen und fordert eine klare regulatorische Anleitung durch die Kommission. Schließlich <b>präzisiert</b> das Unternehmen <b>Referenzen</b> zu den aktuellen Elektrizitätsverordnungen und fordert eine konsistente Behandlung optionaler Netzmodelle.",
+      "register_description": "Optimierung der einheitlichen EU-Mindestanforderungen für den Netzzugang und Netzbetrieb. Diese europäischen Netzkodizes und Leitlinien bilden die technischen Voraussetzungen für einen effizienten und offenen EU-Binnenmarkt im Stromsektor\r\n",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument betrifft die Optimierung von EU-Netzkodizes und Leitlinien (CACM/SO GL), welche für den Stromnetzzugang und -betrieb sowie die Versorgungssicherheit zentral sind.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R002477",
+      "org_name": "Amprion GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002477/90264",
+      "regulatory_project_title": "Optimierung Network Codes",
+      "sending_date": "2026-12-07",
+      "upload_date": "2026-12-16",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/7f/60/889499/Stellungnahme-Gutachten-SG2612160031.pdf",
+      "pdf_pages": 202,
+      "sg_number": "SG2612160031",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612160031",
+      "summary": "Die <b>Amprion GmbH schlägt</b> konkrete <b>Textanpassungen</b> für den Entwurf der <b>CACM 2.0-Verordnung</b> vor, um technische Abläufe und rechtliche Klarheit zu verbessern. Das Unternehmen <b>fordert eine Präzisierung</b> der Bestimmungen zur <b>Integration von Drittstaaten</b> in die Marktkopplung, um Rechtsunsicherheiten bei grenzüberschreitenden Interkonnektoren zu vermeiden. Zudem <b>kritisiert</b> die Amprion GmbH die Einführung starrer <b>Standard-Umsetzungsfristen</b> von 12 Monaten, da diese die Komplexität technischer Projekte nicht ausreichend berücksichtigen. Die Amprion GmbH <b>lehnt</b> zudem eine Kompetenzausweitung der ACER bei der Überprüfung der nationalen Umsetzung in Drittstaaten ab. Abschließend <b>beantragt</b> das Unternehmen, die <b>Entscheidungsbefugnisse</b> für die Entwicklung von Methoden klarer zwischen den Übertragungsnetzbetreibern und dem Joint Steering Committee abzugrenzen.",
+      "register_description": "Optimierung der einheitlichen EU-Mindestanforderungen für den Netzzugang und Netzbetrieb. Diese europäischen Netzkodizes und Leitlinien bilden die technischen Voraussetzungen für einen effizienten und offenen EU-Binnenmarkt im Stromsektor\r\n",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument betrifft die Überarbeitung der EU-Netzkodizes für Kapazitätszuweisung und Engpassmanagement (CACM), was direkt in den Zuständigkeitsbereich der Unterabteilung IIIA (Strommarktdesign & -regulierung) fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R000700",
+      "org_name": "Mittelstandsverband abfallbasierter Kraftstoffe e.V. (MVaK)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000700/86795",
+      "regulatory_project_title": "Gebäudemodernisierungsgesetz, Grüngas-/Grünölquotengesetz",
+      "sending_date": "2026-11-09",
+      "upload_date": "2026-12-16",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/05/b8/889445/Stellungnahme-Gutachten-SG2612160025.pdf",
+      "pdf_pages": 6,
+      "sg_number": "SG2612160025",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612160025",
+      "summary": "Der Mittelstandsverband abfallbasierter Kraftstoffe e.V. <b>fordert</b> in seiner Stellungnahme eine <b>getrennte Quote für Grüngas und Grünöl</b>, um Wettbewerbsverzerrungen zu vermeiden und mittelständische Marktteilnehmer zu schützen. Der Verband <b>begrenzt die Definition</b> von Grünöl auf FAME und HVO und lehnt eine Mehrfachanrechnung von Wasserstoff ab. Zudem wird ein <b>Verbot von Borrowing</b> sowie ein <b>Vorrang für physische Erfüllung</b> verlangt, um Investitionssicherheit für heimische Produzenten zu gewährleisten. Die Organisation betont, dass eine technologie- und anbieterneutrale Ausgestaltung oligopolistische Strukturen verhindern soll. Abschließend wird darauf verwiesen, dass der aktuelle Bestand an Ölheizungen bereits heute autark mit Biodiesel aus nationaler Produktion versorgt werden kann.",
+      "register_description": "Verwendung von heimisch prodziertem Biodiesel (FAME) als Brennstoff im deutschen Wärmemarkt maximieren.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument nimmt Stellung zu einem zentralen energiepolitischen Vorhaben (Grüngas-/Grünölquote) und betrifft die Dekarbonisierung des Wärmemarktes sowie die Nutzung erneuerbarer Brennstoffe, was in den Zuständigkeitsbereich der Unterabteilung IIIA fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R001797",
+      "org_name": "Initiative Energien Speichern e.V. (INES)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001797/86624",
+      "regulatory_project_title": "Einführung eines Förderrahmens für den bedarfsgerechten Aufbau von Wasserstoffspeicherkapazitäten",
+      "sending_date": "2026-11-12",
+      "upload_date": "2026-12-16",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/3c/db/889421/Stellungnahme-Gutachten-SG2612160023.pdf",
+      "pdf_pages": 57,
+      "sg_number": "SG2612160023",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612160023",
+      "summary": "Die <b>Initiative Energien Speichern e.V. (INES) fordert</b> die Einführung eines gesetzlichen <b>Förderrahmens</b> zur <b>Refinanzierung von Wasserstoffspeicherprojekten</b>, um Investitionssicherheit für den notwendigen Kapazitätsaufbau zu schaffen. Die aktuelle Marktanalyse (MAHS 2026) zeigt, dass der erwartete Wasserstoffhochlauf hinter den Klimazielen zurückbleibt und die bisherigen Investitionen nicht ausreichen, um den <b>Speicherbedarf bis 2035</b> zu decken. Die Modellierung verdeutlicht, dass neben der <b>Umstellung bestehender Erdgasspeicher</b> ein massiver <b>Neubau von Wasserstoff-Kavernenspeichern</b> erforderlich ist. Für die Transformation der Speicherinfrastruktur bis 2045 wird ein <b>Investitionsbedarf von rund 56 Mrd. Euro</b> prognostiziert. INES betont, dass Politik und Markt den Speicheraufbau gemeinsam vorantreiben müssen, um die Treibhausgasneutralität zu erreichen. Als wirksame Maßnahmen werden unter anderem <b>schnellere Genehmigungsverfahren</b> und eine bessere Synchronisierung des Markthochlaufs identifiziert.",
+      "register_description": "INES setzt sich im Rahmen der Wasserstoffspeicherstrategie des Bundes für die Einführung eines geeigneten gesetzlichen und regulatorischen Förderrahmens, beispielsweise im Energiewirtschaftsgesetz (EnWG), zur (Re-)finanzierung von Wasserstoffspeicherprojekten ein. Bei der Ausgestaltung des Förderrahmens sollen die zukünftigen Wasserstoffspeicherbedarfe, die Potenziale zur Umstellung bestehender Erdgasspeicher, der erforderliche Neubau von Wasserstoffspeichern sowie die damit verbundenen Investitionskosten berücksichtigt werden. Ziel ist es, Investitionssicherheit zu schaffen und den bedarfsgerechten und rechtzeitigen Aufbau von Wasserstoffspeicherkapazitäten in Deutschland zu ermöglichen.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument befasst sich direkt mit der Bedarfsanalyse und den regulatorischen Anforderungen für den Aufbau von Wasserstoffspeichern, was ein zentrales Thema der Unterabteilung IIIA (Stromerzeugung & Kraftwerke/Energiewende) ist.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R000730",
+      "org_name": "N-ERGIE Aktiengesellschaft",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000730/90384",
+      "regulatory_project_title": "EU Industrial Accelerator Act, Vorgaben für die öffentliche Auftragsvergabe",
+      "sending_date": "2026-12-01",
+      "upload_date": "2026-12-16",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/a8/87/889416/Stellungnahme-Gutachten-SG2612160022.pdf",
+      "pdf_pages": 4,
+      "sg_number": "SG2612160022",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612160022",
+      "summary": "Die N-ERGIE Aktiengesellschaft <b>warnt vor Wettbewerbsnachteilen</b> für öffentliche Unternehmen durch die im Industrial Accelerator Act (IAA) geplanten Beschaffungsvorgaben. Die vorgesehenen <b>Resilienz- und Nachhaltigkeitsanforderungen</b> könnten zu erheblichen Kostensteigerungen und Projektverzögerungen führen, da öffentliche Unternehmen diese Mehrkosten in wettbewerblichen Märkten nicht weitergeben können. Das Unternehmen begrüßt die bereits erreichte <b>Ausnahme für Energie- und Netzinfrastruktur</b> von den Grundstoffanforderungen. Gleichzeitig fordert es eine <b>grundsätzliche Ausnahme für Batteriespeicher</b> von den EU-Präferenzkriterien, um die Wirtschaftlichkeit der Projekte zu sichern. Zudem wird eine <b>Absenkung der Kostenobergrenzen</b> für Ausnahmeregelungen verlangt, falls keine vollständige Befreiung erfolgt. Eine Ausweitung der Herkunftsanforderungen auf Stromnetztechnologien wird explizit abgelehnt, um die Lieferfähigkeit für den Netzausbau nicht weiter zu gefährden.",
+      "register_description": "Der Industrial Accelerator Act (IAA) verfolgt das Ziel, die europäische Wertschöpfung zu stärken, strategische Abhängigkeiten zu reduzieren, die Resilienz strategischer Lieferketten zu erhöhen und darüber hinaus die energieintensive (europäische) Industrie zu dekarbonisieren. Zentrales Instrument zur Umsetzung der Ziele des IAA soll die öffentliche Auftragsvergabe darstellen. Durch Vorgaben für die öffentliche Beschaffung sollen Leitmärkte bzw. eine regulierte Nachfrage geschaffen werden.",
+      "recipients": [
+        "AA",
+        "BKAmt",
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        },
+        {
+          "code": "FOI_ENERGY_OTHER",
+          "label": "Energie (sonstige)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument adressiert direkt die Auswirkungen des EU Industrial Accelerator Act auf öffentliche Energieunternehmen, insbesondere im Hinblick auf Wettbewerbsverzerrungen bei der öffentlichen Auftragsvergabe für Netzinfrastruktur und Batteriespeicher.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R000700",
+      "org_name": "Mittelstandsverband abfallbasierter Kraftstoffe e.V. (MVaK)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000700/86795",
+      "regulatory_project_title": "Reform der Bestandsschutzsortenregelung im Falle eines B10-Angebotes an Tankstellen (10. BImSchV)",
+      "sending_date": "2026-10-26",
+      "upload_date": "2026-12-16",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/c2/90/889443/Stellungnahme-Gutachten-SG2612160021.pdf",
+      "pdf_pages": 7,
+      "sg_number": "SG2612160021",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612160021",
+      "summary": "Der Mittelstandsverband abfallbasierter Kraftstoffe e.V. <b>fordert</b> die Etablierung von <b>B10 als Standarddiesel</b> in Deutschland, um die Klimaziele im Verkehrssektor zu erreichen. Der Verband <b>kritisiert</b> die bestehende <b>Bestandsschutzsortenregelung</b> gemäß 10. BImSchV, da diese die verpflichtende Vorhaltung von B7 an jeder Abgabestelle vorschreibt und somit den Umstieg auf B10 behindert. Als zentrale Argumente werden die <b>Stärkung der Versorgungssicherheit</b>, die Reduktion fossiler Importabhängigkeiten sowie die Nutzung vorhandener nationaler Produktionskapazitäten angeführt. Zudem wird betont, dass die technische <b>Freigabe für Fahrzeuge</b> durch viele Hersteller bereits vorliegt und die bestehende Tankstelleninfrastruktur ohne Anpassungen genutzt werden kann. Der Verband schlägt vor, die Regelung so zu reformieren, dass Abgabestellen auch ausschließlich B10 anbieten dürfen, sofern B7 weiterhin marktverfügbar bleibt. Eine solche Umstellung soll zudem preisdämpfend wirken und die <b>Investitionssicherheit</b> für heimische Produzenten erhöhen.",
+      "register_description": "§ 4 Abs. 4 10. BimSchV verpflichtet jede Abgabestelle, die B10 anbieten möchte, auch B7 als sogenannte Bestandsschutzsorte anzubieten. Diese Regelung entspricht nicht der EU-Vorgabe und sollte dahingehend reformiert werden, dass Abgabestellen auch ausschließlich B10 anbieten dürfen, solange Verbraucher weiterhin die Möglichkeit haben, B7 auf dem Markt zu beziehen. ",
+      "recipients": [
+        "BMLEH",
+        "BMUKN",
+        "BMV",
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument betrifft die Sektorkopplung und den Einsatz erneuerbarer Kraftstoffe im Verkehrssektor, was für die Dekarbonisierungsstrategien des BMWE relevant ist.",
+      "summary_quelle": "pdf_scan",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R000534",
+      "org_name": "Bundesverband der Deutschen Industrie e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000534/90276",
+      "regulatory_project_title": "Energieeffizienzgesetz anpassen",
+      "sending_date": "2026-04-17",
+      "upload_date": "2026-12-16",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/3e/4f/889734/Stellungnahme-Gutachten-SG2612160018.pdf",
+      "pdf_pages": 8,
+      "sg_number": "SG2612160018",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612160018",
+      "summary": "Der Bundesverband der Deutschen Industrie <b>begrüßt den Entwurf</b> zur Novellierung des Energieeffizienzgesetzes, fordert jedoch eine konsequente <b>Streichung von Goldplating</b> zur Entlastung der Wirtschaft. Der Verband kritisiert die <b>kurzen Fristen für Umsetzungspläne</b> und lehnt die verpflichtende Anwendung der DIN EN 17463 zur Wirtschaftlichkeitsbewertung ab. Für Rechenzentren werden die <b>PUE-Grenzwerte und ERF-Vorgaben</b> als praxisfern eingestuft, da sie nationale Alleingänge darstellen und die internationale Wettbewerbsfähigkeit gefährden. Zudem wird eine <b>Harmonisierung mit EU-Vorgaben</b> gefordert, um bürokratische Doppelstrukturen, insbesondere bei Berichtspflichten, zu vermeiden. Abschließend wird angeregt, die <b>Abwärmenutzung</b> stärker an wirtschaftlichen Kriterien und der tatsächlichen Verfügbarkeit von Wärmenetzen auszurichten.",
+      "register_description": "Entbürokratisierung der Regelungen zur Energieeffizienz, Angleichung der deutschen Regelungen an die EU-Vorgaben (=Streichung von Goldplating), Umsetzung noch ausstehender EU-Vorgaben in deutsches Recht",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OTHER",
+          "label": "Energie (sonstige)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument nimmt direkt Stellung zum Referentenentwurf des Energieeffizienzgesetzes, welches unter die Themenfelder 'Klimaschutz & Energiewende' sowie 'Energieeffizienz' der Unterabteilung IIIA fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R002154",
+      "org_name": "Bundesverband WindEnergie e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002154/90378",
+      "regulatory_project_title": "Der BWE fordert gemeinsam mit weiteren Verbänden Verteilnetze zukunftsfähig zu gestalten.",
+      "sending_date": "2026-11-27",
+      "upload_date": "2026-12-16",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/86/48/889355/Stellungnahme-Gutachten-SG2612160016.pdf",
+      "pdf_pages": 4,
+      "sg_number": "SG2612160016",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612160016",
+      "summary": "Ein breites Bündnis aus Wirtschafts- und Branchenverbänden <b>fordert die zügige Ausgestaltung eines Verteilnetzpakets</b>, um die Netze als Transformationshemmnis zu überwinden. Die Verbände plädieren für eine konsequente Anwendung des <b>NOXVA-Prinzips</b>, das Netzoptimierung, Flexibilität, Netzverstärkung und Netzausbau priorisiert. Zur <b>besseren Netzauslastung</b> werden unter anderem Echtzeitmonitoring, transparente Kapazitätskarten und flexible Netzanschlussvereinbarungen verlangt. Zudem soll <b>Innovation vor dem Netzverknüpfungspunkt</b> durch vereinfachte Regelungen für Eigenerzeugung und Sektorkopplung ermöglicht werden. Zur <b>Beschleunigung der Genehmigungsverfahren</b> schlagen die Verbände eine vollständige Digitalisierung, die Einführung einer digitalen Umweltdatenbank sowie die Befreiung von Ersatzneubauten von der Umweltverträglichkeitsprüfung vor. Ziel ist es, die Realisierungszeiten für Netzausbauvorhaben zu halbieren und den Anschluss von Industrie und Erneuerbaren zu garantieren.",
+      "register_description": "Verteilnetze sind zum Transformationshemmnis geworden – fehlende Daten, Engpässe und lange Verfahren bremsen Investitionen. Gefordert wird das Verteilnetzpaket mit drei Hebeln nach dem NOXVA-Prinzip auszugestalten: 1. Netze besser auslasten  2. Innovation vor dem Netzverknüpfungspunkt ermöglichen 3. Netzausbau beschleunigen.",
+      "recipients": [
+        "BMF",
+        "BMDS",
+        "BMUKN",
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument adressiert zentrale Aspekte der Stromnetzregulierung, Netzausbauplanung und Digitalisierung der Verteilnetze, welche direkt in den Aufgabenbereich der Unterabteilung IIIA (Strommarkt, Netze) fallen.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R002154",
+      "org_name": "Bundesverband WindEnergie e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002154/90378",
+      "regulatory_project_title": "BWE/BDEW kritisieren: methodischen u. fachlichen Mängel bei Studie Einfluss von WEA auf Luftverteidigungsradare, Forderung nach Beteiligung",
+      "sending_date": "2026-11-04",
+      "upload_date": "2026-12-16",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/7a/c8/889334/Stellungnahme-Gutachten-SG2612160012.pdf",
+      "pdf_pages": 42,
+      "sg_number": "SG2612160012",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612160012",
+      "summary": "Der BDEW und der BWE <b>kritisieren methodische Mängel</b> der Studie zum Einfluss von Windenergieanlagen auf Luftverteidigungsradare und fordern eine <b>vollständige Einsichtnahme</b> sowie fachliche Beteiligung. Die Verbände bemängeln, dass die Studie physikalisch unrealistische Annahmen trifft, die <b>radarinterne Signalverarbeitung ignoriert</b> und die Auswirkungen auf Basis einer unzureichenden Monosensorlage bewertet. Sie fordern die <b>Berücksichtigung der Multisensorlage</b> sowie die Einbeziehung technischer Möglichkeiten zur Störungsreduktion. Zudem warnen die Verbände vor einer <b>verfahrensrechtlichen Sonderregelung</b> durch das LuftVG, die ein De-facto-Vetorecht der Bundeswehr etabliert. Sie verlangen eine <b>transparente Folgenabschätzung</b> und die Validierung des Bewertungsverfahrens unter Einbeziehung externer Fachexperten. Eine gesetzliche Umsetzung unter dem Vorbehalt exekutiver Entscheidungen wird als verfassungsrechtlich bedenklich eingestuft.",
+      "register_description": "Die nach § 73 Abs. 5 Nr. 1 LuftVG erfordliche Studie, für die Anwendbarkeit des § 18a Abs. 1 Satz 1 Nr. 2 LuftVG weist nach Einschätzung von Experten methodische und fachliche Mängel. Die Verbände fordern die methodischen Schwächen der Modellierung zu beheben, vorhandene technische Möglichkeiten zur Signalverarbeitung und zur Reduktion unerwünschter Störeffekte vollumfänglich zu berücksichtigen sowie die sog. Multisensoranlage bei der Bewertung der Störeinflüsse zu betrachten. Die Leerstellen und Mängel müssen behoben werden, indem die Möglichkeit vollständiger Einsichtnahme und fachlicher Bewertung durch Experten erfolgt und die Verbände zur Studie Stellung nehmen können.",
+      "recipients": [
+        "BMVg",
+        "BMUKN",
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument befasst sich mit der Genehmigung von Windenergieanlagen im Kontext militärischer Luftraumüberwachung und der Anwendung des § 18a LuftVG, was direkt die Ausbauziele der Windenergie an Land und damit die Energiewende betrifft.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R001458",
+      "org_name": "Bundesverband deutscher Banken e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001458/90415",
+      "regulatory_project_title": "Realisierung einer modernen Registerlandschaft in Deutschland auf Grundlage des Basisregisters für Unternehmen",
+      "sending_date": "2026-11-12",
+      "upload_date": "2026-12-16",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/80/c3/889325/Stellungnahme-Gutachten-SG2612160011.pdf",
+      "pdf_pages": 9,
+      "sg_number": "SG2612160011",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612160011",
+      "summary": "Die <b>Deutsche Kreditwirtschaft unterstützt</b> die Einführung des Basisregisters als zentralen Baustein einer modernen Register- und Meldearchitektur. Sie <b>fordert eine dauerhafte rechtliche Verankerung</b> der Nutzung von Basisregisterdaten für das europäische RIAD-Register über die Erprobungsphase hinaus. Zudem wird eine <b>Erweiterung des Datenumfangs</b> sowie des erfassten Unternehmenskreises angestrebt, um eine qualitätsgesicherte Stammdatenverwaltung zu ermöglichen. Die Organisation <b>plädiert für automatisierte Schnittstellen</b>, um redundante Datenhaltungen zu verringern und Meldeprozesse für Banken effizienter zu gestalten. Eine <b>europäische Einbettung</b> der Stammdatenarchitektur wird als essenziell für die Konsistenz regulatorischer Meldungen angesehen. Abschließend wird eine <b>Anpassung des UBRegG</b> zur rechtssicheren Bereitstellung von Kernreferenzdaten an meldepflichtige Institute befürwortet.",
+      "register_description": "Wir unterstützen die Einführung des Basisregisters zur Realisierung einer modernen Registerlandschaft in Deutschland. Es sollte jedoch nicht als isoliertes Projekt behandelt werden sondern darüber hinaus Grundlage für eine zentrale, qualitätsgesicherte Stammdatenverwaltung sein. Folgende Punkte sind aus unserer Sicht besonders erforderlich: Die dauerhafte rechtliche Verankerung des RIAD-Anwendungsfalls über die Erprobungsphase des Reallabors hinaus, die Erweiterung des erfassten Unternehmens- und Rechtsträgerkreises, die Ausweitung des Datenumfangs, die Vergrößerung des Nutzerkreises sowie die europäische Einbettung der Stammdatenverwaltung. Wir verfolgen die Anpassung des UBRegG, um die Datenbereitstellung an Institute nach Artikel 8 Abs. 6 der Verordnung (EG) Nr. 2533/98 zu ermöglichen.",
+      "recipients": [
+        "BMF",
+        "BMJV",
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_OTHER",
+          "label": "Sonstige Interessenbereiche"
+        }
+      ],
+      "priority": 3,
+      "gemini_relevanz": "Das Dokument befasst sich mit der administrativen Registerlandschaft und dem Meldewesen für Kreditinstitute. Es weist keinen inhaltlichen Bezug zu den Themenfeldern der Unterabteilung IIIA (Energiepolitik, Strommarkt, Klimaschutz, Energiepreise) auf.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R001458",
+      "org_name": "Bundesverband deutscher Banken e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001458/90415",
+      "regulatory_project_title": "Vorschläge zur Reduzierung der Regulierungslast der Bankaufsicht auf europäischer Ebene",
+      "sending_date": "2026-11-19",
+      "upload_date": "2026-12-16",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/49/67/889321/Stellungnahme-Gutachten-SG2612160007.pdf",
+      "pdf_pages": 7,
+      "sg_number": "SG2612160007",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612160007",
+      "summary": "Der Bundesverband der Deutschen Volksbanken und Raiffeisenbanken <b>schlägt vor</b>, die <b>Zutrittskriterien für das Kleinbankenregime</b> nicht allein auf die Bilanzsumme zu stützen. Er fordert eine <b>Definition als 'small, less complex institutions' (SLCI)</b>, die neben einer Bilanzsumme von bis zu 10 Mrd. EUR auch qualitative Kriterien für ein einfaches Geschäftsmodell umfasst. Zudem wird eine <b>Umkehr der Beweislast</b> bei ergänzenden Aufsichtsvorgaben sowie eine <b>deutliche Reduktion von Reporting- und Offenlegungspflichten</b> für diese Institute verlangt. Der Verband plädiert für eine <b>Abkehr von turnusmäßigen Eignungsprüfungen</b> bei Governance-Vorgaben und eine <b>Anpassung der Vergütungsregeln</b>. Abschließend wird eine <b>Vereinfachung der aufsichtlichen Stresstests</b> für kleine Institute angestrebt.",
+      "register_description": "Vorschläge zur Anpassung des europäischen bankaufsichtsrechlichen Regulierungsrahmens, u.a.Vermeidung negativer ökonomischer Auswirkungen von Regulierung, Verankerung von Proportionalität im Gesetzesrahmen, Vereinfachung der Vorschriften für makroprudenzielle Instrumente, wettbewerbsfähigeres Verbriefungsrahmenwerk, Angleichung KMU-Definition, Reduzierung ESG-Offenlegung, Auschluss von durchgeleiteten Förderdarlehen im Rahmen v. MREL, Aufhebung des Bonus Caps in der Vergütung und Abbau von Redundanzen und Inkonsistenzen, Anwendung der Definition der Baseler Core Principles zur Bestimmung von Schattenbanken, Schaffung der Option der Meldung von Betragsdaten in Mio. EUR statt EUR (EBA-Meldeanford.), Vermeidung Doppelregul. (DORA, Outsourcing), Stärkung des Wirtschaftsstandortes Deutschland. ",
+      "recipients": [
+        "BMF"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument befasst sich ausschließlich mit bankaufsichtsrechtlichen Regulierungen (CRR/CRD) und der Ausgestaltung des Kleinbankenregimes. Es besteht kein inhaltlicher Bezug zu den Themenfeldern der Unterabteilung IIIA (Energiepolitik, Strommarkt, Klimaschutz).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R000534",
+      "org_name": "Bundesverband der Deutschen Industrie e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000534/90276",
+      "regulatory_project_title": "Neubau energieeffizient und mit Blick auf die Wohnraumschaffung voranbringen",
+      "sending_date": "2026-06-04",
+      "upload_date": "2026-12-16",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/b1/8e/889732/Stellungnahme-Gutachten-SG2612160004.pdf",
+      "pdf_pages": 7,
+      "sg_number": "SG2612160004",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612160004",
+      "summary": "Der <b>Bundesverband der Deutschen Industrie e.V.</b> <b>fordert</b> eine konsequente <b>Beschleunigung von Planungs- und Genehmigungsverfahren</b> für den Wohnungs- und Infrastrukturbau. Zur <b>Baukostendämpfung</b> wird eine Harmonisierung der Landesbauordnungen sowie die verstärkte Nutzung von <b>Typengenehmigungen</b> und digitaler Planungsmethoden wie BIM empfohlen. Der Verband plädiert für eine dauerhafte <b>Flexibilisierung der Lärmvorschriften</b> in der TA Lärm, um die Kombination von Wohnen und Gewerbe zu erleichtern. Zudem wird eine <b>langfristige Infrastrukturfinanzierung</b> durch mehrjährige Vereinbarungen und die Nutzung von Sondervermögen angemahnt. Zur Sicherung der Rohstoffversorgung wird eine <b>Vereinfachung von Genehmigungsprozessen</b> für heimische Baurohstoffe sowie eine rechtliche Klarheit für mineralische Recyclingrohstoffe verlangt.",
+      "register_description": "Der BDI setzt sich für gesetzliche und regulatorische Maßnahmen zur Beschleunigung des Wohnungs- und Infrastrukturbaus ein. Dazu gehören vereinfachte Planungs- und Genehmigungsverfahren, harmonisierte Landesbauordnungen, Typengenehmigungen sowie die Förderung seriellen und digitalen Bauens. Energetische Neubaustandards sollen wirtschaftlich und technologieoffen ausgestaltet werden. Weitere Anliegen sind verlässliche Förderbedingungen für bezahlbaren Wohnraum und Wohneigentum, die Aktivierung von Brachflächen, Anpassungen von BauGB, BauNVO und TA Lärm für gemischt genutzte Gebiete, langfristige Infrastrukturfinanzierung sowie erleichterte Genehmigungen zur Gewinnung heimischer Baurohstoffe und klare Regeln für mineralische Recyclingrohstoffe.",
+      "recipients": [
+        "BMWE",
+        "BMWSB",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument behandelt primär baurechtliche, planungsrechtliche und infrastrukturpolitische Forderungen zur Beschleunigung des Wohnungs- und Infrastrukturbaus. Die genannten Themenfelder (BauGB, BauNVO, Landesbauordnungen, Rohstoffgewinnung) fallen unter die explizit als 'nicht relevant' definierten Bereiche 'Bauwesen' und 'Gebäudeenergiegesetz'.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R000952",
+      "org_name": "Deutscher Anwaltverein e.V. ",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000952/90367",
+      "regulatory_project_title": "Rechtsstaatsbericht der EU-Kommission 2027: Ergreifen notwendiger Maßnahmen durch Bundesregierung, Gesetzgeber und hoheitliche Stellen.",
+      "sending_date": "2026-12-14",
+      "upload_date": "2026-12-16",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/f0/70/889259/Stellungnahme-Gutachten-SG2612160002.pdf",
+      "pdf_pages": 39,
+      "sg_number": "SG2612160002",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612160002",
+      "summary": "Der <b>Deutsche Anwaltverein</b> <b>fordert</b> im Rahmen der Konsultation zum EU-Rechtsstaatsbericht 2027 eine <b>Stärkung der Unabhängigkeit der Justiz</b> sowie der Anwaltschaft. Die Organisation mahnt <b>institutionelle Schutzmechanismen</b> bei der Ernennung von Richtern an, um politischen Einflussnahmen entgegenzuwirken. Zudem wird eine <b>Reform des Disziplinarrechts</b> für Richter gefordert, um eine institutionelle Trennung von Ermittlung und Entscheidung zu gewährleisten. Der Verein <b>kritisiert</b> die zunehmende Einschränkung der <b>anwaltlichen Verschwiegenheit</b> durch Sicherheitsgesetze und fordert deren effektiven Schutz. Abschließend wird die Notwendigkeit einer regelmäßigen Anpassung der gesetzlichen Anwaltsgebühren betont, um den <b>Zugang zum Recht</b> dauerhaft zu sichern.",
+      "register_description": "Die Deutsche Bundesregierung, der Deutsche Gesetzgeber sowie einzelne öffentliche Stellen sollen dazu bewogen werden, die notwendigen Maßnahmen zu ergreifen, um die Resilienz von Rechtsstaatlichkeit und Justiz zu erhöhen, sowie um die Unabhängigkeit der Anwaltschaft bei staatlichem Handeln zu gewährleisten.",
+      "recipients": [
+        "AA",
+        "BKAmt",
+        "BMJV",
+        "BMI",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument befasst sich ausschließlich mit rechtsstaatlichen Prinzipien, der Unabhängigkeit der Justiz und der Anwaltschaft sowie der Resilienz von Rechtsinstitutionen. Es enthält keine Bezüge zu den Themenfeldern der Unterabteilung IIIA (Energiepolitik, Strommarkt, Klimaschutz).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R000952",
+      "org_name": "Deutscher Anwaltverein e.V. ",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000952/90367",
+      "regulatory_project_title": " Überarbeitung der Brüssel-Ia-Verordnung (Verordnung (EU) Nr. 1215/2012): Gezielte Modernisierung und Anpassung durch EU-Kommission",
+      "sending_date": "2026-11-27",
+      "upload_date": "2026-12-16",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/b5/72/889257/Stellungnahme-Gutachten-SG2612160001.pdf",
+      "pdf_pages": 22,
+      "sg_number": "SG2612160001",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612160001",
+      "summary": "Der <b>Deutsche Anwaltverein</b> <b>begrüßt</b> die Initiative der Europäischen Kommission zur <b>Modernisierung</b> der Brüssel Ia-Verordnung und spricht sich für eine gezielte <b>Vereinfachung</b> der Vorschriften aus. Er <b>empfiehlt</b> eine Ausdehnung der Zuständigkeitsregeln auf Beklagte mit Wohnsitz in Drittstaaten sowie eine <b>Klarstellung</b> der Bereichsausnahme für die Schiedsgerichtsbarkeit. Zudem fordert der Verein eine <b>Vorrangregel</b> zugunsten der Gerichte des Sitzstaates bei der Prüfung von Schiedsvereinbarungen. Zur Vermeidung von Rechtsunsicherheiten bei Vertragsgerichtsständen wird eine präzisere Definition der Begriffe Vertrag und Erfüllungsort angeregt. Abschließend kritisiert der Verein die Zersplitterung von Gerichtsständen bei Persönlichkeitsrechtsverletzungen im Internet und warnt vor Missbrauchsrisiken durch parallele Verfahren.",
+      "register_description": "Die Deutsche Bundesregierung sowie die an der Gesetzgebung beteiligten Stellen sollen dazu bewogen werden, sich auf Europäischer Ebene für die von der EU-Kommission im Rahmen ihrer Konsultation vorgeschlagenen Handlungsoption 2 einzusetzen, d.h. eine gezielte Vereinfachung, Klarstellung und Modernisierung der geltenden Vorschriften der Brüssel Ia-Verordnung (Nr. 2015/2012).",
+      "recipients": [
+        "BMJV",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument befasst sich ausschließlich mit zivilprozessualen Fragen der internationalen Zuständigkeit und Anerkennung von Entscheidungen im Rahmen der Brüssel Ia-Verordnung. Es besteht kein inhaltlicher Bezug zu den energiepolitischen Themenfeldern der Unterabteilung IIIA des BMWK.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
     {
       "register_number": "R002154",
       "org_name": "Bundesverband WindEnergie e.V.",
@@ -27,7 +548,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die Genehmigungsverfahren für Windenergieanlagen und damit die Erneuerbaren Energien, welche in den Themenfeldern der Unterabteilung IIIA explizit aufgeführt sind.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001647",
@@ -58,7 +579,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die Optimierung von EU-Netzkodizes und Leitlinien (CACM/SO GL), welche für den Stromnetzzugang und -betrieb sowie die Versorgungssicherheit im Stromsektor zentral sind.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000611",
@@ -96,7 +617,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert die Auswirkungen des EU Industrial Accelerator Act auf die Wettbewerbsfähigkeit öffentlicher Energieunternehmen bei der Beschaffung von Netto-Null-Technologien und Netzinfrastruktur, was direkt die Themenfelder EU-Energiepolitik und Strommarktregulierung berührt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001647",
@@ -127,7 +648,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die Optimierung der EU-Netzkodizes (CACM), welche für den Strommarkt und die Versorgungssicherheit zentral sind und direkt in den Aufgabenbereich der Unterabteilung IIIA fallen.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002154",
@@ -154,7 +675,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt die Ausgestaltung eines staatlichen Absicherungsinstruments für Windenergie-PPAs, was direkt unter die Themenfelder 'Erneuerbare Energien (national)' und 'Strommarktdesign & -regulierung' der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002154",
@@ -181,7 +702,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt die Ausgestaltung der Nutzungsentgeltbegrenzung (§ 36d EEG) und damit ein zentrales Instrument der EE-Förderung und Ausschreibungsgestaltung.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002154",
@@ -208,7 +729,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die Auslegung und Umsetzung von § 42c EnWG (Energy Sharing), was direkt in den Bereich der Strommarktregulierung und Erneuerbare Energien fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002154",
@@ -235,7 +756,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die Ausgestaltung von Ausschreibungsrunden für Windenergie an Land im Rahmen des EEG, was direkt in den Zuständigkeitsbereich der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002785",
@@ -276,7 +797,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt die Auswirkungen des EU Industrial Accelerator Act auf öffentliche Energieunternehmen, insbesondere im Hinblick auf Beschaffungsvorgaben für Netzinfrastruktur und Batteriespeicher, was direkt die Themenfelder EU-Energiepolitik und Stromnetzregulierung berührt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002785",
@@ -307,7 +828,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert zentrale Aspekte der Stromnetzregulierung, des Redispatch-Managements und der Netzanschlussbedingungen, welche direkt in den Zuständigkeitsbereich der Unterabteilung IIIA fallen.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002154",
@@ -336,7 +857,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument befasst sich mit der Ausweisung von Beschleunigungsgebieten für Windenergie an Land und der Konkretisierung von Minderungsmaßnahmen, was direkt in den Bereich Erneuerbare Energien (national) fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002785",
@@ -367,7 +888,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert die Umsetzung des EU-Gasbinnenmarkt-Pakets und die damit verbundene Planungssicherheit für Gas- und Wärmenetze, was direkt in den Bereich der EU-Energiepolitik und Energienetze fällt.",
       "summary_quelle": "pdf_scan",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002154",
@@ -395,7 +916,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt die Ausgestaltung des Redispatch 2.0 und die netzdienliche Einbindung von Speichern, was zentrale Themen der Unterabteilung IIIA (Strommarktdesign/Regulierung) sind.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002154",
@@ -423,7 +944,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die Beschleunigung von Genehmigungsverfahren für Windenergieanlagen, was direkt in den Bereich der Erneuerbaren Energien und der damit verbundenen administrativen Rahmenbedingungen fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002154",
@@ -451,7 +972,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument befasst sich direkt mit der Ausgestaltung von Resilienzausschreibungen im EEG 2027, was unter die Themenfelder 'Erneuerbare Energien (national)' und 'EU-Energiepolitik & Energiegesetzgebung' der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002081",
@@ -482,7 +1003,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument befasst sich direkt mit der EU-ETS-Revision, einem zentralen Instrument der EU-Klimapolitik und Energiegesetzgebung, welches für die Wettbewerbsfähigkeit der energieintensiven Industrie (Chemie) von hoher Relevanz ist.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002081",
@@ -513,7 +1034,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument betrifft die TA Luft Novelle, welche für die Genehmigungsfähigkeit industrieller Anlagen und damit für die Wettbewerbsfähigkeit der chemischen Industrie (Energie- und Klimapolitik) von zentraler Bedeutung ist.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002154",
@@ -541,7 +1062,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert zentrale Aspekte der Stromnetzregulierung, Digitalisierung und Netzausbauplanung, die direkt in den Zuständigkeitsbereich der Unterabteilung IIIA fallen.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002081",
@@ -580,7 +1101,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die EU-Energiegesetzgebung und die Ausgestaltung von Netzentgelten, was direkt in die Zuständigkeit der Unterabteilung IIIA (Strommarktregulierung/EU-Energiepolitik) fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002081",
@@ -615,7 +1136,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt die regulatorische Einordnung von Kundenanlagen, die direkt mit der Umsetzung des EnWG und der industriellen Transformation im Kontext der EU-Energiegesetzgebung verknüpft ist.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001075",
@@ -647,7 +1168,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument betrifft die EU-Klimapolitik und die Dekarbonisierung des Verkehrs, was unter die Themenfelder der Unterabteilung IIIA (EU-Klimapolitik, Fit for 55) fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002154",
@@ -674,7 +1195,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument befasst sich direkt mit dem Netzanschlusspaket, welches zentrale Aspekte der Strommarktregulierung, des Redispatch-Managements und der Netzanschlussbedingungen für Erneuerbare Energien adressiert und somit in den Zuständigkeitsbereich der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000748",
@@ -701,7 +1222,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument betrifft die Ausgestaltung der Bundesförderung für effiziente Gebäude (BEG), insbesondere die Anforderungen an Wärmepumpen, was unter die Zuständigkeit für Energieeffizienz und Klimaschutz fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000428",
@@ -728,7 +1249,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument nimmt direkt Stellung zum Referentenentwurf des BMWE zur Änderung des KWKG, welches ein zentrales Instrument der Energiegesetzgebung und Stromerzeugung darstellt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001647",
@@ -767,7 +1288,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt die netzdienliche Integration von Kleinstflexibilitäten (E-Fahrzeuge, Wärmepumpen) in das Engpassmanagement, was direkt unter die Themenfelder Strommarktdesign und Netzregulierung der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001843",
@@ -795,7 +1316,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument betrifft die EU-Energiegesetzgebung und die regulatorischen Rahmenbedingungen für den Batteriepass, was unter die Themenfelder der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001647",
@@ -835,7 +1356,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert zentrale Aspekte der Offshore-Netzanbindung, Haftungsregime und Laufzeitverlängerungen von Windparks, welche direkt in den Zuständigkeitsbereich der Unterabteilung IIIA fallen.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001647",
@@ -866,7 +1387,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die regulatorische Ausgestaltung von Netzkodizes (NC DR, SOGL, EBGL), die für den Stromnetzbetrieb und den EU-Binnenmarkt zentral sind und in den Zuständigkeitsbereich der Unterabteilung IIIA fallen.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001647",
@@ -898,7 +1419,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die Beschleunigung von Planungs- und Genehmigungsverfahren für Strom-Höchstspannungsleitungen, was direkt in den Zuständigkeitsbereich der Unterabteilung IIIA (Stromnetzregulierung) fällt.",
       "summary_quelle": "pdf_scan",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001647",
@@ -939,7 +1460,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert zentrale Aspekte der Offshore-Windenergie-Regulierung, insbesondere die Umsetzungssicherheit von Projekten, die Netzanbindung und grenzüberschreitende Kooperationen, welche direkt in den Zuständigkeitsbereich der Unterabteilung IIIA fallen.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001647",
@@ -980,7 +1501,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert zentrale Aspekte der Offshore-Windenergie-Regulierung, insbesondere Ausschreibungsdesign, Flächenmanagement und Netzanschluss, welche direkt in den Zuständigkeitsbereich der Unterabteilung IIIA fallen.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001647",
@@ -1020,7 +1541,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert zentrale Aspekte der Offshore-Netzanbindung, der regulatorischen Rahmenbedingungen für Netzbetreiber (ÜNB) und der Schnittstelle zum WindSeeG, was direkt in den Aufgabenbereich der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001647",
@@ -1051,7 +1572,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt die Beschleunigung von Planungs- und Genehmigungsverfahren für Strom-Höchstspannungsleitungen, was ein zentrales Thema der Unterabteilung IIIA (Stromnetz/Energiewende) darstellt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001647",
@@ -1090,7 +1611,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument nimmt Stellung zu einer Gesetzesnovelle, die direkt die Finanzierung und Abwicklung von KWK-Anlagen sowie netzdienliche Maßnahmen betrifft, welche in den Zuständigkeitsbereich der Unterabteilung IIIA fallen.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001647",
@@ -1133,7 +1654,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument enthält detaillierte operative und regulatorische Verbesserungsvorschläge der TenneT TSO GmbH zur Ausgestaltung des Kapazitätsmechanismus, der Präqualifizierung und der Versorgungssicherheit im Rahmen des StromVKG.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001647",
@@ -1165,7 +1686,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument befasst sich mit der Beschleunigung von Planungs- und Genehmigungsverfahren für Strom-Höchstspannungsleitungen durch Änderungen im Verwaltungsverfahrensgesetz, was direkt die Netzausbau- und Versorgungssicherheitsthematik der Unterabteilung IIIA betrifft.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001647",
@@ -1196,7 +1717,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt die europäische Regulierung von Netzentgelten und Investitionsanreize für Übertragungsnetzbetreiber, was direkt mit den Aufgaben der Unterabteilung IIIA (Strommarktdesign, EU-Energiepolitik) korrespondiert.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001067",
@@ -1229,7 +1750,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument adressiert direkt die EU-Energiepolitik und Klimaschutzinstrumente (EU ETS), welche zentrale Themenfelder der Unterabteilung IIIA sind.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001338",
@@ -1260,7 +1781,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument nimmt Stellung zur geplanten Novelle des KWKG, welches ein zentrales Instrument der Energiepolitik und Stromerzeugung darstellt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001647",
@@ -1291,7 +1812,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die EU-Strommarktregulierung und deren Auswirkungen auf die nationalen Netzentgeltsysteme sowie die Investitionsbedingungen für Übertragungsnetzbetreiber, was direkt in die Zuständigkeit der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001647",
@@ -1335,7 +1856,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert kritische Aspekte der Netzstabilität und des Redispatch-Managements, welche direkt in den Aufgabenbereich der Unterabteilung IIIA (Strommarkt/Netze) fallen.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001647",
@@ -1366,7 +1887,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert die regulatorischen Rahmenbedingungen für Übertragungsnetzbetreiber und deren Investitionsfähigkeit, was direkt in den Zuständigkeitsbereich der Abteilung IIIA (Stromnetzregulierung/Investitionsrahmen) fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002063",
@@ -1398,7 +1919,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt die Ausgestaltung der Förderbedingungen für Solaranlagen im EEG 2027, was in den Zuständigkeitsbereich der Unterabteilung IIIA (Erneuerbare Energien) fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002063",
@@ -1430,7 +1951,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt die Ausgestaltung der EEG-Förderung für Solaranlagen und die regulatorischen Rahmenbedingungen für den Ausbau in Konversionsflächen, was unter die Themenfelder 'Erneuerbare Energien (national)' und 'EEG-Finanzierung' fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R005643",
@@ -1467,7 +1988,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert die Auswirkungen des EU Industrial Accelerator Acts auf die Wettbewerbsfähigkeit öffentlicher Energieunternehmen, was direkt die Themenfelder EU-Energiepolitik und Strommarktregulierung berührt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001459",
@@ -2282,7 +2803,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument betrifft die EU-Klimapolitik und die Wettbewerbsfähigkeit der europäischen Automobilindustrie im Rahmen der CO2-Flottenregulierung, was unter die Themenfelder EU-Klimapolitik und EU-Energiepolitik fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002477",
@@ -2322,7 +2843,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt die regulatorische Ausgestaltung des Offshore-Wind-Ausbaus und der Netzinfrastruktur, was zentrale Themen der Unterabteilung IIIA sind.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002477",
@@ -2353,7 +2874,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die Ausgestaltung europäischer Netzkodizes (NC DR, SOGL, EBGL), die für den Stromnetzbetrieb und die Versorgungssicherheit in Deutschland von zentraler Bedeutung sind.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002477",
@@ -2381,7 +2902,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die regulatorischen Rahmenbedingungen für den Netzausbau und die Beschleunigung von Genehmigungsverfahren für Übertragungsnetzbetreiber, was direkt in den Bereich der Stromnetzregulierung und Versorgungssicherheit fällt.",
       "summary_quelle": "pdf_scan",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002477",
@@ -2422,7 +2943,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt die WindSeeG-Novelle und damit die regulatorischen Rahmenbedingungen für den Offshore-Wind-Ausbau, die Netzanbindung und die grenzüberschreitende Kooperation, welche zentrale Themen der Unterabteilung IIIA sind.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002477",
@@ -2463,7 +2984,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt die Optimierung des Offshore-Wind-Ausbaus und der Netzinfrastruktur, was ein zentrales Thema der Unterabteilung IIIA (Erneuerbare Energien/Netze) ist.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002477",
@@ -2503,7 +3024,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert zentrale Aspekte der Offshore-Netzanbindung, der regulatorischen Rahmenbedingungen für Netzbetreiber (ÜNB) und der Schnittstelle zwischen Windpark-Laufzeiten und Netzinfrastruktur, was direkt in die Zuständigkeit der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002477",
@@ -2546,7 +3067,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument nimmt Stellung zum FlexBG, welches direkt die Versorgungssicherheit und Systemstabilität sowie die Beschleunigung von Infrastrukturvorhaben im Stromnetz betrifft, was zentrale Themen der Unterabteilung IIIA sind.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002477",
@@ -2580,7 +3101,7 @@
       "abweichung": true,
       "abweichung_hinweis": "Das Dokument behandelt die KWKG-Novelle und Änderungen am EnWG sowie EnFG, während das zugeordnete Regelungsvorhaben die Haushaltsfinanzierung des EEG-Kontos betrifft.",
       "abweichung_thema": "KWKG-Novelle und EnWG-Anpassungen",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002477",
@@ -2620,7 +3141,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die Genehmigungsverfahren für Übertragungsnetze, welche für die Energiewende und den Netzausbau zentral sind.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002477",
@@ -2651,7 +3172,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die EU-Strommarktregulierung, Netzentgelte und Netzzugangsbedingungen, welche direkt unter die Themenfelder der Unterabteilung IIIA fallen.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002477",
@@ -2682,7 +3203,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die Strommarktregulierung, Netzentgelte und die regulatorischen Rahmenbedingungen für Übertragungsnetzbetreiber (ÜNB), was direkt in den Zuständigkeitsbereich der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002477",
@@ -2726,7 +3247,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt die operative Umsetzung des Redispatch-Prozesses gemäß § 13a EnWG, was direkt die Netzstabilität und das Engpassmanagement im Rahmen der Energiewende betrifft.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002477",
@@ -2757,7 +3278,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert die regulatorische Effizienzprüfung von Übertragungsnetzbetreibern im Kontext europäischer Netzkodizes und betrifft damit direkt die Strommarktregulierung und Netzbetriebsführung.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R007206",
@@ -2789,7 +3310,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die Ausgestaltung der THG-Quote und damit die Energie- und Klimapolitik, welche in den Zuständigkeitsbereich der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R007206",
@@ -2819,6 +3340,49 @@
       ],
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die Ausgestaltung der THG-Quote und damit die Anrechnung erneuerbarer Energieträger, was direkt in den Bereich der Energiepolitik und Klimaschutzinstrumente des BMWE fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "cached"
+    },
+    {
+      "register_number": "R002477",
+      "org_name": "Amprion GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002477/90264",
+      "regulatory_project_title": "Sicherstellung von Versorgungssicherheit und Systemstabilität ",
+      "sending_date": "2026-12-04",
+      "upload_date": "2026-12-14",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/55/7a/889497/Stellungnahme-Gutachten-SG2612140066.pdf",
+      "pdf_pages": 16,
+      "sg_number": "SG2612140066",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612140066",
+      "summary": "Die <b>Amprion GmbH fordert</b> eine <b>prozessuale Vereinfachung</b> und <b>Harmonisierung</b> der Präqualifizierungsverfahren (PQ) für den Kapazitätsmarkt, um operative Herausforderungen und IT-Komplexität zu reduzieren. Das Unternehmen <b>schlägt vor</b>, das Attribut „installierte Leistung“ durch die „nominale Leistung“ zu ersetzen und <b>warnt vor</b> Inkonsistenzen bei Mindestleistungsanforderungen und Reduktionsfaktoren. Zur Sicherstellung der Systemstabilität <b>beantragt</b> der ÜNB verbindliche Fristen für Indikativgebote sowie eine <b>Klarstellung der Messgrenzen</b> und Datenübermittlungspflichten für Messstellenbetreiber. Zudem <b>kritisiert</b> Amprion bestehende Deckungslücken bei Realisierungsbürgschaften und <b>fordert</b> eine rechtssichere Ausgestaltung der Sicherheitenverwaltung sowie deren Wälzbarkeit über die Umlage. Abschließend <b>präzisiert</b> das Unternehmen die Notwendigkeit einer einheitlichen Behandlung von Kleinanlagenpools und grenzüberschreitenden Kapazitäten.",
+      "register_description": "Sicherstellung ausreichender Kraftwerkskapazitäten zur Gewährleistung von Systemstabilität. In diesem Zusammenhang zügige Umsetzung der Kraftwerksstrategie und der Einführung eines Kapazitätsmechanismus in Deutschland. Neben der ausreichenden gesicherten Erzeugungskapazität zur Sicherstellung von Systemstabilität und Versorgungssicherheit geht es auch um die Verortung der Kraftwerkskapazität, z.B. zur Sicherstellung ausreichender Redispatch-Kapazitäten, sowie Maßnahmen zur Erfüllung von nichtfrequenzgebunden Systemdienstleistungen zur Sicherstellung der Systemstabilität. ",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_FOSSILE",
+          "label": "Fossile Energie"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument enthält detaillierte operative und regulatorische Anforderungen der Amprion GmbH zur Ausgestaltung des Kapazitätsmarktes (StromVKG) und der Präqualifizierung, was direkt in den Zuständigkeitsbereich der Unterabteilung IIIA (Strommarktdesign & -regulierung) fällt.",
       "summary_quelle": "pdf_text",
       "gemini_status": "processed"
     },
@@ -3772,6 +4336,35 @@
       "gemini_status": "filtered",
       "gemini_relevanz": "Das Dokument befasst sich ausschließlich mit der EU-Richtlinie über unlautere Handelspraktiken (UTP-Richtlinie) im Agrar- und Lebensmittelsektor. Es besteht kein inhaltlicher Bezug zu den Themenfeldern der Unterabteilung IIIA des BMWK (Energiepolitik, Strommarkt, Klimaschutz).",
       "summary_quelle": "pdf_text"
+    },
+    {
+      "register_number": "R001251",
+      "org_name": "Ärzte gegen Tierversuche e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001251/89587",
+      "regulatory_project_title": "Einführung eines Tierversuchgesetzes",
+      "sending_date": "2026-11-24",
+      "upload_date": "2026-12-11",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/c0/29/889376/Stellungnahme-Gutachten-SG2612110020.pdf",
+      "pdf_pages": 4,
+      "sg_number": "SG2612110020",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612110020",
+      "summary": "Ein Zusammenschluss deutscher Unternehmen <b>kritisiert</b> die geplante Einführung eines eigenständigen Tierversuchsgesetzes als falsches innovationspolitisches Signal. Die Unternehmen <b>fordern</b> stattdessen die Entwicklung einer ressortübergreifenden <b>NAM-Strategie</b> zur Förderung tierversuchsfreier Technologien. Sie argumentieren, dass der Ersatz von Tierversuchen durch moderne Verfahren wie Organoide oder computergestützte Methoden einen internationalen <b>Zukunftsmarkt</b> darstellt. Die Unterzeichner betonen, dass die Wettbewerbsfähigkeit des Forschungsstandorts Deutschland maßgeblich von der industriellen Skalierung dieser <b>Innovationsfelder</b> abhängt. Sie <b>empfehlen</b> eine gezielte finanzielle Förderung für Start-ups und KMU sowie eine beschleunigte regulatorische Anerkennung von NAMs. Eine gesetzliche Neuordnung sollte nach Ansicht der Unternehmen durch eine verbindliche Stärkung dieser Technologien flankiert werden.",
+      "register_description": "Gegenstand der Interessenvertretung ist das im Koalitionsvertrag angekündigte Vorhaben, die bisherigen tierversuchsrechtlichen Regelungen aus dem Tierschutzgesetz herauszulösen und in einem eigenständigen Tierversuchsgesetz zusammenzuführen. Geprüft werden insbesondere eine Beschleunigung von Genehmigungsverfahren sowie ein eigenständiges Gesetz für die Durchführung und Beendigung von Tierversuchen einschließlich der Tötung sogenannter Überschusstiere. Wir verfolgen das Ziel die Auslagerung der tierversuchsrechtlichen Regelungen aus dem Tierschutzgesetz zu verhindern und auf eine Reform der AVV anstatt einer Verkürzung des Genehmigungsverfahrens hinzuwirken, um eine Verschlechterung des Tierschutzes zu vermeiden.",
+      "recipients": [
+        "BMFTR",
+        "BMLEH",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_OTHER",
+          "label": "Sonstige Interessenbereiche"
+        }
+      ],
+      "priority": 3,
+      "gemini_relevanz": "Das Dokument befasst sich mit der Förderung tierversuchsfreier Technologien (NAMs) und der Kritik an einem geplanten Tierversuchsgesetz. Diese Themen fallen nicht in die Zuständigkeit der Unterabteilung IIIA des BMWK, da sie keinen direkten Bezug zur Energiepolitik, Strommarktregulierung oder Energiewende aufweisen.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
     },
     {
       "register_number": "R002297",
@@ -6798,6 +7391,93 @@
       "abweichung": true,
       "abweichung_hinweis": "Das Dokument behandelt die Einführung einer Elementarschadenversicherung für Wohngebäude und nicht das Gebäudemodernisierungsgesetz.",
       "abweichung_thema": "Elementarschadenversicherung Wohngebäude",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R001251",
+      "org_name": "Ärzte gegen Tierversuche e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001251/89587",
+      "regulatory_project_title": "Einführung eines Tierversuchgesetzes",
+      "sending_date": "2026-11-24",
+      "upload_date": "2026-12-02",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/f3/46/889374/Stellungnahme-Gutachten-SG2612020006.pdf",
+      "pdf_pages": 10,
+      "sg_number": "SG2612020006",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612020006",
+      "summary": "Der Verein Ärzte gegen Tierversuche e.V. <b>warnt vor den rechtlichen Risiken</b> eines eigenständigen Tierversuchsgesetzes. Die Organisation bezweifelt den Mehrwert der geplanten Neuregelung und <b>kritisiert eine mögliche Absenkung von Schutzstandards</b> bei der Genehmigung von Tierversuchen. Sie befürchtet, dass eine Herauslösung aus dem Tierschutzgesetz zu einer <b>Schwächung der behördlichen Kontrollen</b> sowie zu einer <b>erleichterten Tötung überzähliger Tiere</b> führen könnte. Zudem wird vor einem <b>institutionellen Interessenkonflikt</b> gewarnt, sollte die Zuständigkeit auf das Forschungsministerium übertragen werden. Statt eines neuen Gesetzes empfiehlt der Verein die <b>Aktualisierung bestehender Verwaltungsvorschriften</b> und eine Digitalisierung der Verfahren. Eine Neuregelung könnte zudem ein erneutes EU-Vertragsverletzungsverfahren provozieren.",
+      "register_description": "Gegenstand der Interessenvertretung ist das im Koalitionsvertrag angekündigte Vorhaben, die bisherigen tierversuchsrechtlichen Regelungen aus dem Tierschutzgesetz herauszulösen und in einem eigenständigen Tierversuchsgesetz zusammenzuführen. Geprüft werden insbesondere eine Beschleunigung von Genehmigungsverfahren sowie ein eigenständiges Gesetz für die Durchführung und Beendigung von Tierversuchen einschließlich der Tötung sogenannter Überschusstiere. Wir verfolgen das Ziel die Auslagerung der tierversuchsrechtlichen Regelungen aus dem Tierschutzgesetz zu verhindern und auf eine Reform der AVV anstatt einer Verkürzung des Genehmigungsverfahrens hinzuwirken, um eine Verschlechterung des Tierschutzes zu vermeiden.",
+      "recipients": [
+        "BMFTR",
+        "BMLEH",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_OTHER",
+          "label": "Sonstige Interessenbereiche"
+        }
+      ],
+      "priority": 3,
+      "gemini_relevanz": "Das Dokument befasst sich ausschließlich mit tierschutzrechtlichen Regelungen für Tierversuche und deren Herauslösung aus dem Tierschutzgesetz. Es besteht kein inhaltlicher Bezug zu den Themenfeldern der Unterabteilung IIIA (Energiepolitik, Strommarkt, Erneuerbare Energien, Klimaschutz im Energiesektor).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R001251",
+      "org_name": "Ärzte gegen Tierversuche e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001251/89587",
+      "regulatory_project_title": "Einführung eines Tierversuchgesetzes",
+      "sending_date": "2026-11-24",
+      "upload_date": "2026-12-02",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/7e/09/889372/Stellungnahme-Gutachten-SG2612020005.pdf",
+      "pdf_pages": 14,
+      "sg_number": "SG2612020005",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612020005",
+      "summary": "Der Verein Ärzte gegen Tierversuche <b>lehnt die Einführung eines eigenständigen Tierversuchsgesetzes</b> ab und warnt vor einer <b>Absenkung von Tierschutzstandards</b>. Die Organisation argumentiert, dass die von Wissenschaftsverbänden beklagten Probleme, wie langwierige Genehmigungsverfahren und föderale Unterschiede, innerhalb des bestehenden Rechtsrahmens gelöst werden können. Statt einer gesetzlichen Neuregelung werden <b>gezielte Verbesserungen</b> durch eine Aktualisierung der Verwaltungsvorschriften, eine stärkere <b>Digitalisierung</b> und eine bessere <b>personelle Ausstattung</b> der Behörden vorgeschlagen. Das Dokument verweist zudem auf negative Erfahrungen mit einem eigenständigen Tierversuchsgesetz in Österreich, das dort zu Schutzdefiziten geführt habe. Abschließend fordert der Verein eine konsequente <b>Förderung tierversuchsfreier Methoden</b> anstelle einer organisatorischen Ausgliederung des Tierversuchsrechts.",
+      "register_description": "Gegenstand der Interessenvertretung ist das im Koalitionsvertrag angekündigte Vorhaben, die bisherigen tierversuchsrechtlichen Regelungen aus dem Tierschutzgesetz herauszulösen und in einem eigenständigen Tierversuchsgesetz zusammenzuführen. Geprüft werden insbesondere eine Beschleunigung von Genehmigungsverfahren sowie ein eigenständiges Gesetz für die Durchführung und Beendigung von Tierversuchen einschließlich der Tötung sogenannter Überschusstiere. Wir verfolgen das Ziel die Auslagerung der tierversuchsrechtlichen Regelungen aus dem Tierschutzgesetz zu verhindern und auf eine Reform der AVV anstatt einer Verkürzung des Genehmigungsverfahrens hinzuwirken, um eine Verschlechterung des Tierschutzes zu vermeiden.",
+      "recipients": [
+        "BMFTR",
+        "BMLEH",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_OTHER",
+          "label": "Sonstige Interessenbereiche"
+        }
+      ],
+      "priority": 3,
+      "gemini_relevanz": "Das Dokument befasst sich ausschließlich mit tierschutzrechtlichen Regelungen und der Struktur des Tierversuchsrechts. Es besteht kein inhaltlicher Bezug zu den Themenfeldern der Unterabteilung IIIA (Energiepolitik, Strommarkt, Erneuerbare Energien etc.).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R001251",
+      "org_name": "Ärzte gegen Tierversuche e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001251/89587",
+      "regulatory_project_title": "Einführung eines Tierversuchgesetzes",
+      "sending_date": "2026-11-24",
+      "upload_date": "2026-12-02",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/eb/cc/889370/Stellungnahme-Gutachten-SG2612020004.pdf",
+      "pdf_pages": 5,
+      "sg_number": "SG2612020004",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612020004",
+      "summary": "Das Tierschutzbündnis <b>lehnt die Einführung eines eigenständigen Tierversuchsgesetzes</b> ab und fordert stattdessen, die Regelungen im Tierschutzgesetz zu belassen. Die Organisation <b>bezweifelt die Notwendigkeit</b> einer gesetzlichen Neuregelung, da die angeführten Probleme im Verwaltungsvollzug durch eine Anpassung der Allgemeinen Verwaltungsvorschrift behoben werden könnten. Es wird vor <b>rechtlichen Risiken</b> gewarnt, insbesondere einer möglichen Schwächung der behördlichen Prüftiefe und Verstößen gegen EU-Vorgaben. Zudem kritisiert das Bündnis die Gefahr einer <b>Absenkung von Tierschutzstandards</b> unter dem Vorwand des Bürokratieabbaus. Statt einer Erleichterung von Tierversuchen fordert das Bündnis die <b>Förderung tierversuchsfreier Technologien</b> zur Stärkung der biomedizinischen Forschung.",
+      "register_description": "Gegenstand der Interessenvertretung ist das im Koalitionsvertrag angekündigte Vorhaben, die bisherigen tierversuchsrechtlichen Regelungen aus dem Tierschutzgesetz herauszulösen und in einem eigenständigen Tierversuchsgesetz zusammenzuführen. Geprüft werden insbesondere eine Beschleunigung von Genehmigungsverfahren sowie ein eigenständiges Gesetz für die Durchführung und Beendigung von Tierversuchen einschließlich der Tötung sogenannter Überschusstiere. Wir verfolgen das Ziel die Auslagerung der tierversuchsrechtlichen Regelungen aus dem Tierschutzgesetz zu verhindern und auf eine Reform der AVV anstatt einer Verkürzung des Genehmigungsverfahrens hinzuwirken, um eine Verschlechterung des Tierschutzes zu vermeiden.",
+      "recipients": [
+        "BMFTR",
+        "BMLEH",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_OTHER",
+          "label": "Sonstige Interessenbereiche"
+        }
+      ],
+      "priority": 3,
+      "gemini_relevanz": "Das Dokument befasst sich ausschließlich mit tierschutzrechtlichen Regelungen und der Struktur des Tierversuchsrechts. Diese Themen fallen nicht in die Zuständigkeit der Unterabteilung IIIA des BMWK, die sich auf Energiepolitik, Strommarktregulierung und Klimaschutz im Energiesektor konzentriert.",
+      "summary_quelle": "pdf_text",
       "gemini_status": "filtered"
     },
     {
@@ -34802,7 +35482,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert die Finanzierung von Negativemissionen durch CO2-Abscheidung in der Abfallwirtschaft, was direkt unter die Themenfelder Klimaschutz und Energie (sonstige) sowie die Transformation des Energiesystems fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001459",
@@ -125332,6 +126012,6 @@
       "abweichung_thema": "Gesetzliche Regelung der Berufsbezeichnungen Gutachter und…"
     }
   ],
-  "gemini_filtered_out": 1448,
+  "gemini_filtered_out": 1457,
   "gemini_legacy_open": 0
 }
