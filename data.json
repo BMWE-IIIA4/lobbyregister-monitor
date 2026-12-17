@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T13:13:27.053014+01:00",
-  "newly_added": 22,
+  "generated_at": "2026-12-17T08:01:17.314102+01:00",
+  "newly_added": 23,
   "statements": [
     {
       "register_number": "R000479",
@@ -28,7 +28,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument nimmt direkt Stellung zum Referentenentwurf zur Novelle des KWKG, welches ein zentrales Instrument der Energiegesetzgebung und Strommarktregulierung darstellt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000954",
@@ -55,7 +55,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument befasst sich mit der Ausgestaltung und den Auswirkungen eines Spritpreisdeckels auf den Kraftstoffmarkt und die Versorgungssicherheit, was unter die Themenfelder Energiepreise und Wettbewerbsfähigkeit fällt.",
       "summary_quelle": "pdf_scan",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000611",
@@ -95,7 +95,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument ist eine offizielle Stellungnahme der Stadtwerke München zum Referentenentwurf der KWKG-Novelle, welche direkt in den Zuständigkeitsbereich der Unterabteilung IIIA (Stromerzeugung & Kraftwerke) fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002477",
@@ -126,7 +126,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die Optimierung von EU-Netzkodizes und Leitlinien (CACM/SO GL), welche für den Stromnetzzugang und -betrieb sowie die Versorgungssicherheit zentral sind.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002477",
@@ -157,7 +157,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die Überarbeitung der EU-Netzkodizes für Kapazitätszuweisung und Engpassmanagement (CACM), was direkt in den Zuständigkeitsbereich der Unterabteilung IIIA (Strommarktdesign & -regulierung) fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000700",
@@ -188,7 +188,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument nimmt Stellung zu einem zentralen energiepolitischen Vorhaben (Grüngas-/Grünölquote) und betrifft die Dekarbonisierung des Wärmemarktes sowie die Nutzung erneuerbarer Brennstoffe, was in den Zuständigkeitsbereich der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001797",
@@ -219,7 +219,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument befasst sich direkt mit der Bedarfsanalyse und den regulatorischen Anforderungen für den Aufbau von Wasserstoffspeichern, was ein zentrales Thema der Unterabteilung IIIA (Stromerzeugung & Kraftwerke/Energiewende) ist.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000730",
@@ -256,7 +256,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt die Auswirkungen des EU Industrial Accelerator Act auf öffentliche Energieunternehmen, insbesondere im Hinblick auf Wettbewerbsverzerrungen bei der öffentlichen Auftragsvergabe für Netzinfrastruktur und Batteriespeicher.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000700",
@@ -287,7 +287,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die Sektorkopplung und den Einsatz erneuerbarer Kraftstoffe im Verkehrssektor, was für die Dekarbonisierungsstrategien des BMWE relevant ist.",
       "summary_quelle": "pdf_scan",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000534",
@@ -314,7 +314,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument nimmt direkt Stellung zum Referentenentwurf des Energieeffizienzgesetzes, welches unter die Themenfelder 'Klimaschutz & Energiewende' sowie 'Energieeffizienz' der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002154",
@@ -344,7 +344,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert zentrale Aspekte der Stromnetzregulierung, Netzausbauplanung und Digitalisierung der Verteilnetze, welche direkt in den Aufgabenbereich der Unterabteilung IIIA (Strommarkt, Netze) fallen.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002154",
@@ -372,6 +372,482 @@
       ],
       "priority": 1,
       "gemini_relevanz": "Das Dokument befasst sich mit der Genehmigung von Windenergieanlagen im Kontext militärischer Luftraumüberwachung und der Anwendung des § 18a LuftVG, was direkt die Ausbauziele der Windenergie an Land und damit die Energiewende betrifft.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "cached"
+    },
+    {
+      "register_number": "R002297",
+      "org_name": "EnBW Energie Baden-Württemberg AG",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002297/90119",
+      "regulatory_project_title": "Entwurf eines Gesetzes zur Sicherung der Versorgungssicherheit Strom und zur Bereitstellung neuer Kapazitäten",
+      "sending_date": "2026-11-11",
+      "upload_date": "2026-12-16",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/00/85/890197/Stellungnahme-Gutachten-SG2612160119.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612160119",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612160119",
+      "summary": "Die EnBW <b>kritisiert die Wettbewerbsbedingungen</b> der 2. Ausschreibungsrunde des StromVKG und warnt vor Nachteilen für moderne Gaskraftwerks-Neubauten. Das Unternehmen bemängelt, dass der <b>Coal-to-Gas-Pfad</b> weiterhin zulässig bleibt, was aufgrund geringerer Wirkungsgrade zu <b>strompreiserhöhenden Effekten</b> führen könnte. Da stillgelegte Anlagen in Süddeutschland in der Netzreserve gebunden sind, besteht dort faktisch kein Potenzial für solche Umrüstprojekte. Die EnBW fordert eine <b>präzise Definition der Neuerrichtung</b> in der angekündigten Rechtsverordnung, um Investitionssicherheit zu schaffen. Zudem wird die <b>hohe Unsicherheit</b> durch die noch offenen Kriterien bei gleichzeitig feststehendem Gebotstermin moniert. Eine klare Abgrenzung der anrechenbaren Investitionen soll den Wettbewerb zwischen Bestands- und Neuanlagen fair gestalten.",
+      "register_description": "Mit dem Entwurf eines Gesetzes zur Sicherung der Versorgungssicherheit Strom und zur Bereitstellung neuer Kapazitäten soll der Bau von \"Langzeitkapazitäten\", \"Erzeugungskapazitäten\" und \"Kapazitäten\" angereizt werden. Der Gesetzesentwurf regelt unter anderem Ausschreibungen, Gebotstermine, Ausschreibungsvolumia; Voraussetzungen für die Teilnahme an Ausschreibungen; Aggregation, Reduzierte Leistung und Referenzwert sowie Präqualifizierung. Die EnBW bringt sich in den Prozess ein, um eine praktikable Umsetzung des Gesetzes zu ermöglichen und hat so bspw. Vorschläge zur Erbringung von Momentanreserve oder für Standortdefinitionen eingebracht.",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument adressiert die Ausgestaltung der Ausschreibungsbedingungen für das StromVKG, insbesondere die Wettbewerbsbedingungen für Gaskraftwerke und die Definition von Neuanlagen.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R002168",
+      "org_name": "Bundesverband Erneuerbare Energie e.V. (BEE)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002168/90454",
+      "regulatory_project_title": "Netzanschlusspaket",
+      "sending_date": "2026-10-07",
+      "upload_date": "2026-12-16",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/45/7a/890191/Stellungnahme-Gutachten-SG2612160118.pdf",
+      "pdf_pages": 22,
+      "sg_number": "SG2612160118",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612160118",
+      "summary": "Der Bundesverband Erneuerbare Energie e.V. <b>kritisiert</b> das geplante Netzanschlusspaket als investitionshemmend und <b>fordert</b> die ersatzlose Streichung des Redispatch-Vorbehalts. Der Verband warnt vor einer unzulässigen Umkehrung des Verursacherprinzips und einer Gefährdung der Finanzierbarkeit von Projekten durch unentschädigte Erlösausfälle. Statt pauschaler Abregelungen wird eine <b>Einspeisung am Netzverknüpfungspunkt</b> vorgeschlagen, um Flexibilitäten wie Speicher besser zu nutzen. Zudem verlangt der Verband <b>verbindliche Fristen und Pönalen</b> für Netzbetreiber bei verzögerten Anschlüssen. Eine konsequente <b>Digitalisierung der Verteilnetze</b> wird als notwendige Voraussetzung für eine effiziente Netzauslastung hervorgehoben. Abschließend wird eine <b>unwiderlegliche Vermutung der Unerheblichkeit</b> von Mehrkosten bei der Überbauung von Netzverknüpfungspunkten gefordert.",
+      "register_description": "Netzanschlusspaket zur Synchronisierung des Ausbaus erneuerbarer Energien mit dem Netzausbau. Ziel der Interessenvertretung ist, den Entwurf so anzupassen, dass der Anschluss und die Integration erneuerbarer Energieanlagen beschleunigt und flexibilisiert werden. Hierzu sollen insbesondere der Redispatch-Vorbehalt und eine entschädigungsfreie Abregelung entfallen, flexible Netzanschlussvereinbarungen und ein Recht auf Überbauung von Netzverknüpfungspunkten eingeführt, die gemeinsame Nutzung von Netzanschlüssen und Speichern ermöglicht, Abregelungen am Netzverknüpfungspunkt geregelt, digitale Netz- und Kapazitätsdaten bereitgestellt, verbindliche Ausbau- und Anschlussfristen geschaffen sowie das Instrument „Nutzen statt Abregeln“ weiterentwickelt werden.",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument adressiert zentrale Aspekte der Stromnetzregulierung, des Redispatch-Regimes und der Netzanschlussbedingungen, die direkt in den Zuständigkeitsbereich der Unterabteilung IIIA fallen.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R002168",
+      "org_name": "Bundesverband Erneuerbare Energie e.V. (BEE)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002168/90454",
+      "regulatory_project_title": "Novellierung des Erneuerbare-Energien-Gesetzes (EEG) 2027",
+      "sending_date": "2026-10-05",
+      "upload_date": "2026-12-16",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/16/c0/890189/Stellungnahme-Gutachten-SG2612160117.pdf",
+      "pdf_pages": 28,
+      "sg_number": "SG2612160117",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612160117",
+      "summary": "Der Bundesverband Erneuerbare Energie e.V. <b>fordert</b> im Rahmen der EEG-Novelle 2027 eine <b>Stärkung der Investitionssicherheit</b> und lehnt eine verpflichtende Direktvermarktung für kleine Anlagen ab. Der Verband <b>kritisiert</b> die geplante Streichung der Einspeisevergütung für kleine Dach-PV- und Wasserkraftanlagen als wirtschaftlich unverhältnismäßig. Zur Sicherung der Versorgungssicherheit <b>schlägt</b> er eine <b>Stabilisierung der Biomasse</b> durch höhere Ausschreibungsvolumina und eine konsequente Flexibilisierung vor. Zudem <b>unterstützt</b> der Verband eine <b>Erleichterung der Direktbelieferung</b> von Industrie und Gewerbe durch den Wegfall des Kriteriums der räumlichen Nähe. Er <b>warnt</b> davor, regulatorische Risiken durch isolierte Betrachtungen von Netzanschluss und Marktintegration zu erhöhen, und <b>empfiehlt</b> eine ganzheitliche Ausgestaltung des Investitionsrahmens.",
+      "register_description": "Der Bundesverband Erneuerbare Energie e.V. (BEE) setzt sich im Rahmen der Novellierung des Erneuerbare-Energien-Gesetzes (EEG) u.a. für die folgenden Punkte ein: \r\n1) Die Gewährleistung der Planungssicherheit \r\n2) Die Schaffung eines modernen Förderrahmens\r\n3) Die Stärkung der Systemeffizienz durch Transparenz, Digitalisierung und Flexibilisierung \r\n4) Die Sicherstellung der Versorgungssicherheit mit einem dezentralen Back-up-System auf Basis steuerbarer Erneuerbarer Energien ",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument nimmt detailliert Stellung zur geplanten EEG-Novelle 2027, welche ein zentrales Instrument der Energiegesetzgebung und der Erneuerbaren-Energien-Politik darstellt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R002822",
+      "org_name": "UNITI Bundesverband EnergieMittelstand e.V. ",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002822/90453",
+      "regulatory_project_title": "Kraftstoffhöchstpreisgesetz und Verordnung zur Festlegung von Höchstpreisen für Kraftstoffe an öffentlichen Tankstellen",
+      "sending_date": "2026-12-16",
+      "upload_date": "2026-12-16",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/40/9c/890157/Stellungnahme-Gutachten-SG2612160114.pdf",
+      "pdf_pages": 42,
+      "sg_number": "SG2612160114",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612160114",
+      "summary": "Der UNITI Bundesverband EnergieMittelstand e.V. <b>lehnt</b> das geplante Kraftstoffhöchstpreisgesetz sowie die zugehörige Verordnung als verfassungswidrig <b>ab</b>. Das Gutachten warnt vor einer <b>Verletzung der Berufsfreiheit</b>, da das Vorhaben ungeeignet sei, die Ziele der Preisbegrenzung zu erreichen, und zudem <b>unvermeidbare Kostenunterdeckungen</b> für Tankstellenbetreiber schaffe. Kritisiert wird insbesondere die <b>Datenbasis der Argus Media</b>, die keine staatliche Kontrolle zulasse und regionale Kostenunterschiede unzureichend abbilde. Zudem wird eine <b>Verletzung des Gleichheitssatzes</b> gerügt, da konzernunabhängige und integrierte Betreiber trotz unterschiedlicher wirtschaftlicher Voraussetzungen gleichbehandelt würden. Als Alternative schlägt der Verband die Schaffung von Rahmenbedingungen für einen <b>Markthochlauf erneuerbarer Kraftstoffe</b> sowie eine Modernisierung der Energiebesteuerung vor.",
+      "register_description": "Ablehnung eines Höchstpreisdeckels, ansonsten\r\n\r\n- Anpassung der Höchstpreisberechnung\r\n- Streichung der Länderklausel\r\n- Anpassung der Bruttomargen zur Gewährleistung der Versorgungssicherheit\r\n- Gegenvorschlag zur Senkung der Verbraucherpreise in Form einer Schaffung von Rahmenbedingungen für einen breiten Markthochlauf erneuerbarer Kraftstoffe und eine damit einhergehende Modernisierung der Energiebesteuerung",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OTHER",
+          "label": "Energie (sonstige)"
+        },
+        {
+          "code": "FOI_ECONOMY_COMPETITION_LAW",
+          "label": "Wettbewerbsrecht"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument befasst sich mit der staatlichen Regulierung von Kraftstoffpreisen, was unter die Themenfelder 'Energiepreise & -kosten' sowie 'Wettbewerbsfähigkeit im EU-Binnenmarkt' der Unterabteilung IIIA fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R002624",
+      "org_name": "Stromnetz Berlin GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002624/90286",
+      "regulatory_project_title": "Verteilnetzpaket",
+      "sending_date": "2026-11-06",
+      "upload_date": "2026-12-16",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/53/26/890111/Stellungnahme-Gutachten-SG2612160112.pdf",
+      "pdf_pages": 15,
+      "sg_number": "SG2612160112",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612160112",
+      "summary": "Die Stromnetz Berlin GmbH <b>unterstützt</b> das Ziel einer <b>Beschleunigung des Netzausbaus</b>, warnt jedoch vor pauschalen Fristen ohne Berücksichtigung der tatsächlichen Einflussmöglichkeiten. Das Unternehmen <b>fordert verbindliche Genehmigungsverfahren</b> mit Fiktionswirkungen sowie eine <b>Anpassung der BauNVO</b> zur rechtssicheren Errichtung eingehauster Umspannwerke in städtischen Wohnlagen. Zudem wird eine <b>Harmonisierung der Steuerung</b> am Netzanschluss über EEG, MsbG und EnWG angeregt, um digitale Doppelstrukturen zu vermeiden. Eine <b>Industrieanschlussgarantie</b> wird abgelehnt, sofern diese nicht an verfügbare Kapazitäten gebunden ist. Abschließend betont das Unternehmen, dass Investitionen in <b>Resilienz und KRITIS-Schutz</b> regulatorisch zeitnah abgebildet werden müssen.",
+      "register_description": "Die Stromnetz Berlin GmbH setzt sich für eine praxisgerechte Ausgestaltung des angekündigten Verteilnetzpakets der Bundesregierung ein. ",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument adressiert direkt das Verteilnetzpaket und enthält detaillierte Forderungen zur Beschleunigung von Genehmigungsverfahren, Netzausbauplanung, Flächensicherung und regulatorischen Rahmenbedingungen für Verteilnetzbetreiber.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R002624",
+      "org_name": "Stromnetz Berlin GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002624/90286",
+      "regulatory_project_title": "Energiewirtschaftsgesetz, Messstellebetriebsgesetz",
+      "sending_date": "2026-11-10",
+      "upload_date": "2026-12-16",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/6a/cf/890109/Stellungnahme-Gutachten-SG2612160108.pdf",
+      "pdf_pages": 9,
+      "sg_number": "SG2612160108",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612160108",
+      "summary": "Die Stromnetz Berlin GmbH <b>schlägt vor</b>, den Steuerbaren Netzanschluss (SteuNA) als einheitliches Zielbild für die Steuerung von Erzeugungs- und Verbrauchsanlagen in der Niederspannung zu etablieren. Das Konzept <b>bündelt alle Steuerungsregime</b> an einem zentralen Wirkpunkt, um die Komplexität der heutigen anlagenbezogenen Steuerung zu reduzieren. Durch eine <b>standardisierte digitale Schnittstelle</b> soll eine massentaugliche Einbindung von Flexibilitäten ermöglicht werden, während gleichzeitig der <b>Eigenverbrauch geschützt</b> bleibt. Das Unternehmen fordert eine <b>Harmonisierung der gesetzlichen Vorgaben</b> in EnWG, EEG und MsbG, um widersprüchliche Anforderungen aufzulösen. Zudem wird ein <b>vereinfachter Redispatch</b> für Anlagen unter 100 kW angeregt, um den operativen Aufwand für Netzbetreiber und Anlagenbetreiber zu minimieren. Die Umsetzung soll durch klare Verantwortlichkeiten und eine einheitliche technische Konfiguration die Planung und Installation für alle Akteure vereinfachen.",
+      "register_description": "Technische Voraussetzungen und aktuelle gesetzliche Anpassungsbedarfe zum Thema Steuern von Anlagen im Stromnetz",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument adressiert direkt die technische und regulatorische Ausgestaltung der Steuerung von Erzeugungs- und Verbrauchsanlagen in der Niederspannung, was zentrale Aspekte der Strommarktregulierung und Netzintegration (EnWG/MsbG) betrifft.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R002019",
+      "org_name": "VKS - Verband der Kali- und Salzindustrie e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002019/90446",
+      "regulatory_project_title": "EU-Emissionshandelssystem (ETS)",
+      "sending_date": "2026-10-15",
+      "upload_date": "2026-12-16",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/b4/71/890055/Stellungnahme-Gutachten-SG2612160105.pdf",
+      "pdf_pages": 3,
+      "sg_number": "SG2612160105",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612160105",
+      "summary": "Ein Zusammenschluss europäischer energieintensiver Industrieverbände <b>fordert</b> die Priorisierung der <b>EU ETS-Reform</b> im Europäischen Rat, um die industrielle Wettbewerbsfähigkeit zu sichern. Die Verbände verlangen, dass die <b>unbedingte freie Zertifikatszuteilung</b> als Schutzinstrument gegen <b>Carbon Leakage</b> erhalten bleibt. Zudem wird die Vermeidung eines strafenden <b>sektorübergreifenden Korrekturfaktors</b> (CSCF) gefordert, da eine drastische Reduktion der freien Zuteilung die Investitionskapazität der Industrie gefährde. Die Unterzeichner mahnen an, dass die Reform die <b>Wettbewerbsfähigkeit</b> stärken und nicht durch zu hohe bürokratische Hürden oder Kosten belasten darf. Abschließend wird eine effektive Ausgestaltung des <b>CBAM</b> gefordert, die auch Lösungen für Exporte umfasst, während die freie Zuteilung schrittweise ausläuft.",
+      "register_description": "Es sollte die freie Zertifikatszuteilung als wirksames Instrument zur Vermeidung von Carbon Leakage unbedingt beibehalten werden, das anstehende Benchmark-Update im ETS I ausgesetzt und der ETS\r\nentsprechend gestreckt werden.",
+      "recipients": [
+        "BKAmt",
+        "BMUKN",
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument adressiert direkt die EU-Emissionshandelssystem-Reform (ETS), welche ein zentrales Element der EU-Klimapolitik und damit der Unterabteilung IIIA ist.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R002019",
+      "org_name": "VKS - Verband der Kali- und Salzindustrie e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002019/90446",
+      "regulatory_project_title": "EU-Emissionshandelssystem (ETS)",
+      "sending_date": "2026-10-05",
+      "upload_date": "2026-12-16",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/32/15/890042/Stellungnahme-Gutachten-SG2612160104.pdf",
+      "pdf_pages": 4,
+      "sg_number": "SG2612160104",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612160104",
+      "summary": "Ein Bündnis aus Wirtschaftsverbänden <b>lehnt die geplante Konditionalisierung</b> der kostenlosen Zertifikatszuteilung im EU-ETS ab. Die Verbände warnen, dass neue <b>Investitionsauflagen</b> die internationale Wettbewerbsfähigkeit der Industrie gefährden und eine Deindustrialisierung beschleunigen könnten. Sie betonen, dass die kostenlose Zuteilung ein notwendiges Instrument zum <b>Carbon-Leakage-Schutz</b> ist und kein frei verfügbares Kapital für Transformationsinvestitionen darstellt. Zudem wird kritisiert, dass die geforderten Dekarbonisierungspläne aufgrund fehlender Infrastruktur, marktreifer Technologien und rechtlicher Klarheit derzeit nicht umsetzbar sind. Die Verbände fordern die Bundesregierung auf, sich gegen die Einführung dieser Bedingungen auszusprechen, um die <b>industrielle Transformation</b> nicht durch zusätzliche finanzielle Belastungen zu behindern.",
+      "register_description": "Es sollte die freie Zertifikatszuteilung als wirksames Instrument zur Vermeidung von Carbon Leakage unbedingt beibehalten werden, das anstehende Benchmark-Update im ETS I ausgesetzt und der ETS\r\nentsprechend gestreckt werden.",
+      "recipients": [
+        "BMUKN"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument betrifft die EU-Energie- und Klimapolitik sowie die Wettbewerbsfähigkeit der Industrie im Rahmen des EU-Emissionshandels (EU-ETS), was direkt in die Zuständigkeit der Unterabteilung IIIA fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R002168",
+      "org_name": "Bundesverband Erneuerbare Energie e.V. (BEE)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002168/90454",
+      "regulatory_project_title": "Novellierung des Kraftwärmekoppelungsgesetzes",
+      "sending_date": "2026-12-09",
+      "upload_date": "2026-12-16",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/f7/57/889974/Stellungnahme-Gutachten-SG2612160095.pdf",
+      "pdf_pages": 12,
+      "sg_number": "SG2612160095",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612160095",
+      "summary": "Der Bundesverband Erneuerbare Energie e.V. <b>begrüßt die Fortführung</b> der KWK-Förderung, <b>kritisiert</b> jedoch das Fehlen verbindlicher Defossilisierungsvorgaben im Referentenentwurf. Der Verband <b>schlägt vor</b>, die Förderung an einen steigenden Mindestanteil erneuerbarer Wärme im Netz zu binden. Zudem wird eine <b>technologieoffene Förderung</b> von Wärmenetzen und Speichern gefordert, die nicht zwingend an KWK-Wärmeanteile geknüpft sein darf. Der Verband <b>fordert die Gleichstellung</b> aller erneuerbaren Energieträger, einschließlich Biomasse und Geothermie, sowie eine <b>Verlängerung des Förderhorizonts</b> bis 2035. Schließlich wird eine <b>Absenkung der Schwelle für Vorabprüfungen</b> der Förderfähigkeit verlangt, um Investitionssicherheit für kleinere Akteure zu gewährleisten.",
+      "register_description": "Das Ziel des Verbandes ist eine Ausrichtung des Kraft-Wärme-Kopplungsgesetz (KWKG) auf Erneuerbare Energien und die Fortführung des Gesetzes bis 2033. ",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument nimmt direkt Stellung zum Referentenentwurf zur Änderung des KWKG, welches ein zentrales Instrument der Energiegesetzgebung und Stromerzeugung darstellt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R002168",
+      "org_name": "Bundesverband Erneuerbare Energie e.V. (BEE)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002168/90454",
+      "regulatory_project_title": "Ausgestaltung der geplanten Grüngas-/Grünheizölquote",
+      "sending_date": "2026-12-08",
+      "upload_date": "2026-12-16",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/09/77/889938/Stellungnahme-Gutachten-SG2612160091.pdf",
+      "pdf_pages": 12,
+      "sg_number": "SG2612160091",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612160091",
+      "summary": "Der Bundesverband Erneuerbare Energie e.V. <b>begrüßt die Grüngasquote</b> als Instrument zur Stärkung der Nachfrage nach erneuerbaren Gasen. Der Verband <b>fordert getrennte Quoten</b> für Grüngas, Grünheizöl und Flüssiggas sowie einen ambitionierten, verlässlichen Quotenpfad ohne nachträgliche Absenkungen. Zudem wird der <b>Ausschluss kohlenstoffarmer fossiler Gase</b> wie blauem Wasserstoff als Erfüllungsoption verlangt. Die Organisation <b>lehnt uneingeschränktes Book-and-Claim</b> ab und plädiert stattdessen für eine Nachweisführung über reale Lieferbeziehungen oder Massenbilanzierung. Eine <b>Mehrfachanrechnung von Wasserstoff</b> soll zeitlich befristet sein und einem verbindlichen Abschmelzpfad folgen. Schließlich wird gefordert, dass ein Opt-in für Industrie und Wärmenetze technologieoffen gestaltet und zwingend mit einer Erhöhung der Gesamtquote verbunden wird.",
+      "register_description": "Die Interessenvertretung zielt auf die Ausgestaltung der vom BMWE in einem Eckpunktepapier vom 14.10.2026 vorgeschlagenen Grüngas-/Grünheizölquote. Angestrebt werden insbesondere ein ambitionierter, nicht nachträglich absenkbarer Quotenpfad mit wirksamer Pönale, getrennte Quoten für Grüngas, Grünheizöl und Flüssiggas, der Ausschluss kohlenstoffarmer fossiler Gase wie blauen Wasserstoffs sowie die Offenlegung der Mengenannahmen. Zudem sollen Banking und Borrowing begrenzt, Doppelförderung ausgeschlossen, die Mehrfachanrechnung auf erneuerbaren Wasserstoff beschränkt und befristet, das Opt-in für Industrie und Wärmenetze technologieoffen gestaltet, Nachweise massenbilanziell geführt und Importe an strenge Nachhaltigkeitskriterien gebunden werden.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument nimmt direkt Stellung zum Eckpunktepapier des BMWE zur Einführung einer Grüngas-/Grünheizölquote, was in den Themenfeldern der Unterabteilung IIIA (Energiepolitik/Erneuerbare Energien) liegt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R002168",
+      "org_name": "Bundesverband Erneuerbare Energie e.V. (BEE)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002168/90454",
+      "regulatory_project_title": "Überarbeitung der RED III-Arbeitshilfe zu Beschleunigungsgebieten für Windenergie an Land",
+      "sending_date": "2026-12-10",
+      "upload_date": "2026-12-16",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/c3/26/889936/Stellungnahme-Gutachten-SG2612160090.pdf",
+      "pdf_pages": 15,
+      "sg_number": "SG2612160090",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612160090",
+      "summary": "Der Bundesverband Erneuerbare Energie e.V. <b>lehnt den Entwurf</b> der Arbeitshilfe zu Beschleunigungsgebieten für Windenergie an Land ab und <b>fordert dessen Rücknahme</b>. Der Verband kritisiert, dass der Entwurf Genehmigungsprozesse auf die Planungsebene verlagert und damit das Ziel der <b>Beschleunigung verfehlt</b>. Es wird gefordert, Windenergiegebiete regelhaft als Beschleunigungsgebiete auszuweisen und den Begriff der sensiblen Gebiete durch <b>quantitative Schwellenwerte</b> präzise zu definieren. Zudem warnt der Verband vor einer <b>pauschalen Anordnung</b> von Minderungsmaßnahmen und fordert, dass diese auf belastbaren Daten basieren müssen. Schließlich wird angeregt, <b>Speicher und Netzanschlüsse</b> von Beginn an in die Planung einzubeziehen, um Doppelprüfungen zu vermeiden.",
+      "register_description": "Die Interessenvertretung zielt auf die Rücknahme und grundlegende Überarbeitung des Entwurfs der RED III-Arbeitshilfe zu Anlage 3 zu § 28 ROG bzw. § 249c BauGB (Beschleunigungsgebiete für Windenergie an Land, Regeln für Minderungsmaßnahmen). Angestrebt werden insbesondere die regelhafte Ausweisung von Windenergiegebieten als Beschleunigungsgebiete, eine enge, quantitative Definition landesweit bedeutender Artvorkommen und die Nutzung vorhandener Daten ohne zusätzliche Kartierungen. Zudem sollen Standardmaßnahmen eng gefasst, anlassbezogene Maßnahmen erst nach dem Screening im Genehmigungsverfahren angeordnet, die Zahlung nach § 6b Abs. 7 WindBG aufgenommen sowie Speicher und Netzanschluss von Beginn an einbezogen werden.",
+      "recipients": [
+        "BMUKN",
+        "BMWE",
+        "BMWSB"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument befasst sich direkt mit der Ausweisung von Beschleunigungsgebieten für Windenergie an Land, was ein zentrales Thema der nationalen Erneuerbare-Energien-Politik und der Umsetzung der RED III darstellt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R002168",
+      "org_name": "Bundesverband Erneuerbare Energie e.V. (BEE)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002168/90454",
+      "regulatory_project_title": "Verzicht auf den Redispatch-Vorbehalt in kapazitätslimitierten Netzgebieten (Netzanschlusspaket)",
+      "sending_date": "2026-10-14",
+      "upload_date": "2026-12-16",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/b2/4d/889890/Stellungnahme-Gutachten-SG2612160086.pdf",
+      "pdf_pages": 29,
+      "sg_number": "SG2612160086",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612160086",
+      "summary": "Der Bundesverband Erneuerbare Energie <b>lehnt den geplanten Redispatch-Vorbehalt</b> für neue Windenergie- und Photovoltaikanlagen in kapazitätslimitierten Netzgebieten ab. Der Verband warnt, dass die 5%-Schwelle zu einer <b>weiträumigen Investitionsblockade</b> führt und die Klimaziele gefährdet. Stattdessen werden <b>planbare Baukostenzuschüsse</b> und Anreize für netzdienliche Speicher als effizientere Alternativen vorgeschlagen. Die Analyse kritisiert die methodische Einjahresbetrachtung des Entwurfs als <b>massive Verharmlosung</b> der realen Engpassrisiken. Gefordert wird ein <b>dreijähriger Betrachtungszeitraum</b> sowie ein wirksamer Vertrauensschutz für bereits fortgeschrittene Projekte. Zudem wird vor einer <b>administrativen Missbrauchsgefahr</b> durch das Fehlen einer verbindlichen materiellen Regulierungsprüfung gewarnt.",
+      "register_description": "Die Interessenvertretung zielt darauf, den im Regierungsentwurf des Netzanschlusspakets vorgesehenen Redispatch-Vorbehalt für neue Windenergie- und Photovoltaikanlagen in kapazitätslimitierten Netzgebieten (§ 14 Abs. 1d EnWG-E, § 8 Abs. 4 EEG-E) nicht einzuführen. Stattdessen sollen planbare Baukostenzuschüsse und Anreize für netzdienliche Speicher genutzt werden. Für den Fall der Einführung werden insbesondere ein mindestens dreijähriger Betrachtungszeitraum für die Abregelungsschwelle, das Herausrechnen der von Übertragungsnetzbetreibern veranlassten Maßnahmen, eine verbindliche materielle Prüfung der Gebietsausweisung durch die Bundesnetzagentur sowie ein wirksamer Vertrauens- und Bestandsschutz für fortgeschrittene Projekte angestrebt.",
+      "recipients": [
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument befasst sich direkt mit dem geplanten Redispatch-Vorbehalt für Erneuerbare-Energien-Anlagen im Netzanschlusspaket, was ein zentrales Thema der Strommarktregulierung und Versorgungssicherheit darstellt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R002168",
+      "org_name": "Bundesverband Erneuerbare Energie e.V. (BEE)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002168/90454",
+      "regulatory_project_title": "Beihilferechtliche Konsultation EEG 2027",
+      "sending_date": "2026-10-16",
+      "upload_date": "2026-12-16",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/27/3d/889888/Stellungnahme-Gutachten-SG2612160085.pdf",
+      "pdf_pages": 45,
+      "sg_number": "SG2612160085",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612160085",
+      "summary": "Der Bundesverband Erneuerbare Energie e.V. <b>begrüßt die stärkere Marktintegration</b>, <b>lehnt jedoch die vollständige Abschaffung der festen Einspeisevergütung</b> für Kleinanlagen ab. Der Verband <b>fordert einen dynamischen Marktwertkorridor</b> bei der Einführung des Refinanzierungsbeitrags, um Investitionsrisiken zu begrenzen. Zudem wird die <b>Anhebung der Bagatellgrenze</b> für die Abschöpfung auf mindestens 200 kW sowie die Beibehaltung der Ausfallvergütung verlangt. Die <b>pauschale 50-Prozent-Begrenzung</b> der Wirkleistungseinspeisung bei Solaranlagen wird kritisiert und sollte durch flexiblere Konzepte ersetzt werden. Abschließend wird eine <b>flexiblere Ausgestaltung der Wechselmöglichkeiten</b> zwischen Differenzvertrag und marktlicher Vermarktung empfohlen.",
+      "register_description": "Die Interessenvertretung zielt auf Anpassungen der beihilferelevanten Regelungen des EEG 2027 im Rahmen der beihilferechtlichen Konsultation zum Regierungsentwurf. Angestrebt werden insbesondere der Erhalt der festen Einspeisevergütung für Kleinanlagen und der Ausfallvergütung, ein Marktwertkorridor und eine höhere Bagatellgrenze beim Refinanzierungsbeitrag sowie flexiblere Wechselmöglichkeiten für PPA. Zudem sollen höhere Ausschreibungsmengen für Windenergie und Biomasse vorgesehen, das Volumen für Dach-PV, das Segment für besondere Solaranlagen und die Biomethanausschreibungen beibehalten, das Referenzertragsmodell nachgebessert, auf die Pachtbegrenzung in der vorgesehenen Form verzichtet und die Vergütung der Wasserkraft angehoben werden.",
+      "recipients": [
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument nimmt direkt Stellung zur beihilferechtlichen Konsultation des EEG 2027, welches ein zentrales Instrument der Energiepolitik und Strommarktregulierung darstellt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R001655",
+      "org_name": "RWE",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001655/88756",
+      "regulatory_project_title": "EU-Emissionshandelssystem (EU-ETS)",
+      "sending_date": "2026-12-10",
+      "upload_date": "2026-12-16",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/ae/2f/890234/Stellungnahme-Gutachten-SG2612160032.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612160032",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612160032",
+      "summary": "Die Unternehmen RWE, Heidelberg Materials und Salzgitter <b>unterstützen</b> die <b>Weiterentwicklung des EU-ETS</b> und fordern, den eingeschlagenen Kurs für langfristige <b>Planungssicherheit</b> beizubehalten. Sie betonen, dass ein verlässliches <b>CO2-Preissignal</b> die unverzichtbare Grundlage für notwendige <b>transformative Investitionen</b> darstellt. Zusätzliche politische Eingriffe in die Preisbildung werden als Gefährdung der Marktstabilität abgelehnt. Die Unterzeichner begrüßen eine zeitliche Flexibilisierung bei der Umstellung von Industrieanlagen, mahnen jedoch gleichzeitig einen wirksamen <b>Carbon-Leakage-Schutz</b> an. Zur Stärkung der Wettbewerbsfähigkeit wird gefordert, Einnahmen aus dem Emissionshandel gezielt in die <b>industrielle Dekarbonisierung</b> zu reinvestieren. Zudem wird auf die Notwendigkeit wettbewerbsfähiger Energiepreise und den Ausbau der CO2-Infrastruktur verwiesen.",
+      "register_description": "Die Europäische Kommission hat angekündigt, im dritten Quartal 2026 einen Vorschlag zur Anpassung des EU-Emissionshandelssystems (EU ETS) vorzulegen. Ziel ist die Weiterentwicklung und Optimierung des Systems, wobei das EU ETS als zentrales Instrument für den Klimaschutz in Europa beibehalten werden soll. ",
+      "recipients": [
+        "BKAmt",
+        "BMUKN"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument adressiert die Weiterentwicklung des EU-ETS, welches als zentrales Instrument der EU-Klimapolitik und damit als Kernbereich der Unterabteilung IIIA (EU-Klimapolitik/Fit for 55) eingestuft ist.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R000888",
+      "org_name": "BDEW Bundesverband der Energie- und Wasserwirtschaft e.V. ",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000888/90300",
+      "regulatory_project_title": "Änderungsvorschläge zur Novelle des Messstellenbetriebsgesetzes 2026",
+      "sending_date": "2026-12-11",
+      "upload_date": "2026-12-16",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/3d/0a/889340/Stellungnahme-Gutachten-SG2612160014.pdf",
+      "pdf_pages": 18,
+      "sg_number": "SG2612160014",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612160014",
+      "summary": "Der BDEW <b>fordert</b> eine <b>Vereinfachung des Regelwerks</b> zur Beschleunigung des Rollouts intelligenter Messsysteme (iMS) und eine <b>Trennung von Mess- und Steuerungsquoten</b>. Der Verband warnt davor, dass <b>Smart Meter Light</b> den Rollout nur in eng begrenzten Bereichen unterstützen können und die Sicherheit nicht gefährden dürfen. Zur Effizienzsteigerung wird eine <b>Standardisierung von Messkonzepten</b> sowie eine <b>Anpassung des Eichrechts</b> durch längere Konformitätsdauern empfohlen. Zudem kritisiert der BDEW die hohen Anforderungen an die Messwertqualität und fordert flankierende Maßnahmen zur Sicherstellung stabiler Zeitreihen. Abschließend wird eine <b>Reduzierung der Wechselprozesse</b> für Messstellenbetreiber angeregt, um Ressourcen für den weiteren Ausbau zu bündeln.",
+      "register_description": "Der BDEW fordert eine praxistaugliche und wirtschaftliche Weiterentwicklung des Messstellenbetriebsgesetzes. Er setzt sich für getrennte Quoten für den Rollout intelligenter Messsysteme und die Steuerung von Anlagen, realistische Zwischenziele und die vollständige Anrechnung aller ausgestatteten Messstellen ein. Preisobergrenzen, Abrechnung, Wechselprozesse und Eichrecht sollen vereinfacht werden. Zudem fordert er klare Regelungen zur Steuerung am Netzanschluss und in der Mittelspannung sowie sachgerechte Einbaupflichten und Leistungsschwellen. Smart Meter Light sollen nur unter bestimmten Voraussetzungen und in einem begrenzten Anwendungsbereich ermöglicht werden. Ihr Einsatz darf den Rollout intelligenter Messsysteme nicht beeinträchtigen.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OTHER",
+          "label": "Energie (sonstige)"
+        },
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument befasst sich direkt mit der Novellierung des Messstellenbetriebsgesetzes und der Beschleunigung des Rollouts intelligenter Messsysteme, was unter die Themenfelder Energienetze und Energie (allgemein) der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
       "gemini_status": "processed"
     },
@@ -520,6 +996,206 @@
       ],
       "priority": 2,
       "gemini_relevanz": "Das Dokument befasst sich ausschließlich mit zivilprozessualen Fragen der internationalen Zuständigkeit und Anerkennung von Entscheidungen im Rahmen der Brüssel Ia-Verordnung. Es besteht kein inhaltlicher Bezug zu den energiepolitischen Themenfeldern der Unterabteilung IIIA des BMWK.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R002657",
+      "org_name": "Bundesverband des Deutschen Lebensmittelhandels e.V. (BVLH)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002657/90466",
+      "regulatory_project_title": "Begrenzung der Zuckersteuer",
+      "sending_date": "2026-10-08",
+      "upload_date": "2026-12-16",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/a1/8a/890243/Stellungnahme-Gutachten-SG2612160124.pdf",
+      "pdf_pages": 3,
+      "sg_number": "SG2612160124",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612160124",
+      "summary": "Der Bundesverband des Deutschen Lebensmittelhandels e.V. <b>fordert</b> eine praxisnahe Ausgestaltung der geplanten Zuckersteuer, die sich strikt an den Empfehlungen der Finanzkommission Gesundheit orientiert. Der Verband <b>warnt vor einer zu kurzen Übergangsfrist</b> von weniger als 18 Monaten, da diese für notwendige Produktreformulierungsprozesse nicht ausreicht. Zudem wird eine <b>klare Abgrenzung des Geltungsbereichs</b> auf zuckergesüßte Softdrinks sowie die <b>Erhebung auf Herstellerebene</b> verlangt. Der Verband lehnt eine Ausweitung auf eine dreistufige Staffelung des Steuertarifs ab, um die Wettbewerbsfähigkeit nicht zu schwächen. Zur Stärkung der Akzeptanz wird eine <b>Zweckbindung der Steuereinnahmen</b> für gesundheitspräventive Maßnahmen gefordert. Abschließend betont der Verband, dass Süßstoffe als Mittel zur Zuckerreduktion von der Besteuerung ausgenommen werden sollten.",
+      "register_description": "Unter Federführung des Bundesfinanzministeriums erarbeitet die Bundesregierung die Ausgestaltung einer Zuckersteuer, dessen Einführung mit dem GKV-Stabilisierungsgesetz beschlossen wurde. Die Steuer muss praxistauglich ausgestaltet werden und darf nicht über die Empfehlungen der Finanzkommission Gesundheit von März 2026 hinausgehen. Eine Übergangsfrist von mind. 18 Monaten ist essenziell. ",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_OTHER",
+          "label": "Sonstige Interessenbereiche"
+        }
+      ],
+      "priority": 3,
+      "gemini_relevanz": "Das Dokument befasst sich mit der steuerlichen Belastung von zuckergesüßten Getränken (Gesundheitspolitik/Finanzpolitik). Es besteht kein inhaltlicher Bezug zu den Themenfeldern der Unterabteilung IIIA (Energiepolitik, Strommarkt, Klimaschutz im Energiesektor).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R005304",
+      "org_name": "WECF e.V",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R005304/90448",
+      "regulatory_project_title": "Ambitionierte Umsetzung des EDC-Aktionsplans (Fünf-Punkte-Plan der Bundesregierung zum Schutz vor hormonell schädigenden Stoffen)",
+      "sending_date": "2026-11-12",
+      "upload_date": "2026-12-16",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/54/62/890122/Stellungnahme-Gutachten-SG2612160111.pdf",
+      "pdf_pages": 4,
+      "sg_number": "SG2612160111",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612160111",
+      "summary": "Ein Bündnis aus Umwelt- und Verbraucherschutzorganisationen <b>fordert</b> die Bundesregierung auf, sich für eine <b>beschleunigte Umsetzung</b> der REACH-Beschränkungs-Roadmap für hormonell schädliche Chemikalien (EDCs) einzusetzen. Die Organisationen verlangen die <b>Beauftragung der ECHA</b> mit der Ausarbeitung von Beschränkungsdossiers für Bisphenole, Ortho-Phthalate und ein breiteres Spektrum an Flammschutzmitteln. Zudem wird die Bereitstellung <b>ausreichender Ressourcen</b> für die ECHA angemahnt, um die seit Jahren angekündigten Regulierungen zügig voranzubringen. Die Forderungen zielen darauf ab, Mensch und Umwelt besser vor <b>endokrinen Disruptoren</b> zu schützen und langfristige gesundheitliche Folgekosten zu senken. Die Unterzeichner betonen, dass eine konsequente Umsetzung der politischen Verpflichtungen für den <b>Schutz der Gesundheit</b> unerlässlich ist.",
+      "register_description": "Ambitionierte Umsetzung des EDC-Aktionsplans für den Schutz von Umwelt und Gesundheit durch 1) Strengere Regulierung in Deutschland und Europa, 2) Aufklärung und Information, 3) Forschung und Innovation, 4) Transparenz für Verbraucher*innen. ",
+      "recipients": [
+        "AA",
+        "BMJV",
+        "BMBFSFJ",
+        "BMG",
+        "BMUKN",
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument befasst sich mit Chemikalienregulierung (REACH) und dem Schutz vor endokrinen Disruptoren. Dies fällt unter Umwelt- und Gesundheitspolitik und weist keinen inhaltlichen Bezug zu den energiepolitischen Themenfeldern der Unterabteilung IIIA (BMWE) auf.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R001458",
+      "org_name": "Bundesverband deutscher Banken e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001458/90444",
+      "regulatory_project_title": "Vorschläge zur Ausgestaltung des digitalen Euro (VO-E EU-Kommission zum digitalen Euro)",
+      "sending_date": "2026-12-08",
+      "upload_date": "2026-12-16",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/dd/63/890069/Stellungnahme-Gutachten-SG2612160106.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612160106",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612160106",
+      "summary": "Der Bundesverband deutscher Banken <b>kritisiert</b> die im Trilog diskutierte verpflichtende <b>Entgeltfreiheit für Kleinbetragszahlungen</b> beim digitalen Euro als wettbewerbsverzerrend. Der Verband <b>fordert</b> eine wirtschaftlich tragfähige Vergütungsstruktur, um bestehende nationale und europäische Zahlverfahren nicht zu schwächen. Hinsichtlich des <b>Open Funding</b> wird eine freiwillige Option auf Basis vertraglicher Vereinbarungen zwischen Marktteilnehmern präferiert. Vor einem <b>Systemwechsel</b> durch dauerhafte Haltelimits für Unternehmen wird aufgrund unvorhersehbarer Auswirkungen auf die Finanzstabilität <b>gewarnt</b>. Zudem wird betont, dass die Benennung als <b>Designated PSP</b> auf freiwilliger Basis und mit kostendeckender Vergütung erfolgen muss.",
+      "register_description": "Konstruktive Begleitung zur Einführung eines digitalen Euros durch Einbringung folgender Kernvorschläge zum Zielbild des digitalen Euros: 1) Der digitale Euro sollte als Pendant zum Bargeld ausgestaltet sein; 2) Die EZB sollte den digitalen Euro als reines Zahlungsmittel emittieren, nicht als Zahlverfahren; 3) Der digitale Euro darf nicht der Wertaufbewahrung dienen; 4) Digitaler Euro ist nur mit einem Haltelimit sicher und wirtschaftlich; 5) Annahmeverpflichtung darf bestehende Zahlverfahren nicht benachteiligen; 6) Preise müssen sich im Markt bilden; 7) Der Privatsektor muss angemessen beteiligt werden; 8) Frontend-Dienste müssen der Wahlfreiheit unterliegen; 9) Akzeptanz beim Kunden muss durch Marktanalyse getestet werden. 10) Zeitnahe Einführung einer Wholesale-Settlement-Lösung ",
+      "recipients": [
+        "BMF"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument befasst sich ausschließlich mit finanzmarktpolitischen Aspekten des digitalen Euro und weist keinen inhaltlichen Bezug zu den Themenfeldern der Unterabteilung IIIA (Energiepolitik) auf.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R001458",
+      "org_name": "Bundesverband deutscher Banken e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001458/90444",
+      "regulatory_project_title": "Vorschläge zur Ausgestaltung des digitalen Euro (VO-E EU-Kommission zum digitalen Euro)",
+      "sending_date": "2026-11-19",
+      "upload_date": "2026-12-16",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/75/60/889997/Stellungnahme-Gutachten-SG2612160096.pdf",
+      "pdf_pages": 5,
+      "sg_number": "SG2612160096",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612160096",
+      "summary": "Die Deutsche Kreditwirtschaft <b>begrüßt die stufenweise Einführung</b> des digitalen Euro, fordert jedoch eine klare <b>Planungssicherheit und Flexibilität</b> bei der Umsetzung. Sie empfiehlt, den <b>Vergleichsmaßstab für Entgelte</b> präzise auf internationale Consumer-Debitkartensysteme zu begrenzen, um Rechtssicherheit zu gewährleisten. Zudem warnt die Organisation vor einer Überlastung der IT-Infrastruktur und <b>fordert eine sequenzielle Aktivierung</b> von Funktionalitäten basierend auf operativer Reife. Eine <b>No-Worse-Off-Klausel</b> sollte, falls politisch unvermeidbar, eng begrenzt und in die bestehende Cap-Systematik integriert werden. Die <b>Offline-Funktionalität</b> sollte erst nach Abschluss des Rulebooks und technischer Entwicklung implementiert werden. Abschließend betont die Organisation, dass eine <b>MVP-Einführung</b> mit einfachen Einzelkonten die operativen Risiken minimiert.",
+      "register_description": "Konstruktive Begleitung zur Einführung eines digitalen Euros durch Einbringung folgender Kernvorschläge zum Zielbild des digitalen Euros: 1) Der digitale Euro sollte als Pendant zum Bargeld ausgestaltet sein; 2) Die EZB sollte den digitalen Euro als reines Zahlungsmittel emittieren, nicht als Zahlverfahren; 3) Der digitale Euro darf nicht der Wertaufbewahrung dienen; 4) Digitaler Euro ist nur mit einem Haltelimit sicher und wirtschaftlich; 5) Annahmeverpflichtung darf bestehende Zahlverfahren nicht benachteiligen; 6) Preise müssen sich im Markt bilden; 7) Der Privatsektor muss angemessen beteiligt werden; 8) Frontend-Dienste müssen der Wahlfreiheit unterliegen; 9) Akzeptanz beim Kunden muss durch Marktanalyse getestet werden. 10) Zeitnahe Einführung einer Wholesale-Settlement-Lösung ",
+      "recipients": [
+        "BMF"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument befasst sich ausschließlich mit der technischen und regulatorischen Ausgestaltung des digitalen Euro (Finanzmarktregulierung/Zahlungsverkehr). Es besteht kein inhaltlicher Bezug zu den Themenfeldern der Unterabteilung IIIA (Energiepolitik, Strommarkt, Klimaschutz).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R000496",
+      "org_name": "Industrieverband Körperpflege- und Waschmittel e. V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000496/90434",
+      "regulatory_project_title": "Detergenzien- und Tensidverordnung",
+      "sending_date": "2026-12-04",
+      "upload_date": "2026-12-16",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/84/8f/889929/Stellungnahme-Gutachten-SG2612160088.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612160088",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612160088",
+      "summary": "Der Industrieverband Körperpflege- und Waschmittel e. V. <b>kritisiert die hohen Kosten</b> für den geplanten digitalen Produktpass (DPP) gemäß der Detergenzien- und Tensidverordnung. Eine vom Verband in Auftrag gegebene Studie beziffert die <b>Gesamtkosten</b> für Unternehmen über fünf Jahre auf bis zu 19,7 Millionen Euro. Der Verband warnt, dass insbesondere <b>mittelständische Unternehmen</b> überproportional belastet werden, da diese einen höheren Anteil ihres Umsatzes für die Umsetzung aufwenden müssen. Die bisherige Annahme der Europäischen Kommission, der DPP verursache kaum Kosten, wird als <b>falsch zurückgewiesen</b>. Der Verband fordert daher dringend <b>Vereinfachungen</b> bei der Ausgestaltung des Produktpasses. Zudem wird auf die Notwendigkeit hingewiesen, bei Rezepturänderungen die Vernichtung von Verpackungsmaterial zu vermeiden.",
+      "register_description": "Die Verordnung sieht einen digitalen Produktpass für Detergenzien und Tenside vor, ohne dass Kosten und Nutzen abgeschätzt worden wären. Der digitale Produktpass soll über einen „Datenträger“ (z. B. QR-Code), der auf die Verpackung aufgedruckt werden muss, allgemein zugänglich sein. Damit nicht bei geringfügigen Rezepturänderungen (z. B. bei Lieferengpässen von Rohstoffen) unbenutztes Verpackungsmaterial vernichtet werden muss, strebt der IKW einen ausgewogenen Ansatz für den Produktpass an.",
+      "recipients": [
+        "BMUKN"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument betrifft die Detergenzien- und Tensidverordnung und die damit verbundenen Kosten für einen digitalen Produktpass. Dies fällt nicht in die Zuständigkeit der Unterabteilung IIIA (Energiepolitik), da kein direkter Bezug zu den genannten Themenfeldern wie Strommarkt, Erneuerbare Energien oder Versorgungssicherheit besteht.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R004061",
+      "org_name": "HDF KINO e.V. (Hauptverband deutscher Filmtheater)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R004061/90383",
+      "regulatory_project_title": "Minijobs erhalten, zusätzliche Belastungen geringfügiger Beschäftigung verhindern",
+      "sending_date": "2026-12-03",
+      "upload_date": "2026-12-16",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/3c/25/889813/Stellungnahme-Gutachten-SG2612160071.pdf",
+      "pdf_pages": 5,
+      "sg_number": "SG2612160071",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612160071",
+      "summary": "Der HDF Kino e.V. <b>kritisiert</b> die geplanten <b>sozialversicherungsrechtlichen und steuerlichen Mehrbelastungen</b> für Minijobs. Die Allianz warnt, dass die kumulierten Arbeitgeberabgaben bis 2028 von derzeit rund 31 Prozent auf knapp 43 Prozent steigen könnten. Zudem wird die geplante <b>Aufhebung der Rentenversicherungspflicht-Befreiung</b> sowie das <b>Einfrieren der Verdienstgrenze</b> bei 633 Euro abgelehnt. Die Organisation bezweifelt die Annahme, dass Minijobber in Vollzeitkräfte überführt werden können, und verweist auf die Pufferfunktion der Beschäftigungsform. Es wird bemängelt, dass der Referentenentwurf mögliche <b>negative Verhaltensänderungen</b> bei Betrieben und Beschäftigten bei der Kostenkalkulation ausblendet. Die Allianz fordert eine wirtschaftlich tragfähige Ausgestaltung, um die Flexibilität geringfügiger Beschäftigungsverhältnisse zu erhalten.",
+      "register_description": "Der HDF beteiligt sich an der Kampagne „Minijobs erhalten“ und setzt sich für den Erhalt geringfügiger Beschäftigung als flexible Beschäftigungsform ein. Ziel ist es, zusätzliche steuerliche und sozialversicherungsrechtliche Belastungen für Minijobs zu verhindern. Dies betrifft insbesondere die geplante Erhöhung der Krankenversicherungspauschale und der Pauschsteuer, die Einführung eines Arbeitgeberbeitrags zur Pflegeversicherung sowie die vorgesehenen Änderungen bei der Rentenversicherungspflicht und der Verdienstgrenze. Der HDF setzt sich für den Erhalt der Wahlfreiheit bei der Rentenversicherung, eine wirtschaftlich tragfähige Ausgestaltung der Minijobs und eine Gesamtbetrachtung der Auswirkungen auf Beschäftigte und Arbeitgeber ein.",
+      "recipients": [
+        "BMF",
+        "BMAS",
+        "BMG",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_OTHER",
+          "label": "Sonstige Interessenbereiche"
+        }
+      ],
+      "priority": 3,
+      "gemini_relevanz": "Das Dokument befasst sich ausschließlich mit sozialversicherungsrechtlichen und steuerlichen Aspekten von Minijobs. Diese Themen liegen außerhalb der Zuständigkeit der Unterabteilung IIIA des BMWK, die sich auf Energiepolitik, Strommarktregulierung und Klimaschutz konzentriert.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R004061",
+      "org_name": "HDF KINO e.V. (Hauptverband deutscher Filmtheater)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R004061/90383",
+      "regulatory_project_title": "Minijobs erhalten, zusätzliche Belastungen geringfügiger Beschäftigung verhindern",
+      "sending_date": "2026-12-03",
+      "upload_date": "2026-12-16",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/93/56/889811/Stellungnahme-Gutachten-SG2612160070.pdf",
+      "pdf_pages": 5,
+      "sg_number": "SG2612160070",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612160070",
+      "summary": "Der HDF KINO e.V. <b>warnt vor einer faktischen Abschaffung</b> der geringfügigen Beschäftigung durch die <b>Kumulation geplanter Abgabenerhöhungen</b>. Die Allianz aus 102 Verbänden kritisiert, dass die Auswirkungen der steigenden Krankenversicherungs-, Pflege- und Rentenbeiträge sowie der Pauschsteuer nicht in ihrer Gesamtheit geprüft wurden. Die Organisation betont, dass Minijobs für 95 Prozent der Beschäftigten einen notwendigen Hinzuverdienst darstellen und für Betriebe in Spitzen- und Randzeiten unverzichtbar sind. Sie <b>fordert den Verzicht auf zusätzliche Belastungen</b> für bereits abgesicherte Personen sowie eine <b>dynamische Anpassung der Verdienstgrenze</b> an den Mindestlohn. Zudem wird kritisiert, dass die geplante Rentenversicherungspflicht den Arbeitskräftemangel verschärft, ohne die Altersvorsorge signifikant zu verbessern. Die Verbände appellieren an die Politik, die <b>wirtschaftliche Tragfähigkeit</b> der Minijobs durch eine ganzheitliche Betrachtung der Lohnnebenkosten zu sichern.",
+      "register_description": "Der HDF beteiligt sich an der Kampagne „Minijobs erhalten“ und setzt sich für den Erhalt geringfügiger Beschäftigung als flexible Beschäftigungsform ein. Ziel ist es, zusätzliche steuerliche und sozialversicherungsrechtliche Belastungen für Minijobs zu verhindern. Dies betrifft insbesondere die geplante Erhöhung der Krankenversicherungspauschale und der Pauschsteuer, die Einführung eines Arbeitgeberbeitrags zur Pflegeversicherung sowie die vorgesehenen Änderungen bei der Rentenversicherungspflicht und der Verdienstgrenze. Der HDF setzt sich für den Erhalt der Wahlfreiheit bei der Rentenversicherung, eine wirtschaftlich tragfähige Ausgestaltung der Minijobs und eine Gesamtbetrachtung der Auswirkungen auf Beschäftigte und Arbeitgeber ein.",
+      "recipients": [
+        "BMF",
+        "BMAS",
+        "BMG",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_OTHER",
+          "label": "Sonstige Interessenbereiche"
+        }
+      ],
+      "priority": 3,
+      "gemini_relevanz": "Das Dokument befasst sich ausschließlich mit arbeits- und sozialversicherungsrechtlichen Rahmenbedingungen für Minijobs. Es besteht kein inhaltlicher Bezug zu den energiepolitischen Themenfeldern der Unterabteilung IIIA (z.B. Strommarkt, Erneuerbare Energien, Klimaschutz).",
       "summary_quelle": "pdf_text",
       "gemini_status": "filtered"
     },
@@ -1991,6 +2667,43 @@
       "gemini_status": "cached"
     },
     {
+      "register_number": "R000888",
+      "org_name": "BDEW Bundesverband der Energie- und Wasserwirtschaft e.V. ",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000888/90300",
+      "regulatory_project_title": "Änderungsvorschläge zur EU-Regulierung sauberer Unternehmensflotten",
+      "sending_date": "2026-12-14",
+      "upload_date": "2026-12-15",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/da/1e/889342/Stellungnahme-Gutachten-SG2612150036.pdf",
+      "pdf_pages": 5,
+      "sg_number": "SG2612150036",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612150036",
+      "summary": "Der BDEW <b>begrüßt</b> den EU-Gesetzesvorschlag für saubere Unternehmensflotten als wichtigen Bestandteil des Automotive Package, <b>warnt</b> jedoch vor einer Überlastung der Automobilindustrie. Der Verband <b>fordert</b> die Beibehaltung verbindlicher nationaler Ziele für Mitgliedstaaten, um die Dynamik auf der Angebotsseite der Elektromobilität zu sichern. Zudem soll die Zielvorgabe <b>ausschließlich auf emissionsfreie Fahrzeuge</b> ausgerichtet werden, während hybride Antriebskonzepte bei der Anrechnung entfallen sollten. Der BDEW <b>schlägt vor</b>, Subventionen für fossile Antriebe bis 2035 schrittweise abzubauen und die Fahrzeugförderung ab 2028 konsequent auf emissionsfreie Modelle zu fokussieren. Staatliche und kommunale Flotten sollen dabei eine <b>Vorbildfunktion</b> bei der Elektrifizierung einnehmen. Abschließend wird die <b>Stärkung der Infrastrukturförderung</b> (AFIF) gefordert, um den Ausbau öffentlicher Ladepunkte für Pkw und Nutzfahrzeuge zu beschleunigen.",
+      "register_description": "Der BDEW setzt sich für verbindliche nationale Ziele für saubere Unternehmensflotten ein, die ausschließlich auf emissionsfreie Fahrzeuge ausgerichtet sind. Unternehmen sollen selbst entscheiden können, wann und wie sie ihre Flotten elektrifizieren. Staatliche und kommunale Flotten sollen bei der Elektrifizierung vorangehen. Der BDEW fordert außerdem, Subventionen für fossile Antriebe bis 2035 abzubauen, die Fahrzeugförderung ab 2028 dauerhaft auf emissionsfreie Fahrzeuge auszurichten und die europäische Infrastrukturförderung AFIF zu stärken.",
+      "recipients": [
+        "BKAmt",
+        "BMUKN",
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        },
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument betrifft die Sektorkopplung zwischen Energie- und Verkehrssektor sowie die Dekarbonisierung durch Elektrifizierung, was für die Energiepolitik und die Transformation des Stromsystems relevant ist.",
+      "summary_quelle": "pdf_scan",
+      "gemini_status": "processed"
+    },
+    {
       "register_number": "R001459",
       "org_name": "Die Deutsche Kreditwirtschaft",
       "org_url": "https://www.lobbyregister.bundestag.de/suche/R001459/90362",
@@ -3384,7 +4097,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument enthält detaillierte operative und regulatorische Anforderungen der Amprion GmbH zur Ausgestaltung des Kapazitätsmarktes (StromVKG) und der Präqualifizierung, was direkt in den Zuständigkeitsbereich der Unterabteilung IIIA (Strommarktdesign & -regulierung) fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001459",
@@ -126012,6 +126725,6 @@
       "abweichung_thema": "Gesetzliche Regelung der Berufsbezeichnungen Gutachter und…"
     }
   ],
-  "gemini_filtered_out": 1457,
+  "gemini_filtered_out": 1464,
   "gemini_legacy_open": 0
 }
