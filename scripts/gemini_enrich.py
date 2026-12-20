@@ -1,7 +1,7 @@
 """
 gemini_enrich.py
 ================
-Reichert die Lobbyregister-Daten mit Gemini 3.1 Flash Lite an.
+Reichert die Lobbyregister-Daten mit Gemini 3.5 Flash Lite an.
 Grundlage der Zusammenfassung (gespeichert als "quelle"):
   pdf_text  – PDF-Volltext (Textebene der PDF)
   pdf_scan  – Bild-Scan ohne Textebene: die PDF wird als Datei an Gemini geschickt
@@ -51,11 +51,11 @@ BERLIN_TZ = ZoneInfo("Europe/Berlin")
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "")
 GEMINI_URL = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent"
 
-REQUEST_DELAY = 6.0          # >= 6s -> hoechstens 10 RPM (Free Tier gemini-3.1-flash-lite: 10-15 RPM)
+REQUEST_DELAY = 6.0          # >= 6s -> hoechstens 10 RPM (Free Tier gemini-3.5-flash-lite: 10-15 RPM)
 MAX_RETRIES = 3
 RETRY_DELAY = 10
 
-# Budget: max. API-Calls pro Lauf (Free Tier gemini-3.1-flash-lite: 500 RPD, mit Puffer)
+# Budget: max. API-Calls pro Lauf (Free Tier gemini-3.5-flash-lite: 500 RPD, mit Puffer)
 MAX_AI_PER_RUN = 450
 
 # PDF-Volltext-Extraktion

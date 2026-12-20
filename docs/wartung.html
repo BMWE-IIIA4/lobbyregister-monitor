@@ -48,7 +48,7 @@ code{background:#f1f5f9;border:1px solid #e2e8f0;padding:1px 5px;font-family:mon
 <ul>
   <li>Alle Eintr&auml;ge werden in <strong>einem gestreamten Durchgang</strong> &uuml;ber die &ouml;ffentliche Suchschnittstelle (<code>sucheDetailJson</code>) geladen – Organisationen samt Stellungnahmen kommen inline</li>
   <li>Deduplizierung auf <strong>Stellungnahme-Ebene</strong> (SG-Nummer): bestehende Eintr&auml;ge bleiben stabil, nur neue Stellungnahmen werden erg&auml;nzt – auch von bereits bekannten Organisationen</li>
-  <li>KI-Pr&uuml;fung (Gemini 3.1 Flash Lite) mit lokalem Cache – bereits gepr&uuml;fte Eintr&auml;ge werden nicht erneut verarbeitet. Grundlage der Zusammenfassung ist der <strong>PDF-Volltext</strong> der Stellungnahme; Bild-Scans ohne Textebene schickt das Skript als Datei an Gemini (bis 30 Seiten / 12 MB). Ist das Dokument nicht auswertbar, entsteht nur eine kurze, als &bdquo;Registerangabe&ldquo; gekennzeichnete Wiedergabe der Beschreibung des Regelungsvorhabens</li>
+  <li>KI-Pr&uuml;fung (Gemini 3.5 Flash Lite) mit lokalem Cache – bereits gepr&uuml;fte Eintr&auml;ge werden nicht erneut verarbeitet. Grundlage der Zusammenfassung ist der <strong>PDF-Volltext</strong> der Stellungnahme; Bild-Scans ohne Textebene schickt das Skript als Datei an Gemini (bis 30 Seiten / 12 MB). Ist das Dokument nicht auswertbar, entsteht nur eine kurze, als &bdquo;Registerangabe&ldquo; gekennzeichnete Wiedergabe der Beschreibung des Regelungsvorhabens</li>
   <li><strong>Abweichungspr&uuml;fung:</strong> Behandelt das Dokument erkennbar ein anderes Gesetz/Thema als das angegebene Regelungsvorhaben, erscheint auf Webseite und in der Wochenmail ein &#9888;-Hinweis (Eintrag wird nicht aussortiert). Ausl&ouml;ser: (a) Gemini stuft den Bezug als <code>nur_erwaehnt</code> oder <code>anderes_thema</code> ein, oder (b) das Vorhaben nennt Gesetzesk&uuml;rzel (z.&nbsp;B. StromVKG) und das von Gemini aus Betreff/&Uuml;berschrift extrahierte <code>hauptgesetz</code> (z.&nbsp;B. KVBG) geh&ouml;rt nicht dazu. Nennt das Vorhaben kein Gesetz, entf&auml;llt (b). Grenzf&auml;lle sind m&ouml;glich; die Einstufung ist ein Hinweis, keine Feststellung.</li>
   <li>Budgetlimit: max. 450 KI-Calls pro Durchlauf (Einzelverarbeitung, 1 Call = 1 Stellungnahme)</li>
   <li>&Uuml;bersichtsseite auf GitHub Pages, sortiert nach Upload-Datum (aus der SG-Nummer abgeleitet); innerhalb eines Tages alphabetisch nach Regelungsvorhaben</li>
@@ -108,9 +108,9 @@ code{background:#f1f5f9;border:1px solid #e2e8f0;padding:1px 5px;font-family:mon
 <ul>
   <li>Verwaltung: <a href="https://aistudio.google.com/apikey">aistudio.google.com/apikey</a></li>
   <li>Account: <strong>lobbyregister.bot@gmail.com</strong></li>
-  <li>Modell: <code>gemini-3.1-flash-lite</code></li>
+  <li>Modell: <code>gemini-3.5-flash-lite</code></li>
   <li>Limits Free Tier: 10-15 Requests/Minute, 500 Requests/Tag</li>
-  <li><em>Hinweis: <code>gemini-2.5-pro</code> ist auf diesem Free-Tier-Account gesperrt (Kontingent = 0, per Test in der Google-AI-Studio-Ratenlimit-&Uuml;bersicht bei ai.dev/rate-limit verifiziert, Stand Juli 2026). Andere Modelle der 3.x/2.5-Generation (Flash, nicht Lite) haben dort nur 20 Requests/Tag Kontingent – <code>gemini-3.1-flash-lite</code> bleibt daher trotz geringerer Qualit&auml;t die praktikabelste Wahl.</em></li>
+  <li><em>Hinweis: <code>gemini-2.5-pro</code> ist auf diesem Free-Tier-Account gesperrt (Kontingent = 0, per Test in der Google-AI-Studio-Ratenlimit-&Uuml;bersicht bei ai.dev/rate-limit verifiziert, Stand Juli 2026). Andere Modelle der 3.x/2.5-Generation (Flash, nicht Lite) haben dort nur 20 Requests/Tag Kontingent – <code>gemini-3.5-flash-lite</code> bleibt daher trotz geringerer Qualit&auml;t die praktikabelste Wahl.</em></li>
 </ul>
 
 <h2>3. Dateien im Repository</h2>
