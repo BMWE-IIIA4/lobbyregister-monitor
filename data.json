@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T07:01:54.204219+01:00",
-  "newly_added": 119,
+  "generated_at": "2026-12-20T07:01:02.824561+01:00",
+  "newly_added": 0,
   "statements": [
     {
       "register_number": "R000337",
@@ -30,7 +30,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument betrifft die EU-Energie- und Klimapolitik sowie die Wettbewerbsfähigkeit im EU-Binnenmarkt, da es sich mit der Finanzierung des EU-Haushalts durch Kunststoffabgaben und deren Auswirkungen auf nationale Steuern und den Binnenmarkt befasst.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001667",
@@ -61,7 +61,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument behandelt die Dekarbonisierung des Schwerlastverkehrs und die CO2-Flottengrenzwerte, welche für die Klimaschutzziele im Verkehrssektor und die Sektorkopplung relevant sind.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002309",
@@ -98,7 +98,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument befasst sich mit der Umsetzung und möglichen Revision der AFIR, welche für den Ausbau der Ladeinfrastruktur und die Sektorkopplung (E-Mobilität) von hoher Relevanz für die Energiepolitik ist.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000896",
@@ -135,7 +135,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument befasst sich mit der Ausgestaltung europäischer Vergaberegelungen für soziale Dienstleistungen, was die Zuständigkeit der Unterabteilung IIIA im Bereich EU-Energiepolitik/Gesetzgebung und die damit verbundenen beihilferechtlichen sowie wettbewerbsrechtlichen Rahmenbedingungen berührt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R003948",
@@ -176,7 +176,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument nimmt detailliert Stellung zum Referentenentwurf des Gebäudemodernisierungsgesetzes (GModG), welches für die Unterabteilung IIIA (BMWE) aufgrund der Schnittstellen zur Sektorkopplung, Energieeffizienz und Strommarktintegration von hoher Relevanz ist.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R003369",
@@ -203,7 +203,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument befasst sich mit der regulatorischen Einordnung von Elektrofahrrädern (EPAC) im Kontext der EU-Verordnung (EU) Nr. 168/2013, was direkt die EU-Energiepolitik und Gesetzgebung sowie die Sektorkopplung (E-Mobilität) berührt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R006589",
@@ -231,7 +231,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument nimmt direkt Stellung zum StromVKG, welches unter die Themenfelder 'Stromerzeugung & Kraftwerke' sowie 'Strommarktdesign & -regulierung' der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002297",
@@ -268,7 +268,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt die regulatorischen Rahmenbedingungen für den Ausbau und die Modernisierung von Stromverteilnetzen, was ein zentrales Themenfeld der Unterabteilung IIIA (Stromnetzregulierung/Energiewirtschaftsrecht) darstellt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R005690",
@@ -299,7 +299,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert die Entwicklung und Finanzierung von Fusionskraftwerken, was unter die Themenfelder 'Stromerzeugung & Kraftwerke' sowie 'Klimaschutz & Energiewende' der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002297",
@@ -335,7 +335,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt die Beschleunigung und Modernisierung der Stromverteilnetze, was ein zentrales Thema der Unterabteilung IIIA (Stromnetz/Regulierung) darstellt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000283",
@@ -362,7 +362,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument befasst sich mit der Einführung einer neuen Steuer auf Kunststoffverpackungen, was unter 'Reform klimarelevanter Steuern/Abgaben/Umlagen' fällt und somit für das BMWE relevant ist.",
       "summary_quelle": "pdf_scan",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R005690",
@@ -393,7 +393,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die regulatorische Einordnung von Fusionsanlagen im Strahlenschutzrecht, was für die Entwicklung der Fusionsenergie und die damit verbundene Energiepolitik des BMWK relevant ist.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R006589",
@@ -424,7 +424,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument enthält konkrete Gesetzesvorschläge zur Digitalisierung von Netzanschlussprozessen, Redispatch-Signalen und dem Smart-Meter-Rollout, welche direkt in den Zuständigkeitsbereich der Unterabteilung IIIA fallen.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002297",
@@ -455,7 +455,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt die Ausgestaltung der Grüngasquote, welche in den Zuständigkeitsbereich der Unterabteilung IIIA (Energiepolitik/Energiegesetzgebung) fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R006589",
@@ -488,7 +488,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument befasst sich mit der Digitalisierung und Standardisierung der Energiewende im Verteilnetzbereich, was direkt in den Zuständigkeitsbereich der Unterabteilung IIIA (Strommarkt/Netzregulierung) fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R006589",
@@ -521,7 +521,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert zentrale Aspekte der Stromnetzregulierung, Digitalisierung von Netzprozessen und Flexibilisierung, welche direkt in den Aufgabenbereich der Unterabteilung IIIA (Strommarkt, Netze) fallen.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001318",
@@ -553,7 +553,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument adressiert direkt die Revision des EU-ETS 1 und die damit verbundenen industriepolitischen Rahmenbedingungen, was in den Zuständigkeitsbereich der Unterabteilung IIIA (EU-Energiepolitik/Klimapolitik) fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002297",
@@ -584,7 +584,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument befasst sich mit der Ausgestaltung von Netzanschlussverfahren, Kapazitätslimitierungen und Redispatch-Mechanismen, welche direkt unter die Themenfelder Strommarktregulierung und Versorgungssicherheit fallen.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R006589",
@@ -611,7 +611,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument ist ein direktes Positionspapier zur Novelle des Messstellenbetriebsgesetzes (MsbG), welches eines der zentralen Themenfelder der Unterabteilung IIIA (Strommarktregulierung/Messwesen) betrifft.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R006589",
@@ -638,7 +638,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die Ausgestaltung von Kapazitätsausschreibungen nach dem StromVKG, welches explizit unter 'Stromerzeugung & Kraftwerke' in den Themenfeldern der Unterabteilung IIIA gelistet ist.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R006589",
@@ -671,7 +671,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert die EEG-Novelle 2027 und die Marktintegration dezentraler Erzeugungsanlagen, was direkt in die Themenfelder Erneuerbare Energien und Strommarktdesign fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002297",
@@ -698,7 +698,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt die Anwendung des Bundesnaturschutzgesetzes (BNatSchG) im Kontext von Windenergieanlagen, was direkt unter die Themenfelder 'Erneuerbare Energien (national)' und 'Klimaschutz & Energiewende' der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000053",
@@ -732,7 +732,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die Anrechnung erneuerbarer Energieträger auf die Treibhausgasminderungsquote und berührt damit die Klimaschutz- und Energiepolitik des BMWE.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000053",
@@ -766,7 +766,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die Anrechnung erneuerbarer Kraftstoffe auf die Treibhausgasminderungsquote, was direkt mit den Themenfeldern Klimaschutz und Erneuerbare Energien korrespondiert.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R006589",
@@ -797,7 +797,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt die EEG-Novelle 2027 und das Netzanschlusspaket, welche zentrale Themen der Unterabteilung IIIA (Erneuerbare Energien, Strommarktregulierung) betreffen.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000802",
@@ -825,7 +825,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt die Anpassung des WindSeeG und die Rahmenbedingungen für den Offshore-Windenergieausbau, was in den Zuständigkeitsbereich der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000802",
@@ -861,7 +861,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die EU-Energiepolitik und die regulatorischen Rahmenbedingungen für Erneuerbare-Energien-Technologien, welche in den Zuständigkeitsbereich der Unterabteilung IIIA fallen.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000802",
@@ -896,7 +896,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert zentrale Aspekte der EEG- und WindSeeG-Novellen sowie das Netzanschlusspaket, welche direkt in den Zuständigkeitsbereich der Unterabteilung IIIA fallen (Erneuerbare Energien, Strommarktregulierung, Investitionsbedingungen).",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000802",
@@ -931,7 +931,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt die Ausgestaltung des Industrial Accelerator Act (IAA) im Hinblick auf die Versorgungssicherheit und industrielle Resilienz im Sektor der Windenergie.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000802",
@@ -960,7 +960,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert die Kürzung von Verpflichtungsermächtigungen für die Energieforschung im Bundeshaushalt 2027, was direkt die technologische Basis und Wettbewerbsfähigkeit der Windenergiebranche und damit die Ziele der Energiewende betrifft.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000802",
@@ -1012,7 +1012,7 @@
       "abweichung": true,
       "abweichung_hinweis": "Das Dokument befasst sich mit der AgNes-Festlegung der Bundesnetzagentur zur Netzentgeltsystematik und deren Auswirkungen auf die industrielle Prozesswärme.",
       "abweichung_thema": "Netzentgelte für Power-to-Heat",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000802",
@@ -1039,7 +1039,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument behandelt die Wettbewerbsfähigkeit der Industrie im Kontext von CBAM und ETS, was unter die Themenfelder EU-Energiepolitik, Wettbewerbsfähigkeit im EU-Binnenmarkt und Klimaschutz fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000802",
@@ -1066,7 +1066,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument adressiert die Auswirkungen der EU-Klimapolitik (ETS/CBAM) auf die Wettbewerbsfähigkeit der deutschen Industrie, was direkt in die Zuständigkeit der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R006589",
@@ -1098,7 +1098,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument nimmt direkt Stellung zur EEG-Novelle 2027 und adressiert die geplante Wirkleistungsbegrenzung für PV-Anlagen, was ein zentrales Thema der Unterabteilung IIIA (Erneuerbare Energien) ist.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R008138",
@@ -1154,7 +1154,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt die Transformation der Gasverteilnetze im Kontext der kommunalen Wärmeplanung und der EnWG-Novelle, was direkt die Zuständigkeit der Unterabteilung IIIA (Energienetze/Versorgungssicherheit) berührt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000802",
@@ -1181,7 +1181,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument behandelt die Auswirkungen von CBAM und der ETS-Reform auf die Wettbewerbsfähigkeit der Industrie, was unter die Themenfelder EU-Energiepolitik und Wettbewerbsfähigkeit im EU-Binnenmarkt fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R008138",
@@ -1237,7 +1237,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt die regulatorischen Rahmenbedingungen für die Transformation der Gasverteilnetze, ein zentrales Thema der Unterabteilung IIIA im Kontext der Energiewende und Netzentwicklungsplanung.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000802",
@@ -1272,7 +1272,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert die Ausgestaltung von PV-Resilienzausschreibungen im Rahmen des EEG, was direkt unter die Themenfelder 'Erneuerbare Energien (national)' und 'EU-Beihilferecht EE' fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000053",
@@ -1308,7 +1308,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die EU-Klimapolitik und die Dekarbonisierung des Verkehrssektors, was in den Bereich der Sektorkopplung und der EU-Energiepolitik fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001625",
@@ -1343,7 +1343,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die marktorientierte Steuerung von PV-Anlagen und deren Einbindung in das Stromsystem, was unter die Themenfelder Strommarkt-Design und Erneuerbare Energien fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000802",
@@ -1378,7 +1378,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt die Ausgestaltung von Ausschreibungsmechanismen für Photovoltaik im Rahmen des EEG, was unter die Themenfelder 'Erneuerbare Energien (national)' und 'EU-Beihilferecht EE' fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001625",
@@ -1409,7 +1409,7 @@
       "priority": 1,
       "gemini_relevanz": "Die Stellungnahme betrifft die Beschleunigung von Planungs- und Genehmigungsverfahren für Strom-Höchstspannungsleitungen durch Änderungen im UVPG, BImSchG und BNatSchG, was direkt die Netzausbauziele des BMWE berührt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001625",
@@ -1444,7 +1444,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt die Neuordnung des Netzanschlussverfahrens im Übertragungsnetz, was ein zentrales Thema der Unterabteilung IIIA (Versorgungssicherheit Strom/Strommarktregulierung) ist.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000802",
@@ -1477,7 +1477,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument befasst sich mit der EU-Normungspolitik, die für die technische Umsetzung von EU-Energie- und Industrievorgaben (z.B. im Rahmen des Green Deals oder der Wasserstoffstrategie) von zentraler Bedeutung ist.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001625",
@@ -1508,7 +1508,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt technische Anpassungen der europäischen Netzkodizes (CACM und SO GL), die für den Stromnetzzugang und den Netzbetrieb im EU-Binnenmarkt zentral sind.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001625",
@@ -1539,7 +1539,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die EU-Strommarktregulierung (CACM-Verordnung), welche unter die Themenfelder Strommarktdesign und EU-Energiegesetzgebung der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001625",
@@ -1583,7 +1583,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt die regulatorischen Rahmenbedingungen für den Offshore-Netzausbau, die Haftungsregime für Übertragungsnetzbetreiber und die Laufzeitplanung von Offshore-Windparks, welche zentrale Themen der Unterabteilung IIIA sind.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001625",
@@ -1614,7 +1614,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt die europäische Gesetzgebung zu Netzkodizes (NC DR, SOGL, EBGL), welche für die Unterabteilung IIIA (Strommarktregulierung/Netzbetrieb) von zentraler Bedeutung sind.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001625",
@@ -1646,7 +1646,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die Anpassung des EnWG im Kontext der Beschleunigung von Stromnetzausbauvorhaben, was direkt in den Bereich der Stromnetzregulierung und Energiegesetzgebung fällt.",
       "summary_quelle": "pdf_scan",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001625",
@@ -1691,7 +1691,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert zentrale Aspekte der Offshore-Windenergie-Regulierung, die direkt in den Zuständigkeitsbereich der Unterabteilung IIIA fallen (Erneuerbare Energien, Netzinfrastruktur, EU-Kooperation).",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001625",
@@ -1736,7 +1736,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert zentrale Aspekte der Offshore-Windenergie-Regulierung, insbesondere die Realisierungssicherheit von Projekten und das Ausschreibungsdesign, was direkt in den Zuständigkeitsbereich der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001625",
@@ -1780,7 +1780,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert die regulatorische Ausgestaltung der Laufzeitverlängerung von Offshore-Windparks und deren Auswirkungen auf die Netzinfrastruktur, was direkt die Themenfelder 'Erneuerbare Energien' und 'Energienetze' der Unterabteilung IIIA betrifft.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000053",
@@ -1815,7 +1815,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die Ausgestaltung der Treibhausgasminderungsquote (THG-Quote) und die Anrechenbarkeit erneuerbarer Kraftstoffe, was direkt in den Bereich Klimaschutz und Energiepolitik fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R007224",
@@ -1843,7 +1843,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument befasst sich mit der technologischen und ökonomischen Bewertung von Erdkabeln im Vergleich zu Freileitungen für HGÜ-Projekte, was direkt die Netzplanung und den Netzausbau (Energienetze) betrifft.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R007224",
@@ -1871,7 +1871,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument befasst sich mit der Technologieentscheidung (Erdkabel vs. Freileitung) bei Übertragungsnetzen, was direkt die Versorgungssicherheit und den Netzausbau (Stromnetzdesign/Regulierung) betrifft.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000053",
@@ -1906,7 +1906,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die Ausgestaltung der Treibhausgasminderungsquote und die Anrechnung von erneuerbaren Kraftstoffen, was unter die Zuständigkeit für Klimaschutz und Erneuerbare Energien fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001625",
@@ -1937,7 +1937,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft direkt die Beschleunigung von Planungs- und Genehmigungsverfahren für Strom-Höchstspannungsleitungen und die Flexibilisierung des Stromsystems, was zentrale Themen der Unterabteilung IIIA sind.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001625",
@@ -1971,7 +1971,7 @@
       "abweichung": true,
       "abweichung_hinweis": "Das Dokument behandelt die KWKG-Novelle und energierechtliche Vorschriften, während das zugeordnete Regelungsvorhaben die EEG-Kontofinanzierung betrifft.",
       "abweichung_thema": "KWKG-Novelle und Liquidität",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001625",
@@ -2006,7 +2006,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument enthält detaillierte operative und regulatorische Verbesserungsvorschläge der 50Hertz Transmission GmbH zur Umsetzung des StromVKG, insbesondere zur Präqualifizierung, zum Monitoring und zu Sicherheiten, was direkt die Strommarktregulierung und Versorgungssicherheit betrifft.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001625",
@@ -2038,7 +2038,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die Beschleunigung von Planungs- und Genehmigungsverfahren für Strom-Höchstspannungsleitungen durch Änderungen im Verwaltungsverfahrensgesetz, was direkt in den Zuständigkeitsbereich der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000802",
@@ -2081,7 +2081,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt die Ausgestaltung der Kraftwerksstrategie (StromVKG) und die Ergebnisse der ersten Auktionsrunde, was in den Zuständigkeitsbereich der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000802",
@@ -2110,7 +2110,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument befasst sich mit der Ausgestaltung des CBAM und dessen Auswirkungen auf die Wettbewerbsfähigkeit der europäischen Industrie, was unter die Themenfelder EU-Energiepolitik und Wettbewerbsfähigkeit im EU-Binnenmarkt fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000802",
@@ -2138,7 +2138,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument adressiert die Akkreditierungsinfrastruktur für Energietechnologien (insb. Wasserstoff) und die Notwendigkeit einer vorausschauenden regulatorischen Planung im Rahmen der EU-Akkreditierungsverordnung, was direkt die Umsetzung von EU-Energiepolitik und Industriestrategien des BMWE betrifft.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000802",
@@ -2169,7 +2169,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument nimmt direkt Stellung zu einem Gesetzesvorhaben, das die Flexibilisierung des Stromsystems und die Versorgungssicherheit betrifft, was zentrale Themen der Unterabteilung IIIA sind.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000802",
@@ -2212,7 +2212,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument nimmt direkt Stellung zur geplanten Novelle des KWKG, welches ein zentrales Instrument der Energiepolitik und Stromerzeugung darstellt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000802",
@@ -2245,7 +2245,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument befasst sich mit der Überarbeitung der EU-Normungsverordnung, welche für die technische Standardisierung im Bereich der Energie- und Industriepolitik (u.a. für harmonisierte Normen) von hoher Relevanz für das BMWE ist.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001625",
@@ -2276,7 +2276,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt die EU-weite Regulierung von Netzentgelten und Investitionsanreizen für Übertragungsnetzbetreiber, was direkt mit dem nationalen Regulierungsrahmen für Stromnetze und der Finanzierung der Energiewende korrespondiert.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001625",
@@ -2307,7 +2307,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die EU-Energiegesetzgebung und die regulatorischen Rahmenbedingungen für Übertragungsnetzbetreiber, was direkt in die Zuständigkeit der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001579",
@@ -2338,7 +2338,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert die regulatorischen Rahmenbedingungen für Umweltprüfungen, die für den Ausbau erneuerbarer Energien und die Transformation der Energiewirtschaft von hoher Relevanz sind.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001625",
@@ -2374,7 +2374,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt die operative Umsetzung von Redispatch-Maßnahmen und die Netzsicherheit, was direkt in den Bereich Stromnetzregulierung und Versorgungssicherheit der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001625",
@@ -2405,7 +2405,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die regulatorischen Rahmenbedingungen für Übertragungsnetzbetreiber, insbesondere die Anreizregulierung und Investitionsanreize, welche direkt in den Zuständigkeitsbereich der Unterabteilung IIIA fallen.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R007209",
@@ -2432,7 +2432,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument befasst sich direkt mit der Ausgestaltung der Kohlendioxidleitungsverordnung (KLtgV), welche für den Aufbau der CO2-Transportinfrastruktur und damit für die Dekarbonisierung der Industrie (CCS/CCU) von zentraler Bedeutung ist.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001318",
@@ -2467,7 +2467,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument adressiert den EU Industrial Accelerator Act (IAA) und dessen Auswirkungen auf die Dekarbonisierung der Zementindustrie, was unter die EU-Energiepolitik und Klimaschutz fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R007990",
@@ -2498,7 +2498,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert die Ausgestaltung von Klimaschutzverträgen (CCfD), welche ein zentrales Instrument zur industriellen Transformation und zum Wasserstoffmarkthochlauf im Zuständigkeitsbereich des BMWK darstellen.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002003",
@@ -2545,7 +2545,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert zentrale Themen der Unterabteilung IIIA, insbesondere die EU-Rahmenbedingungen für erneuerbaren Wasserstoff (RFNBO) und die regulatorischen Anforderungen für den Wasserstoffhochlauf.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001512",
@@ -2576,7 +2576,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument thematisiert die Umsetzung der Industrieemissionsrichtlinie (IED) in nationales Recht und deren Auswirkungen auf die CO2-Emissionen sowie die Wettbewerbsfähigkeit der Industrie, was direkt die energiepolitischen Ziele der Dekarbonisierung und Industriepolitik berührt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001512",
@@ -2607,7 +2607,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die Umsetzung der Industrieemissionsrichtlinie (IED) in nationales Recht, was direkte Auswirkungen auf die industrielle Dekarbonisierung und Energieeffizienz hat.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001318",
@@ -2639,7 +2639,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument behandelt CCS/CCU und die Dekarbonisierung der Industrie, was explizit unter die Themenfelder der Unterabteilung IIIA (EU-Energiepolitik & Energiegesetzgebung) fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001875",
@@ -2671,7 +2671,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument adressiert die Dekarbonisierung der Industrie und die Nutzung öffentlicher Beschaffung als Hebel für die Transformation, was in den Bereich Klimaschutz und Energiepolitik fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001681",
@@ -2698,7 +2698,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument betrifft die Umsetzung der EU-Batterieverordnung (EU) 2023/1542, die für die europäische Energie- und Industriepolitik sowie die Transformation zur Klimaneutralität von hoher Relevanz ist.",
       "summary_quelle": "pdf_scan",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001681",
@@ -2725,7 +2725,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument betrifft die technische Umsetzung der EU-Batterieverordnung, welche für die Automobilindustrie und die damit verbundene Energie- und Industriepolitik des BMWE von hoher Relevanz ist.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001681",
@@ -2753,7 +2753,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument behandelt Anforderungen an die europäische Automobilproduktion und Batteriewertschöpfungsketten im Kontext des EU-Binnenmarktes, was unter die Zuständigkeit für EU-Industriepolitik und Wettbewerbsfähigkeit fällt.",
       "summary_quelle": "pdf_scan",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002003",
@@ -2780,7 +2780,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument befasst sich direkt mit der Ausgestaltung der Förderrichtlinie für Klimaschutzverträge (CCfD), welche unter die Themenfelder 'Klimaschutz & Energiewende' sowie 'EU-Wasserstoffmarkt' fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001169",
@@ -2808,7 +2808,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument betrifft die Ausgestaltung von EU-Finanzierungsinstrumenten (ECF/InvestEU), die für die Finanzierung der Energiewende und industrieller Transformationen im Rahmen des Clean Industrial Deal und der EU-Klimapolitik von zentraler Bedeutung sind.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000337",
@@ -5658,7 +5658,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die EU-Energiepolitik und die Förderung erneuerbarer Wasserstofftechnologien, was direkt in den Zuständigkeitsbereich der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000053",
@@ -5691,7 +5691,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt die THG-Quote und deren Auswirkungen auf Kraftstoffpreise, was direkt unter die Themenfelder Energiepreise und Klimaschutz/Energiepolitik fällt.",
       "summary_quelle": "pdf_scan",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000053",
@@ -5732,7 +5732,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die Ausgestaltung der Treibhausgasminderungsquote und die Anrechnung von erneuerbaren Kraftstoffen, was direkt in den Bereich Klimaschutz und Erneuerbare Energien fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000053",
@@ -5765,7 +5765,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die THG-Quote im Verkehrssektor, welche eng mit der Sektorkopplung und den Klimaschutzzielen des BMWE verknüpft ist.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002003",
@@ -5803,7 +5803,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert direkt die EU-Energiepolitik und die regulatorischen Rahmenbedingungen für erneuerbaren Wasserstoff (RFNBO), welche explizit zu den Themenfeldern der Unterabteilung IIIA gehören.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002003",
@@ -5847,7 +5847,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument nimmt direkt Stellung zu den Eckpunkten des BMWE für eine Grüngasquote, was unter die Themenfelder 'EU-Wasserstoffmarkt' und 'Klimaschutz & Energiewende' fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002003",
@@ -5876,7 +5876,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert zentrale Aspekte der Wasserstoffinfrastruktur, Speicherstrategie, regulatorische Rahmenbedingungen und Investitionsanreize, die direkt in den Zuständigkeitsbereich der Unterabteilung IIIA fallen.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002003",
@@ -5903,7 +5903,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument adressiert die Ausgestaltung von EU-Leitmärkten für klimafreundliche Produkte und den Hochlauf der Wasserstoffwirtschaft, was direkt unter die Themenfelder EU-Energiepolitik und EU-Wasserstoffmarkt fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001458",
@@ -9258,7 +9258,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument betrifft die EU-Klimapolitik und die Wettbewerbsfähigkeit der deutschen Wirtschaft im Rahmen der EU-Gesetzgebung, was unter die Themenfelder der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001459",
@@ -13236,7 +13236,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument betrifft die EU-Industriepolitik und Wettbewerbsfähigkeit, was unter den 'Clean Industrial Deal' und die EU-Energiepolitik/Wettbewerbsfähigkeit im Binnenmarkt fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001623",
@@ -13999,7 +13999,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument adressiert die finanzielle Absicherung des Wasserstoffhochlaufs, was direkt unter die Themenfelder EU-Wasserstoffmarkt, Wasserstoffkraftwerke und Klimaschutz/Energiepolitik der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001169",
@@ -36737,7 +36737,7 @@
       "priority": 1,
       "gemini_relevanz": "Die Industrielle Gemeinschaftsforschung (IGF) ist ein zentrales Instrument des BMWK zur Innovationsförderung, das direkt die technologische Basis für Dekarbonisierung und Energiewende im industriellen Mittelstand stärkt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000098",
