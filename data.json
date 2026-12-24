@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T08:00:21.416913+01:00",
-  "newly_added": 83,
+  "generated_at": "2026-12-24T08:15:11.819309+01:00",
+  "newly_added": 46,
   "statements": [
     {
       "register_number": "R007167",
@@ -27,7 +27,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die Gasnetztransformation, den Gasnetzzugang und die Netzintegration von Biomethan im Rahmen der Umsetzung der EU-Gasbinnenmarktrichtlinie und des EnWG.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R008120",
@@ -54,7 +54,772 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die Umsetzung der EU-Gasbinnenmarktrichtlinie und die Gasnetztransformation (EnWG-Änderung), insbesondere den Netzzugang und die Integration erneuerbarer Gase wie Biomethan, was in den Aufgabenbereich der Abteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
+      "gemini_status": "cached"
+    },
+    {
+      "register_number": "R001636",
+      "org_name": "Aurubis AG",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001636/90975",
+      "regulatory_project_title": "Ausgestaltung der Carbon Contracts for Difference (Klimaschutzverträge)",
+      "sending_date": "2026-11-12",
+      "upload_date": "2026-12-23",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/48/f9/898395/Stellungnahme-Gutachten-SG2612230114.pdf",
+      "pdf_pages": 3,
+      "sg_number": "SG2612230114",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612230114",
+      "summary": "Die Aurubis AG <b>hat sich entschieden, in der zweiten Runde kein Gebot abzugeben</b>, begründet dies jedoch ausdrücklich nicht mit einer generellen Ablehnung des Instruments. Maßgeblich für die Entscheidung waren technische und infrastrukturelle Unsicherheiten bei integrierten Metallhütten sowie ein unzureichend flexibles Referenzsystem bezüglich hoher unvermeidbarer Prozessemissionen. Zudem kritisiert das Unternehmen die mit der langfristigen Bindung verbundenen unternehmerischen Risiken wie strenge Zustimmungsvorbehalte und drohende Vertragsstrafen in dreistelliger Millionenhöhe. Um das Instrument für komplexe Industriestandorte besser nutzbar zu machen, schlägt das Unternehmen eine modularere Förderung und mehr Technologieoffenheit über die Vertragslaufzeit vor. Weiterhin wird gefordert, unvermeidbare Prozessemissionen mit marktreifen Technologien aus den verpflichtenden Minderungszielen auszunehmen. Abschließend plädiert Aurubis für eine verhältnismäßigere Ausgestaltung von Anpassungen und Sanktionen, bei denen Rückzahlungen gegenüber Vertragsstrafen im Vordergrund stehen sollen.",
+      "register_description": "Die Förderrichtlinie sollte unvermeidbare Prozessemissionen ohne verfügbare Abscheidungstechnik ausnehmen oder Ausnahmen von der 60‑Prozent‑Schwelle erlauben. Zudem wird eine Öffnungsklausel für atypische Emissionsprofile, höhere Fördersummen und die Zulassung RFNBO‑Gase vorgeschlagen.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument behandelt die Ausgestaltung und Teilnahmebedingungen von Klimaschutzverträgen (Carbon Contracts for Difference), welche dem Themenfeld Klimaschutz und Dekarbonisierung zugeordnet sind.",
+      "summary_quelle": "pdf_scan",
       "gemini_status": "processed"
+    },
+    {
+      "register_number": "R006902",
+      "org_name": "Verbio SE",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R006902/90958",
+      "regulatory_project_title": "Änderung des Energiewirtschaftsgesetzes zur Umsetzung EU RL 2024/1788",
+      "sending_date": "2026-01-16",
+      "upload_date": "2026-12-23",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/ac/5b/898383/Stellungnahme-Gutachten-SG2612230110.pdf",
+      "pdf_pages": 31,
+      "sg_number": "SG2612230110",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612230110",
+      "summary": "Die <b>Verbio SE</b> legt gemeinsam mit weiteren Unternehmen eine gutachterliche Stellungnahme zur <b>Umsetzung der EU-Gas-Richtlinie 2024/1788</b> im Entwurf des Energiewirtschaftsgesetzes vor und <b>kritisiert gravierende Mängel</b> bei den Vorgaben für erneuerbare Gase. Der Entwurf verfehle zentrale europarechtliche Anforderungen hinsichtlich der Trennung bestehender Netzanschlüsse, des Netzzugangs und des vorrangigen Anschlusses von Biomethanerzeugungsanlagen. Die Gutachter fordern einen klaren <b>nationalen Regulierungsrahmen</b>, der den Schutz von Bestandsinvestitionen und die Ziele der Klimaneutralität berücksichtigt. Ohne entsprechende Anpassungen drohe eine Europarechtswidrigkeit des nationalen Gesetzes, was potenziell <b>Staatshaftungsansprüche</b> auslösen kann. Insbesondere bei den Anschlusskosten und den Verweigerungsgründen für den Netzzugang müsse Biomethan gegenüber fossilen Energieträgern privilegiert werden.",
+      "register_description": "Die gemeinsame Interessenvertretung ggü. dem bisherigen Ref.-E. kritisiert, dass der Entwurf zentrale Ziele der EU-Gasbinnenmarktrichtlinie verfehlt und die Zukunft der Biomethanproduktion in Deutschland gefährdet. Die zentralen Forderungen lauten: Die konsequente Ausrichtung der Gesetzgebung an den europäischen Klimazielen und die Förderung erneuerbarer Gase. Die Sicherstellung von Versorgungssicherheit, Dekarbonisierung und Investitionsschutz für Biogasanlagen. Die Forderung, dass wirtschaftliche Interessen der Netzbetreiber nicht über Gemeinwohl und Energieeffizienz gestellt werden dürfen. - Klare Vorgaben für Anschluss- und Nutzungskosten sowie Schutz vor willkürlicher Netztrennung.",
+      "recipients": [
+        "BMLEH",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument befasst sich direkt mit der nationalen Umsetzung der EU-Gas-Richtlinie (EU 2024/1788) im E-EnWG und betrifft damit die EU-Energiepolitik, das Strom- und Gasmarktendesign sowie den Netzanschluss und Netzzugang für erneuerbare Gase.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R001688",
+      "org_name": "Bundesverband Deutscher Leasing-Unternehmen (BDL)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001688/90960",
+      "regulatory_project_title": "Erneuerbare Energien finanzierbar halten",
+      "sending_date": "2026-10-07",
+      "upload_date": "2026-12-23",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/3b/60/898093/Stellungnahme-Gutachten-SG2612230064.pdf",
+      "pdf_pages": 7,
+      "sg_number": "SG2612230064",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612230064",
+      "summary": "Der Bundesverband Deutscher Leasing-Unternehmen <b>unterstützt</b> die Einführung zweiseitiger Differenzverträge, <b>warnt</b> jedoch vor den kumulativen Risiken gleichzeitig wirkender Regulierungen auf die Refinanzierbarkeit von Investitionen. Die Organisation <b>fordert</b>, die Wechselwirkungen von EEG 2027, Netzanschlusspaket und AgNes-Netzentgelten vor der Verabschiedung zu bewerten und Netzdaten je Netzgebiet einheitlich zu veröffentlichen. Der vorgeschlagene Redispatch-Vorbehalt soll gestrichen oder alternativ europarechtskonform ausgestaltet werden, um Rechtsunsicherheiten für Investoren zu vermeiden. Zudem wird ein einheitlicher Vertrauensschutz für bereits genehmigte Projekte sowie eine kalkulierbare Ausgestaltung der Netzentgelte für Einspeiser verlangt. Der Refinanzierungsbeitrag muss sich am tatsächlichen PPA-Erlös abzüglich Vermarktungskosten orientieren und darf Speicher nicht zusätzlich belasten. Schließlich wird <b>gefordert</b>, neue Dach-Solaranlagen mit bidirektionalem Laden von der 50-Prozent-Einspeisegrenze am Hausanschluss auszunehmen.",
+      "register_description": "Beachtung der gemeinsamen Wirkungen mehrere Effekte für die Refinanzierbarkeit von Investitionen in Erneuerbare Energien.",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument betrifft direkt das EEG 2027, das Netzanschlusspaket sowie Strommarkt- und Redispatch-Regelungen, welche in die Zuständigkeit der Unterabteilung IIIA fallen.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R007660",
+      "org_name": "Unbekannte Organisation",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R007660/90939",
+      "regulatory_project_title": "Geeignete Rahmenbedingungen für Netzinfrastruktur in Deutschland",
+      "sending_date": "2026-12-03",
+      "upload_date": "2026-12-23",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/c7/d4/897743/Stellungnahme-Gutachten-SG2612230024.pdf",
+      "pdf_pages": 3,
+      "sg_number": "SG2612230024",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612230024",
+      "summary": "Die <b>Unbekannte Organisation</b> <b>fordert</b> eine <b>Chefsache-Behandlung des Netzausbaus</b> zur Sicherung der zukünftigen Stromversorgung für Industrie und Rechenzentren. Dabei wird der Netzausbau aus fünf politischen Perspektiven betrachtet: Souveränität durch heimische Stromerzeugung, Entlastung der öffentlichen Haushalte durch Krisenprävention, Standortsicherung gegen internationale Konkurrenz, digitale Souveränität für Rechenzentren und physische Sicherheit durch vermaschte Netze. Fehlende Leitungen verursachen bereits hohe Engpasskosten und gefährden Investitionen sowie Ansiedlungen in ganz Deutschland. Deutschland importiert derzeit rund 70 Prozent seiner Primärenergie, während die Elektrifizierung den Bedarf an fossilen Importen bis 2045 deutlich senken kann. Die kommenden Gesetzesentscheidungen im Jahr 2027 müssen sich daher am tatsächlichen Strombedarf ausrichten und die europäischen Genehmigungserleichterungen schnell umsetzen.",
+      "register_description": "Es wird darauf hingearbeitet, dass stabile regulatorische Grundlagen für Planung, Genehmigung und Entwicklung von Stromnetzinfrastruktur bestehen und weiterentwickelt werden, sodass ein verlässlicher Ausbau und Betrieb gewährleistet bleibt.",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument befasst sich intensiv mit dem Netzausbau, der Versorgungssicherheit, dem Strommarkt und den regulatorischen Rahmenbedingungen für die Netzinfrastruktur in Deutschland, was direkt in den Zuständigkeitsbereich der Unterabteilung IIIA fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R007372",
+      "org_name": "Unbekannte Organisation",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R007372/90938",
+      "regulatory_project_title": "Geeignete Rahmenbedingungen für Netzinfrastruktur in Deutschland",
+      "sending_date": "2026-10-09",
+      "upload_date": "2026-12-23",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/e6/40/897734/Stellungnahme-Gutachten-SG2612230022.pdf",
+      "pdf_pages": 1,
+      "sg_number": "SG2612230022",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612230022",
+      "summary": "Das bayerische Wirtschaftsministerium <b>erwägt eine Bundesratsinitiative</b>, um den Netzentwicklungsplan Strom <b>mindestens an Szenario B auszurichten</b>. Bis zum Sommer 2027 muss die Entscheidung über den notwendigen Umfang des deutschen Übertragungsnetzes im Bundesbedarfsplan fallen. Kritisiert wird, dass das Bundesministerium für Wirtschaft und Energie (BMWE) von einem zu niedrigen Strombedarf ausgeht und auf einen zurückhaltenden Netzausbau setzt. Laut aktuellen Prognosen und Länderangaben unterschätzen die niedrigen Szenarien den tatsächlichen Bedarf durch Industrieansiedlungen, Rechenzentren und Elektrifizierung strukturell. Die Annahme, in den kommenden Jahren abwarten und für die 2030er-Jahre nachsteuern zu können, wird als falsch und als faktische Entscheidung gegen den Netzausbau gewertet. Da von der Planung bis zur Inbetriebnahme einer Übertragungsleitung zehn bis zwölf Jahre vergehen, führt ein späterer Beginn zu einer Verfügbarkeit erst in den 2040er-Jahren. Ziel der Initiative ist es, die <b>Dimensionierung gesetzlich abzusichern</b>, damit Großverbraucher in Bayern in den 2030er-Jahren nicht an fehlenden Netzkapazitäten scheitern.",
+      "register_description": "Es wird darauf hingearbeitet, dass stabile regulatorische Grundlagen für Planung, Genehmigung und Entwicklung von Stromnetzinfrastruktur bestehen und weiterentwickelt werden, sodass ein verlässlicher Ausbau und Betrieb gewährleistet bleibt.",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument behandelt den Ausbau des deutschen Übertragungsnetzes, den Netzentwicklungsplan Strom sowie den Bundesbedarfsplan, was direkt in den Bereich der Versorgungssicherheit und des Strommarktdesigns bzw. der Netzinfrastruktur der Unterabteilung IIIA fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R007372",
+      "org_name": "Unbekannte Organisation",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R007372/90938",
+      "regulatory_project_title": "Geeignete Rahmenbedingungen für Netzinfrastruktur in Deutschland",
+      "sending_date": "2026-11-26",
+      "upload_date": "2026-12-23",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/ce/bd/897732/Stellungnahme-Gutachten-SG2612230021.pdf",
+      "pdf_pages": 1,
+      "sg_number": "SG2612230021",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612230021",
+      "summary": "Die ungenannte Organisation <b>kritisiert</b>, dass die bundesweiten Planungen für den Netzausbau und den Strombedarf nicht mit dem tatsächlichen künftigen Verbrauch in Nordrhein-Westfalen übereinstimmen. Im Zuge des Kohleausstiegs drohe ohne ausreichende Stromleitungen aus dem Norden ein massives Standortrisiko für die Industrie und den Strukturwandel. Das BMWE plane mit einer zu geringen Bedarfsspanne, wodurch wichtige Offshore-Anbindungen in den Westen wegfielen. Eine einheitliche Strompreiszone lasse sich langfristig nur durch physische Netzkapazitäten und nicht rein durch politische Beschlüsse absichern. Deshalb wird <b>gefordert</b>, den Bundesbedarfsplan auf Basis eines höheren Bedarfsdatenniveaus auszurichten und gestrichene Netztrassen in den Westen wieder aufzunehmen. Zudem müsse der Netzausbau als Chefsache in den politischen Gremien und Verhandlungen mit dem Bund priorisiert werden.",
+      "register_description": "Es wird darauf hingearbeitet, dass stabile regulatorische Grundlagen für Planung, Genehmigung und Entwicklung von Stromnetzinfrastruktur bestehen und weiterentwickelt werden, sodass ein verlässlicher Ausbau und Betrieb gewährleistet bleibt.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument behandelt den Netzausbau, den Bundesbedarfsplan, das Strommarktdesign, Strompreiszonen sowie die Versorgungssicherheit im Rahmen der Energiewende und fällt damit direkt in die Zuständigkeit der Unterabteilung IIIA.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R007372",
+      "org_name": "Unbekannte Organisation",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R007372/90938",
+      "regulatory_project_title": "Geeignete Rahmenbedingungen für Netzinfrastruktur in Deutschland",
+      "sending_date": "2026-11-26",
+      "upload_date": "2026-12-23",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/72/22/897730/Stellungnahme-Gutachten-SG2612230020.pdf",
+      "pdf_pages": 3,
+      "sg_number": "SG2612230020",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612230020",
+      "summary": "Die <b>unbekannte Organisation</b> <b>fordert</b> eine <b>prioritäre Beschleunigung</b> des <b>Netzausbaus</b> zur Sicherung der künftigen Stromversorgung von Industrie und Rechenzentren. Ein 360-Grad-Blick aus fünf Perspektiven zeige, dass der Netzausbau essenziell für die nationale Souveränität, die Entlastung öffentlicher Haushalte durch Krisenprävention, die Standortsicherung, die digitale Souveränität und die physische Netzresilienz sei. Verzögerungen bei der Netzinfrastruktur gefährdeten die Elektrifizierung der Industrie und könnten zu einer Aufteilung Deutschlands in mehrere Strompreiszonen führen. Zudem benötigten rechenzentrenintensive Anwendungen wie künstliche Intelligenz sofortige Anschlusskapazitäten an Umspannwerken, um internationale Abwanderung zu verhindern. Das Dokument warnt vor den hohen Folgekosten fossiler Energieimporte und fordert die Fraktionsführung auf, den Netzausbau zur Chefsache zu machen sowie europäische Genehmigungserleichterungen rasch umzusetzen.",
+      "register_description": "Es wird darauf hingearbeitet, dass stabile regulatorische Grundlagen für Planung, Genehmigung und Entwicklung von Stromnetzinfrastruktur bestehen und weiterentwickelt werden, sodass ein verlässlicher Ausbau und Betrieb gewährleistet bleibt.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument behandelt den Strombedarf und den Netzausbau als strategische Frage für Industrie, Rechenzentren und Sektorkopplung, was direkt in den Zuständigkeitsbereich der Unterabteilung IIIA (Versorgungssicherheit Strom, Strommarktdesign und -regulierung, Netzinfrastruktur) fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R007372",
+      "org_name": "Unbekannte Organisation",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R007372/90938",
+      "regulatory_project_title": "Steuerliche Ungleichbehandlung von Wasserstoff beenden ",
+      "sending_date": "2026-10-14",
+      "upload_date": "2026-12-23",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/a6/1f/897728/Stellungnahme-Gutachten-SG2612230019.pdf",
+      "pdf_pages": 1,
+      "sg_number": "SG2612230019",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612230019",
+      "summary": "Die <b>unbekannte Organisation</b> <b>fordert</b> eine <b>energiesteuerliche Gleichstellung</b> von Wasserstoff für Verbrennungsmotoren im Schwerlastverkehr. Rund siebzig Prozent der inländischen Güterverkehrsleistung entfallen auf Lkw, die überwiegend mit fossilem Diesel betrieben werden. Wasserstoff stellt neben batterieelektrischen Antrieben einen zentralen Hebel zur Dekarbonisierung des Verkehrssektors und zur Erreichung der Klimaschutzziele dar. Allerdings blockiert die unterschiedliche steuerliche Behandlung von Wasserstoff für Brennstoffzellen und Verbrennungsmotoren die Nachfrageseite des Wasserstoffhochlaufs. Da die technische Differenzierung beim Tankvorgang fehlt, entscheiden sich Flottenbetreiber aus Sorge vor der Energiesteuer gegen wasserstoffbetriebene Verbrennungsfahrzeuge. Als Lösung wird ein Antrag auf Steuerbefreiung über die EU-Kommission beim EU-Rat nach Artikel 19 der EU-Energiesteuerrichtlinie vorgeschlagen. Dadurch sollen Wettbewerbsverzerrungen beseitigt und die nationale Entwicklung von grünem Wasserstoff sowie die Industriewertschöpfung gesichert werden.",
+      "register_description": "Beendigung der bestehenden steuerlichen Ungleichbehandlung des Einsatzes von Wasserstoff im Verbrennermotor über eine Änderung des §29 des EnergieStG.",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument behandelt den EU-Wasserstoffmarkt, die Dekarbonisierung des Verkehrssektors als Teil der europäischen Energie- und Klimapolitik sowie den industriellen Wasserstoffhochlauf.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R000553",
+      "org_name": "GASCADE Gastransport GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000553/90929",
+      "regulatory_project_title": "Novellierung WindSeeG",
+      "sending_date": "2026-12-22",
+      "upload_date": "2026-12-23",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/33/11/897653/Stellungnahme-Gutachten-SG2612230015.pdf",
+      "pdf_pages": 10,
+      "sg_number": "SG2612230015",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612230015",
+      "summary": "Die <b>GASCADE Gastransport GmbH</b> <b>schlägt vor</b>, den Anwendungsbereich des WindSeeG auf Wasserstoffimportleitungen zu erstrecken, um ein <b>einheitliches Zulassungsregime</b> innerhalb der gesamten ausschließlichen Wirtschaftszone zu schaffen. Nach aktuellem Recht droht für den Leitungsabschnitt von SEN-1 bis zur Außengrenze der AWZ bei einer Zulassung als Transit-Rohrleitung nach dem Bundesberggesetz eine rechtliche Schlechterstellung ohne ausreichende Beschleunigungsinstrumente. Alternativ bringt das Unternehmen eine Ausweitung der EnWG-Planfeststellung auf Wasserstoffleitungen in der AWZ ins Spiel. Das WindSeeG-Regime sollte dafür um eine ausdrückliche Zuständigkeit der Bergbehörden sowie entsprechende Verweise auf den Flächenentwicklungsplan ergänzt werden. Zudem fordert das Unternehmen die Anwendung des beschleunigten Instanzenzugs vor dem Bundesverwaltungsgericht für diese Vorhaben. Konkrete Gesetzestexte für die Anpassung des WindSeeG und des EnWG werden als Varianten ausgearbeitet und zur Verfügung gestellt.",
+      "register_description": "GASCADE begleitet die Novellierung des WindSeeG mit dem Ziel, verlässliche Rahmenbedingungen für Offshore-Wasserstoff und die Anbindung entsprechender Infrastruktur zu schaffen. Im Fokus stehen ein verbindlicher Entwicklungs- und Ausschreibungspfad für SEN-1, die Skalierung der Offshore-Wasserstofferzeugung, die rechtssichere Verankerung kombinierter Anschlusskonzepte sowie ein einheitliches Genehmigungsregime für Offshore-Wasserstoffleitungen.",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument betrifft die im WindSeeG-Referentenentwurf geregelten Offshore-Anbindungen und Wasserstoffinfrastrukturen in der AWZ und fällt damit direkt unter die Stromerzeugung & Kraftwerke / Erneuerbare Energien / Energienetze der Unterabteilung IIIA.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R001248",
+      "org_name": "Hotelverband Deutschland (IHA) e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001248/90973",
+      "regulatory_project_title": "Geringfügige Beschäftigungsverhältnisse: Erhalt der sogenannten Minijobs",
+      "sending_date": "2026-12-09",
+      "upload_date": "2026-12-23",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/d5/9a/898290/Stellungnahme-Gutachten-SG2612230097.pdf",
+      "pdf_pages": 10,
+      "sg_number": "SG2612230097",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612230097",
+      "summary": "Der <b>Hotelverband Deutschland (IHA) e.V.</b> und zahlreiche weitere Verbände <b>warnen</b> in einer gemeinsamen Stellungnahme <b>vor der faktischen Abschaffung der Minijobs</b> durch steigende Abgaben und eine eingefrorene Verdienstgrenze. Vier geplante Vorhaben – darunter die Erhöhung der Krankenversicherungspauschale, ein neuer Pflegebeitrag, eine höhere Pauschsteuer sowie der Wegfall der Rentenversicherungsbefreiung – würden die <b>Arbeitgeberabgaben von rund 31 auf knapp 43 Prozent erhöhen</b>. Der Minijob diene für fast 95 Prozent der Beschäftigten als flexibler Hinzuverdienst in Rand- und Spitzenzeiten, der sich nicht zu Vollzeitstellen bündeln lasse. Der Referentenentwurf zur Alterssicherung ignoriere mögliche Verhaltensänderungen und den Verlust von Arbeitsstunden im Zuge des Fachkräftemangels. Die Allianz bittet deshalb darum, <b>Beschäftigte im Hauptjob oder in Rente nicht zusätzlich zu belasten</b>, die Verdienstgrenze weiter an den Mindestlohn zu koppeln sowie auf den Pflegebeitrag und die Pauschsteuererhöhung zu verzichten.",
+      "register_description": "Die Krankenversicherungspauschale steigt ab 2027 von 13 auf 17,5 Prozent (beschlossen). Das Pflegeneuordnungsgesetz sieht ab 2028 einen Pflegebeitrag von 3,6 Prozent vor. Die Pauschsteuer soll mit dem Einkommensteuer-Reformgesetz 2027 von 2 auf 5 Prozent steigen. Der Referentenentwurf des BMAS zur Umsetzung der Empfehlungen der Alterssicherungskommission (noch keine BT-Drs.) sieht keine Begrenzung des Rentenbeitrags der Arbeitgeber auf 15 Prozent mehr vor; er soll vielmehr mit jedem Anstieg des Beitragssatzes ebenfalls ansteigen. Zusammengerechnet würden die Abgaben der Arbeitgeber von rund 31 auf knapp 43 Prozent steigen. Diese Kostenbelastung würde die Minijobs wirtschaftlich unattraktiv machen. Hiergegen wendet sich der Hotelverband Deutschland (IHA).",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_OTHER",
+          "label": "Sonstige Interessenbereiche"
+        }
+      ],
+      "priority": 3,
+      "gemini_relevanz": "Das Dokument betrifft arbeitsmarkt-, sozial- und steuerpolitische Regelungen zu Minijobs (Arbeitgeberabgaben, Rentenversicherungspflicht, Verdienstgrenze) und fällt damit nicht in die Zuständigkeiten oder Themenfelder der Unterabteilung IIIA des BMWK.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R001191",
+      "org_name": "Bernstein Public Policy GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001191/90972",
+      "regulatory_project_title": "Tabakerzeugnisgesetz/ Tabakerzeugnisverordnung",
+      "sending_date": "2026-11-26",
+      "upload_date": "2026-12-23",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/a0/9c/898308/Stellungnahme-Gutachten-SG2612230090.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612230090",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612230090",
+      "summary": "Die <b>Bernstein Group</b> berät British American Tobacco (BAT) und <b>fordert eine Regulierung von tabakfreien Nikotinbeuteln</b>. Ein unregulierter Markt führe zu Steuerausfällen und fehlendem Verbraucherschutz. Eine klare gesetzliche Grundlage und ein einheitlicher Ordnungsrahmen könnten den Schwarzmarkt eindämmen. Das Bundesinstitut für Risikobewertung (BfR) habe festgestellt, dass alternative Produkte <b>weniger Schadstoffe als Tabakkugaretten</b> enthalten. Die <b>Integration von Nikotinbeuteln in den deutschen Rechtsrahmen</b> soll zudem Investitionen und Arbeitsplätze sichern.",
+      "register_description": "BAT setzt sich für ein angemessenes Produktregelwerk für klassische Tabakerzeugnisse, E-Zigaretten und neuartige Produkte ein, das auf anerkannten technischen Standards und wissenschaftlichen Fakten basiert. Weitere Verschärfungen für Zigarette und Feinschnitt-Tabak lehnen wir ab, da damit insbesondere weitere Anreize für den illegalen Tabakmarkt geschaffen würden. Mit Blick auf neuartige Erzeugnisse befürworten wir eine Regulierung nach Schadenspotential (Tobacco Harm Reduction), d. h. je weniger schädlich ein Produkt ist, umso geringer soll es reguliert werden. Wir setzen uns für eine Regulierung von tabakfreien Nikotinbeuteln im deutschen Tabakrecht ein, die sich am erprobten Regelungsregime der E-Zigarette anlehnen sollte.",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument betrifft die Tabak- und Nikotinpolitik (Nikotinbeutel, E-Zigaretten) und berührt keine energiewirtschaftlichen Themenfelder der Unterabteilung IIIA (wie EU-Energiepolitik, Versorgungssicherheit, Strommarkt oder Erneuerbare Energien).",
+      "summary_quelle": "pdf_scan",
+      "abweichung": true,
+      "abweichung_hinweis": "Das Dokument behandelt die Regulierung von Nikotinbeuteln und E-Zigaretten aus gesundheits- und wirtschaftspolitischer Sicht, was nicht unter die energiewirtschaftlichen Zuständigkeiten der Unterabteilung IIIA fällt.",
+      "abweichung_thema": "Regulierung von Nikotinbeuteln",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R001191",
+      "org_name": "Bernstein Public Policy GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001191/90972",
+      "regulatory_project_title": "Tabakerzeugnisgesetz/ Tabakerzeugnisverordnung",
+      "sending_date": "2026-10-27",
+      "upload_date": "2026-12-23",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/df/c1/898306/Stellungnahme-Gutachten-SG2612230089.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612230089",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612230089",
+      "summary": "Die <b>British American Tobacco</b> (BAT) <b>begruesst</b> in einem Schreiben an Abgeordnete die politische Debatte zur <b>Regulierung</b> von tabakfreien <b>Nikotinbeuteln</b>. Der aktuelle Zustand mit fehlendem Jugendschutz und unklaren Inhaltsstoffen wird kritisiert. Die Warten auf eine europäische Regelung über die Tabaksteuerrichtlinie wird als zu langsam abgelehnt, da sie den unregulierten Zustand verlängern würde. Das Bundesministerium der Finanzen habe in einem Regierungsentwurf bereits die Möglichkeit einer Besteuerung und Regulierung aufgezeigt. BAT fordert eine zeitnahe, kontrollierbare nationale Regulierung des Vertriebs zum Schutz von Kindern und Jugendlichen. Das Unternehmen verweist auf die Bereitschaft zur Investition in einen geregelten deutschen Markt mit verbindlichem Jugendschutz.",
+      "register_description": "BAT setzt sich für ein angemessenes Produktregelwerk für klassische Tabakerzeugnisse, E-Zigaretten und neuartige Produkte ein, das auf anerkannten technischen Standards und wissenschaftlichen Fakten basiert. Weitere Verschärfungen für Zigarette und Feinschnitt-Tabak lehnen wir ab, da damit insbesondere weitere Anreize für den illegalen Tabakmarkt geschaffen würden. Mit Blick auf neuartige Erzeugnisse befürworten wir eine Regulierung nach Schadenspotential (Tobacco Harm Reduction), d. h. je weniger schädlich ein Produkt ist, umso geringer soll es reguliert werden. Wir setzen uns für eine Regulierung von tabakfreien Nikotinbeuteln im deutschen Tabakrecht ein, die sich am erprobten Regelungsregime der E-Zigarette anlehnen sollte.",
+      "recipients": [
+        "BMLEH"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument betrifft Verbraucherschutz, Gesundheits- und Tabakrecht bezueglich Nikotinbeuteln und weist keinen Bezug zu den Energierechts- oder Energiewende-Themenfeldern der Unterabteilung IIIA auf.",
+      "summary_quelle": "pdf_scan",
+      "abweichung": true,
+      "abweichung_hinweis": "Das Dokument behandelt die Regulierung von tabakfreien Nikotinbeuteln und schadensreduzierten Nikotinprodukten.",
+      "abweichung_thema": "Regulierung Nikotinbeutel",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R001191",
+      "org_name": "Bernstein Public Policy GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001191/90972",
+      "regulatory_project_title": "Tabaksteuerrichtlinie",
+      "sending_date": "2026-10-29",
+      "upload_date": "2026-12-23",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/35/02/898312/Stellungnahme-Gutachten-SG2612230087.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612230087",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612230087",
+      "summary": "Das Unternehmen Bernstein Public Policy <b>empfiehlt</b> in einem Positionspapier für BAT, die <b>Besteuerung tabakfreier Nikotinbeutel</b> in Deutschland frühzeitig und eigenständig einzuführen. Die Bundesregierung solle nicht das Ergebnis des europäischen Verfahrens zur Tobacco Excise Directive (TED) abwarten. Durch ein Abwarten würden erhebliche Steuereinnahmen ungenutzt gelassen, die der Wissenschaftliche Dienst des Deutschen Bundestages für die Jahre 2027 bis 2029 auf bis zu 2,2 Milliarden Euro beziffert. Eine nationale Regelung könne sich am absehbaren europäischen Rahmen orientieren und diesen bereits umsetzen. Die <b>Besteuerung</b> müsse mit einer angemessenen <b>Produktregulierung</b> einhergehen, um den illegalen Handel einzudämmen und Rechtssicherheit zu schaffen. Ein konkreter gesetzlicher Anknüpfungspunkt biete sich im Rahmen der ohnehin anstehenden Überarbeitung der Tabaksteuer an.",
+      "register_description": "Zur Überarbeitung der TabStRL liegt bislang kein Entwurf der EU-Kommission vor. Mit der Vorlage müsste den aktuellen Marktentwicklungen im Bereich der Tabak- und Nikotinerzeugnisse Rechnung getragen werden. Die geltenden Vorschriften sehen keine Besteuerung der neuartigen Erzeugnisse wie E-Zigaretten, Tabakerhitzern und Nikotinbeuteln vor. Neben einer angemessenen Anpassung der EU-Mindestverbrauchsteuersätze für klassische Tabakwaren sollte eine überarbeitete Richtlinie eine harmonisierte Besteuerung bei den neuartigen, Produkten nach Schadenspotential (Tobacco Harm Reduction-Ansatz) einführen.",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument behandelt ausschließlich die Besteuerung und Regulierung von tabakfreien Nikotinbeuteln (Tabaksteuerrichtlinie/TED). Dies fällt nicht in die Zuständigkeitsbereiche der Unterabteilung IIIA des BMWK (EU-Energiepolitik, Strommarkt, Erneuerbare Energien, Versorgungssicherheit etc.).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R007787",
+      "org_name": "FINN GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R007787/81942",
+      "regulatory_project_title": "Förderung sozialer klimafreundlicher Mobilität (Kauf und Leasing)",
+      "sending_date": "2026-12-15",
+      "upload_date": "2026-12-23",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/dc/8e/898355/Stellungnahme-Gutachten-SG2612230065.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612230065",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612230065",
+      "summary": "Das Unternehmen FINN <b>fordert die Einbeziehung von Auto-Abos</b> in die staatliche E-Auto-Förderung, um Klimaziele im Verkehr nicht zu gefährden. Derzeit schließt die Förderrichtlinie leasingähnliche Modelle aus, obwohl diese Mindesthaltedauern von 36 Monaten erfüllen. FINN warnt vor einem potenziellen Ausfall von rund 530.000 E-Autos im Auto-Abo-Segment bei einem Ausschluss. Auto-Abos bieten durch monatliche All-inclusive-Raten einen niedrigschwelligen und risikoreduzierten Zugang für einkommensschwächere Haushalte. Zur Umsetzung der Forderung soll das Wort Auto-Abo in der Richtlinie ergänzt und die Zulassung auf den Provider ermöglicht werden. Die Maßnahme würde den Absatz deutscher Hersteller stützen und die Marktdurchdringung der Elektromobilität beschleunigen.",
+      "register_description": "Die Bundesregierung hat sich für eine einkommensabhängige staatliche Förderung für Privathaushalte im Bereich des Leasings von E-Autos ausgesprochen. Die geplante Förderung soll Privatleute beim Kauf oder beim Leasing eines erstmals im Inland zugelassenen Neufahrzeugs der EU-Fahrzeugklasse M1 mit rein batterieelektrischem Antrieb oder Plug-in-Hybrid-Antrieb unterstützen. Die festgelegte Einkommensgrenze liegt bei 80.000 Euro Haushaltsjahreseinkommen netto. Die Ausgestaltung des Förderprogramms wird laut Bundesumweltministerium derzeit finalisiert. Das Programm soll schnellstmöglich im Jahr 2026 – vorbehaltlich der beihilferechtlichen Genehmigung der Europäischen Kommission – starten.",
+      "recipients": [
+        "BMUKN",
+        "BMV"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument betrifft die Ausgestaltung der staatlichen E-Auto-Förderung (Leasingähnliche Modelle/Auto-Abos), welche verkehrs- und kaufkraftbezogen ist, jedoch keine unmittelbare Relevanz für die in der Unterabteilung IIIA verankerten kernenergierechtlichen oder strommarktbezogenen Spezialthemen aufweist.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R002171",
+      "org_name": "American Express Europe S.A. (Germany branch)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002171/90954",
+      "regulatory_project_title": "Fragmentierung des europäischen Zahlungsverkehrsmarkts verhindern",
+      "sending_date": "2026-12-18",
+      "upload_date": "2026-12-23",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/f9/3c/898076/Stellungnahme-Gutachten-SG2612230062.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612230062",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612230062",
+      "summary": "American Express <b>begrüßt</b> das Vorhaben der Bundesregierung zur Stärkung bargeldloser Zahlungen und bittet um eine Gesprächsanfrage zur nationalen Umsetzung von PSR und PSD3. Das Unternehmen <b>setzt sich für die Ausweitung des Surcharging-Verbots</b> auf sämtliche Kartenzahlungen ein. Bislang sind Zahlungsaufschläge nur für bestimmte Vier-Parteien-Systeme wie Visa und Mastercard gesetzlich verboten, während für andere Karten wie American Express Zusatzgebühren erhoben werden können. Diese Ausnahmeregelung benachteilige Verbraucher und führe zu ungleichen Wettbewerbsbedingungen. Eine entsprechende Anpassung des § 270a BGB im Rahmen der nationalen Gesetzgebung soll für ein einheitliches Verbot sorgen. Ein solches Verbot würde die Wahlfreiheit und Preistransparenz für Verbraucher stärken, faire Wettbewerbsbedingungen schaffen und Innovationen im Zahlungsverkehr fördern. Zur Untermauerung bietet das Unternehmen an, die Erfahrungen aus Australien einzubringen, wo ein Surcharging-Verbot seit 2026 wieder einheitlich gilt.",
+      "register_description": "Amex begrüßt die Weiterentwicklung der PSD2 und hat einige Schlüsselprioritäten definiert, an denen sich der Revisionsprozess der PSD2 ausrichten sollte: - Zukunftssichere Anforderungen an die starke Kundenauthentifizierung, um Sicherheit, Komfort und Transparenz wieder ins Gleichgewicht zu bringen, - Sicherstellen, dass die rechtlichen Anforderungen allen Zahlungsarten und Zahlungsdienstnutzern gerecht werden, und - Sicherstellung der regulatorischen und aufsichtlichen Kohärenz in ganz Europa durch die Beseitigung einer fragmentierten Auslegung der rechtlichen Anforderungen. ",
+      "recipients": [
+        "BMF"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument behandelt ausschließlich finanz- und zahlungsverkehrsrechtliche Fragestellungen (PSR/PSD3, Surcharging-Verbot bei Kartenzahlungen, § 270a BGB) und weist keinen Bezug zu den Themenfeldern der Unterabteilung IIIA (Energiepolitik, Strommarkt, Erneuerbare Energien etc.) auf.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R002171",
+      "org_name": "American Express Europe S.A. (Germany branch)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002171/90954",
+      "regulatory_project_title": "Fragmentierung des europäischen Zahlungsverkehrsmarkts verhindern",
+      "sending_date": "2026-12-14",
+      "upload_date": "2026-12-23",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/5a/4d/898072/Stellungnahme-Gutachten-SG2612230059.pdf",
+      "pdf_pages": 1,
+      "sg_number": "SG2612230059",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612230059",
+      "summary": "Die <b>American Express Europe S.A.</b> (Germany branch) bittet um ein <b>Gespräch</b> im Nachgang zur Bundesarbeitsgruppe Digital Finance des Wirtschaftsrats der CDU vom November. Ziel des Austauschs ist es, die aktuellen Entwicklungen im europäischen Zahlungsverkehr im Rahmen der nationalen Umsetzung von <b>PSD3 und PSR</b> zu vertiefen. Das Unternehmen weist darauf hin, dass die Umsetzung die Chance bietet, die Regulierung von Kartenzahlungen in Deutschland zu vereinheitlichen und wettbewerbsverzerrende Praktiken zu beenden. Dabei soll erörtert werden, wie Deutschland ein <b>einheitliches Surcharging-Verbot</b> einführen kann, um faire Wettbewerbsbedingungen zu schaffen und den Verbraucherschutz zu stärken. Ergänzend möchte das Unternehmen seine <b>Erfahrungen aus Australien</b> einbringen, wo nach jahrelanger Erlaubnis von Zahlungsaufschlägen im Jahr 2026 wieder ein Verbot in Kraft getreten ist. Abschließend wird ein persönlicher <b>Gesprächstermin</b> für den Beginn des kommenden Jahres vorgeschlagen.",
+      "register_description": "Amex begrüßt die Weiterentwicklung der PSD2 und hat einige Schlüsselprioritäten definiert, an denen sich der Revisionsprozess der PSD2 ausrichten sollte: - Zukunftssichere Anforderungen an die starke Kundenauthentifizierung, um Sicherheit, Komfort und Transparenz wieder ins Gleichgewicht zu bringen, - Sicherstellen, dass die rechtlichen Anforderungen allen Zahlungsarten und Zahlungsdienstnutzern gerecht werden, und - Sicherstellung der regulatorischen und aufsichtlichen Kohärenz in ganz Europa durch die Beseitigung einer fragmentierten Auslegung der rechtlichen Anforderungen. ",
+      "recipients": [
+        "BMF"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument behandelt ausschließlich finanzmarktrelevante Regelungen zum Zahlungsverkehr (PSR/PSD3, Surcharging-Verbot bei Kartenzahlungen) und betrifft keine Themenfelder der Energiepolitik oder der Unterabteilung IIIA des BMWK.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R002171",
+      "org_name": "American Express Europe S.A. (Germany branch)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002171/90954",
+      "regulatory_project_title": "Fragmentierung des europäischen Zahlungsverkehrsmarkts verhindern",
+      "sending_date": "2026-09-02",
+      "upload_date": "2026-12-23",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/bd/d4/898070/Stellungnahme-Gutachten-SG2612230054.pdf",
+      "pdf_pages": 8,
+      "sg_number": "SG2612230054",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612230054",
+      "summary": "Das Unternehmen <b>American Express begrüßt</b> in seiner Stellungnahme zur Revision von PSD3 und PSR1 die<b>Weiterentwicklung der Zahlungsdiensterichtlinien</b> und hat mehrere Schlüsselprioritäten definiert. Das Unternehmen <b>unterstützt</b> ein<b>vollständiges EU-weites Verbot von Aufschlägen</b> (Surcharging) für alle Kartentransaktionen zur Schaffung fairer Wettbewerbsbedingungen. Zudem wird die<b>Einbeziehung von Verhaltensbiometrie</b> in den Transaktionsrisikomanagement-Faktor für die starke Kundenauthentifizierung befürwortet. Bezüglich der Betrugsprävention schließt sich das Unternehmen der Position des Europäischen Parlaments an, um Organisationen und Plattformen<b>über gemeinsame Haftungsregeln</b> in die Pflicht zu nehmen. Im Bereich Open Banking plädiert das Unternehmen für die Einhaltung der Definition von Zahlungskonten gemäß der Rechtsprechung des Europäischen Gerichtshofs zur<b>Vermeidung von Marktfragmentierung</b>. Hinsichtlich der Kreditvergabe fordert American Express die<b>Beibehaltung des Status quo</b> beim grenzüberschreitenden Kredit-Passporting für eine 12-Monats-Frist.",
+      "register_description": "Amex begrüßt die Weiterentwicklung der PSD2 und hat einige Schlüsselprioritäten definiert, an denen sich der Revisionsprozess der PSD2 ausrichten sollte: - Zukunftssichere Anforderungen an die starke Kundenauthentifizierung, um Sicherheit, Komfort und Transparenz wieder ins Gleichgewicht zu bringen, - Sicherstellen, dass die rechtlichen Anforderungen allen Zahlungsarten und Zahlungsdienstnutzern gerecht werden, und - Sicherstellung der regulatorischen und aufsichtlichen Kohärenz in ganz Europa durch die Beseitigung einer fragmentierten Auslegung der rechtlichen Anforderungen. ",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument behandelt ausschließlich Finanzmarktregulierung, Zahlungsdienste und Bankenrecht (PSD3/PSR1, starke Kundenauthentifizierung, Betrugsprävention) und hat keinen Bezug zur Energiepolitik der Unterabteilung IIIA.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R001169",
+      "org_name": "Bundesverband Öffentlicher Banken Deutschlands e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001169/90949",
+      "regulatory_project_title": "Vorschläge zur Ausgestaltung des digitalen Euro (VO-E EU-Kommission zum digitalen Euro)",
+      "sending_date": "2026-12-08",
+      "upload_date": "2026-12-23",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/a2/97/897845/Stellungnahme-Gutachten-SG2612230034.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612230034",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612230034",
+      "summary": "Der Bundesverband Öffentlicher Banken Deutschlands e.V. <b>begrüßt</b> im Rahmen der Trilog-Verhandlungen zum digitalen Euro die Fokussierung auf internationale Debitkartenzahlverfahren bei einer No-Worse-Off-Klausel und fordert eine <b>wirtschaftlich tragfähige Vergütungsstruktur</b>. Die Organisation <b>kritisiert</b> die geplante <b>Entgeltfreiheit für Kleinbetragszahlungen</b> und Offline-Transaktionen, da dies zu Wettbewerbsverzerrungen und Stückkostenbelastungen führt. Beim Open Funding wird eine freiwillige Option auf Basis vertraglicher Vereinbarungen befürwortet. Ein dauerhaftes Haltelimit für Unternehmen wird als grundlegender Systemwechsel abgelehnt, der erhebliche Risiken für Bankeinlagen und Refinanzierung birgt. Zudem wird gefordert, dass die Aufgaben von Designated PSPs auf freiwilliger Basis über ein diskriminierungsfreies Auswahlverfahren mit <b>kostendeckender Vergütung</b> erfolgen.",
+      "register_description": "Konstruktive Begleitung zur Einführung eines digitalen Euros durch Einbringung folgender Kernvorschläge zum Zielbild des digitalen Euros: 1) Der digitale Euro sollte als Pendant zum Bargeld ausgestaltet sein; 2) Die EZB sollte den digitalen Euro als reines Zahlungsmittel emittieren, nicht als Zahlverfahren; 3) Der digitale Euro darf nicht der Wertaufbewahrung dienen; 4) Digitaler Euro ist nur mit einem Haltelimit sicher und wirtschaftlich; 5) Annahmeverpflichtung darf bestehende Zahlverfahren nicht benachteiligen; 6) Preise müssen sich im Markt bilden; 7) Der Privatsektor muss angemessen beteiligt werden; 8) Frontend-Dienste müssen der Wahlfreiheit unterliegen; 9) Akzeptanz beim Kunden muss durch Marktanalyse getestet werden. 10) Zeitnahe Einführung einer Wholesale-Settlement-Lösung ",
+      "recipients": [
+        "BMF"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument betrifft ausschliesslich den digitalen Euro und finanzwirtschaftliche Regulierungen des Zahlungsverkehrs, was nicht in die Zuständigkeit der Unterabteilung IIIA (EU-Energiepolitik, Strommarkt, Erneuerbare Energien etc.) fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R001169",
+      "org_name": "Bundesverband Öffentlicher Banken Deutschlands e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001169/90949",
+      "regulatory_project_title": "Vorschläge zur Ausgestaltung des digitalen Euro (VO-E EU-Kommission zum digitalen Euro)",
+      "sending_date": "2026-11-19",
+      "upload_date": "2026-12-23",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/3e/f6/897843/Stellungnahme-Gutachten-SG2612230033.pdf",
+      "pdf_pages": 5,
+      "sg_number": "SG2612230033",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612230033",
+      "summary": "Der Bundesverband Öffentlicher Banken Deutschlands e.V. <b>begrüßt</b> eine realistische und marktgerechte Entgeltmodellstruktur sowie eine <b>stufenweise Einführung</b> des digitalen Euros. Dabei sollten für Art. 17 ausschließlich internationale Consumer-Debitkartensysteme als <b>Vergleichsmaßstab</b> herangezogen und eine eventuelle No-Worse-Off-Klausel rechtssicher begrenzt werden. Eine schrittweise Aktivierung minimiert operative Umsetzungsrisiken, reduziert den Druck auf Entwicklungs- und Testkapazitäten der Kreditinstitute und beugt kurzfristigen Verschiebungen vor. Wesentliche technische und prozessuale Fragen seitens des Eurosystems bleiben auch nach der Verordnung offen, weshalb eine <b>Planungssicherheit</b> und Flexibilität bei der Sequenzierung erforderlich sind. Die Einführung der Offline-Funktionalität sollte sich an der operativen Readiness und dem tatsächlichen Reifegrad orientieren. Ein Start mit einfachen Einzelkonten begrenzt den technischen Aufwand, da komplexe Gemeinschafts- und Mehrfachkonten zusätzliche Ressourcen erfordern.",
+      "register_description": "Konstruktive Begleitung zur Einführung eines digitalen Euros durch Einbringung folgender Kernvorschläge zum Zielbild des digitalen Euros: 1) Der digitale Euro sollte als Pendant zum Bargeld ausgestaltet sein; 2) Die EZB sollte den digitalen Euro als reines Zahlungsmittel emittieren, nicht als Zahlverfahren; 3) Der digitale Euro darf nicht der Wertaufbewahrung dienen; 4) Digitaler Euro ist nur mit einem Haltelimit sicher und wirtschaftlich; 5) Annahmeverpflichtung darf bestehende Zahlverfahren nicht benachteiligen; 6) Preise müssen sich im Markt bilden; 7) Der Privatsektor muss angemessen beteiligt werden; 8) Frontend-Dienste müssen der Wahlfreiheit unterliegen; 9) Akzeptanz beim Kunden muss durch Marktanalyse getestet werden. 10) Zeitnahe Einführung einer Wholesale-Settlement-Lösung ",
+      "recipients": [
+        "BMF"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument betrifft die Einführung und Ausgestaltung des digitalen Euros (Finanzmarkt- und Währungspolitik). Dies fällt nicht in die Zuständigkeit der Unterabteilung IIIA des BMWK (Energiepolitik, Strommarkt, Erneuerbare Energien).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R001235",
+      "org_name": "Association for Financial Markets in Europe (AFME)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001235/90934",
+      "regulatory_project_title": "Reform der europäischen Einlagensicherung: Ausgestaltung des Single Deposit Insurance Mechanism (SDIM)",
+      "sending_date": "2026-12-17",
+      "upload_date": "2026-12-23",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/b4/e4/897787/Stellungnahme-Gutachten-SG2612230029.pdf",
+      "pdf_pages": 7,
+      "sg_number": "SG2612230029",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612230029",
+      "summary": "Die <b>Association for Financial Markets in Europe (AFME)</b> <b>unterstützt</b> in einer Stellungnahme die Diskussionen zum neuen Vorschlag für einen <b>Single Deposit Insurance Mechanism (SDIM)</b> und betont die Notwendigkeit von Marktintegration und Wettbewerbsfähigkeit des Bankensektors. Der Verband fordert, dass das SDIM für die Industrie <b>kostenneutral</b> sein und keine doppelten Beiträge für getrennte Zweckbestimmungen erfordern muss. Institute unter dem Einheitlichen Abwicklungsmechanismus (SRM) sollten nicht zur Auffüllung nationaler Einlagensicherungssysteme herangezogen werden. Zudem verlangt die AFME eine klare Trennung der Rollen zwischen Behörden sowie die Schaffung von grenzüberschreitenden Liquiditäts- und Kapitalregeln. Weitere Forderungen umfassen die Berücksichtigung des Verursacherprinzips bei künftigen Beiträgen sowie die Begleitung des SDIM durch eine <b>Vereinfachung der Aufsichts- und Abwicklungsstruktur</b>.",
+      "register_description": "AFME bringt sich mit der Stellungnahme in die Diskussion über die Ausgestaltung des Single Deposit Insurance Mechanism (SDIM) im Vorfeld des erwarteten Legislativpakets der Europäischen Kommission zur Wettbewerbsfähigkeit des europäischen Bankensektors ein. Im Mittelpunkt der Stellungnahme stehen die Vereinfachung der Einlagensicherung, der Erhalt des Schutzniveaus für Einleger und der Abbau grenzüberschreitender Hindernisse im Bankgeschäft. AFME setzt sich zudem für eine Abgrenzung der Zuständigkeiten zwischen den europäischen und nationalen Abwicklungsbehörden sowie den jeweiligen Sicherungssystemen ein. Die Einführung des SDIM sollte keine zusätzlichen Beiträge der Banken erfordern.",
+      "recipients": [
+        "BMF"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_DOMESTIC_MARKET",
+          "label": "EU-Binnenmarkt"
+        },
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument betrifft die Finanzmarktregulierung und die Ausgestaltung eines europäischen Einlagensicherungssystems (SDIM). Dies berührt keines der in der Zuständigkeit der Unterabteilung IIIA (BMWE) liegenden Themenfelder wie EU-Energiepolitik, Versorgungssicherheit Strom, Strommarktdataign, Kraftwerke, nationale erneuerbare Energien oder Klimaschutz/Energiewende.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R007787",
+      "org_name": "FINN GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R007787/81942",
+      "regulatory_project_title": "Förderung sozialer klimafreundlicher Mobilität (Kauf und Leasing)",
+      "sending_date": "2026-10-07",
+      "upload_date": "2026-12-23",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/77/45/898353/Stellungnahme-Gutachten-SG2612230026.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612230026",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612230026",
+      "summary": "Das Unternehmen FINN <b>begrüßt das Förderprogramm für Elektroautos</b> der Bundesregierung grundsätzlich. Da das gesetzte Ziel von 800.000 Förderanträgen bei bisher rund 100.000 erteilten Zusagen mit dem aktuellen Tempo nicht erreichbar ist, wird eine <b>Überarbeitung der Richtlinie</b> vorgeschlagen. FINN schlägt vor, <b>Auto Abos als förderfähigen Vertriebskanal</b> in die Richtlinie aufzunehmen. Ein Auto-Abo-Vertrag weist den privaten Nutzer eindeutig aus, ordnet ihm das Fahrzeug zu und legt die vertragliche Laufzeit fest. Durch die Einbeziehung könnten mehr Menschen für den Umstieg auf ein Elektrofahrzeug gewonnen und die vorhandenen Fördermittel besser ausgeschöpft werden.",
+      "register_description": "Die Bundesregierung hat sich für eine einkommensabhängige staatliche Förderung für Privathaushalte im Bereich des Leasings von E-Autos ausgesprochen. Die geplante Förderung soll Privatleute beim Kauf oder beim Leasing eines erstmals im Inland zugelassenen Neufahrzeugs der EU-Fahrzeugklasse M1 mit rein batterieelektrischem Antrieb oder Plug-in-Hybrid-Antrieb unterstützen. Die festgelegte Einkommensgrenze liegt bei 80.000 Euro Haushaltsjahreseinkommen netto. Die Ausgestaltung des Förderprogramms wird laut Bundesumweltministerium derzeit finalisiert. Das Programm soll schnellstmöglich im Jahr 2026 – vorbehaltlich der beihilferechtlichen Genehmigung der Europäischen Kommission – starten.",
+      "recipients": [
+        "BMUKN"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument behandelt die Einbeziehung von Auto Abos in die E-Auto-Förderung, was primär verkehrs- und wirtschaftspolitische Aspekte der Automobilbranche betrifft und keinen direkten Bezug zu den energiepolitischen Themenfeldern der Unterabteilung IIIA (wie EU-Energiepolitik, Strommarktdesign oder Erneuerbare Energien) aufweist.",
+      "summary_quelle": "pdf_scan",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R001334",
+      "org_name": "bvse - Bundesverband Sekundärrohstoffe und Entsorgung e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001334/90931",
+      "regulatory_project_title": "Einführung einer Kunststoffverpackungssteuer",
+      "sending_date": "2026-10-12",
+      "upload_date": "2026-12-23",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/c2/77/897665/Stellungnahme-Gutachten-SG2612230017.pdf",
+      "pdf_pages": 3,
+      "sg_number": "SG2612230017",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612230017",
+      "summary": "Der Bundesverband Sekundärrohstoffe und Entsorgung e.V. <b>kritisiert die geplante Kunststoffverpackungssteuer</b> und fordert die Bundesregierung auf, stattdessen gemeinsame Instrumente zur <b>Stärkung der Kreislaufwirtschaft</b> weiterzuentwickeln. Nach Ansicht des Verbandes setzt eine pauschale Belastung des Werkstoffs Kunststoff <b>falsche ökologische Anreize</b> und gefährdet die Recyclingfähigkeit von Verpackungen. Zudem befindet sich die Kunststoffrecyclingbranche in einer angespannten wirtschaftlichen Lage mit einem unzureichenden Absatz von Rezyklaten. Sollte die Steuer dennoch eingeführt werden, muss der eingesetzte Rezyklatanteil nach<b> Forderung</b> des Verbandes von Beginn an <b>vollständig von der Steuer ausgenommen</b> werden. Eine zusätzliche Belastung würde den Standort Deutschland schwächen und im Widerspruch zum Aufbau hochwertiger Recyclingkapazitäten stehen. Als zielgerichtetes Instrument steht stattdessen bereits die <b>Ökomodulierung der Herstellerverantwortung</b> zur Verfügung.",
+      "register_description": "Der bvse e.V. sieht die geplante Einführung einer Kunststoffverpackungssteuer kritisch. Diese schafft noch keine Kreislaufwirtschaft. Wir fordern die Bundesregierung auf, von der Einführung abzusehen und stattdessen gemeinsame mit der Recyclingwirtschaft Instrumente weiterzuentwicklen, die nachweislich zu mehr Recyclinglingfähigkeit, einem höheren Rezyklateinsatz und einer Stärkung der deutschen Recyclingwirtschaft führen.",
+      "recipients": [
+        "BKAmt"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ECONOMY_COMPETITION_LAW",
+          "label": "Wettbewerbsrecht"
+        }
+      ],
+      "priority": 3,
+      "gemini_relevanz": "Das Dokument befasst sich mit einer geplanten Kunststoffverpackungssteuer und abfallwirtschaftlichen Aspekten der Recyclingindustrie. Dies berührt keines der in der Unterabteilung IIIA des BMWK bearbeiteten Themenfelder (EU-Energiepolitik, Versorgungssicherheit Strom, Strommarktdesign, Erneuerbare Energien national, Klimaschutz, Energiepreise etc.).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R001334",
+      "org_name": "bvse - Bundesverband Sekundärrohstoffe und Entsorgung e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001334/90931",
+      "regulatory_project_title": "Gesetz zur Ablösung des Abfallverbringungsgesetzes",
+      "sending_date": "2026-11-09",
+      "upload_date": "2026-12-23",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/83/ab/897663/Stellungnahme-Gutachten-SG2612230016.pdf",
+      "pdf_pages": 5,
+      "sg_number": "SG2612230016",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612230016",
+      "summary": "Der Bundesverband Sekundärrohstoffe und Entsorgung e.V. <b>kritisiert</b> den Gesetzentwurf zur Ablösung des Abfallverbringungsgesetzes und <b>fordert</b> eine strikte 1:1-Umsetzung der europäischen Abfallverbringungsverordnung ohne nationale Verschärfungen. Es wird <b>bemängelt</b>, dass die verpflichtende Nutzung des fehlerhaften Digital Waste Shipment Systems (DIWASS) zu erheblichen Mehrkosten, logistischen Problemen und unberechenbaren Bußgeldrisiken für Transportunternehmen führt. Zudem wird <b>kritisiert</b>, dass Verantwortlichkeiten für die digitale Bereitstellung und Fristen für die Entgegennahme im Entwurf über die EU-Vorgaben hinausgehen. Die Ausweitung von Bußgelstatbeständen auf rein formale Verstöße oder Fristüberschreitungen bei der Verwertung wird <b>abgelehnt</b>, da dies die Wettbewerbsfähigkeit der deutschen Recyclingwirtschaft schwächt.",
+      "register_description": "Grundsätzlich sieht der bvse e.V. die Notwendigkeit, das Abfallverbringungsgesetz an die nun geltende Abfallverbringungsverordnung (EU) 2024/1157 anzupassen. Allerdings ist es aus Sicht der Verbandes zwingend erforderlich, die europarechtlichen Vorgaben nicht über das unionsrechtlich erforderliche Mindestmaß hinaus umsetzen. Wir können nicht akzeptieren, dass euroopäische Vorgaben immer wieder durch zusätzliche nationale Regelungen verschärft werden. Das Gesetzesentwurf sollte entsprechend angepasst werden. ",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ECONOMY_COMPETITION_LAW",
+          "label": "Wettbewerbsrecht"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        },
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument behandelt ausschließlich abfallrechtliche Vorschriften und die Umsetzung der europäischen Abfallverbringungsverordnung (Digital Waste Shipment System, Bußgeldvorschriften). Es besteht kein Bezug zu den Themenfeldern der Unterabteilung IIIA des BMWK (Energiepolitik, Strommarkt, Netze, Erneuerbare Energien etc.).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R007167",
+      "org_name": "BALANCE Erneuerbare Energien GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R007167/90932",
+      "regulatory_project_title": "Änderung des Energiewirtschaftsgesetzes zur Umsetzung EU RL 2024/1788",
+      "sending_date": "2026-10-26",
+      "upload_date": "2026-12-23",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/07/08/897646/Stellungnahme-Gutachten-SG2612230014.pdf",
+      "pdf_pages": 4,
+      "sg_number": "SG2612230014",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612230014",
+      "summary": "Die BALANCE Erneuerbare Energien GmbH <b>schlägt gemeinsam</b> mit Branchenvertretern die Einführung von <b>Biomethanregionen</b> als regionales Steuerungsinstrument für die Gasnetztransformation vor. Ziel des Vorschlags ist eine wettbewerbsfähige und defossilisierte Gasversorgung bei minimalen Systemkosten. Durch einen transparenten Prüfprozess anhand messbarer Kriterien soll die kosteneffiziente Integration erneuerbarer Gase sichergestellt werden. Das Konzept sieht eine <b>Anschlussgarantie</b> für Biomethan-Erzeuger von 20 Jahren vor. Zudem wird eine engere Abstimmung zwischen Verteilernetzbetreibern und vorgelagerten Netzebenen gefordert. Die Netzabschnitte in Biomethanregionen sollen weiterhin Bestandteil der europäischen Verbund-Gasinfrastruktur bleiben. Das Dokument betont, dass formelle Hürden aus bisherigen Langfristszenarien aufgehoben werden müssen.",
+      "register_description": "Die Interessenvertretung ggü. dem bisherigen Ref.-E. kritisiert, dass der Entwurf zentrale Ziele der EU-Gasbinnenmarktrichtlinie verfehlt und die Zukunft der Biomethanproduktion in Deutschland gefährdet.\r\n\r\nDie zentralen Forderungen lauten:\r\n\r\n- Die konsequente Ausrichtung der Gesetzgebung an den europäischen Klimazielen und die Förderung erneuerbarer Gase.\r\n- Die Sicherstellung von Versorgungssicherheit, Dekarbonisierung und Investitionsschutz für Biogasanlagen.\r\n- Die Forderung, dass wirtschaftliche Interessen der Netzbetreiber nicht über Gemeinwohl und Energieeffizienz gestellt werden dürfen.\r\n- Klare Vorgaben für Anschluss- und Nutzungskosten sowie Schutz vor willkürlicher Netztrennung.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument behandelt ausschließlich Fragen der Gasnetztransformation, des Gasnetzzugangs für Biomethan und der Biomethanregionen. Gasspeicher und Gasinfrastruktur sind gemäß den Arbeitsfeldern der Unterabteilung IIIA (BMWE) explizit als nicht relevant eingestuft.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R008120",
+      "org_name": "BALANCE Beteiligungsmanagement GmbH & Co. KG",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R008120/90930",
+      "regulatory_project_title": "Änderung des Energiewirtschaftsgesetzes zur Umsetzung EU RL 2024/1788",
+      "sending_date": "2026-10-26",
+      "upload_date": "2026-12-23",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/07/fd/897635/Stellungnahme-Gutachten-SG2612230013.pdf",
+      "pdf_pages": 4,
+      "sg_number": "SG2612230013",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612230013",
+      "summary": "Die <b>BALANCE Beteiligungsmanagement GmbH & Co. KG</b> schlägt im Rahmen eines gemeinsamen Vorschlags von Netzbetreibern und Biomethanproduzenten die Einführung von <b>Biomethanregionen</b> zur regionalen Steuerung der Gasnetztransformation vor. Ziel ist ein wettbewerbsfähiges und langfristig defossilisiertes Gassystem zu geringen Systemkosten durch eine kosteneffiziente Integration erneuerbarer Gase. Das Konzept sieht vor, dass Biomethanregionen als Basis für einen <b>privilegierten Netzzugang</b> sowie eine langfristige Anschlussgarantie für Erzeuger von 20 Jahren dienen. Der vorgeschlagene transparente Prüfprozess stützt sich auf messbare Kriterien zu Potenzialen, Transport und Verbrauch. Zudem wird gefordert, die regionalen Planungs- und Steuerungsprozesse eng mit den bestehenden Netzentwicklungsplanungen zu verzahnen.",
+      "register_description": "Die Interessenvertretung ggü. dem bisherigen Ref.-E. kritisiert, dass der Entwurf zentrale Ziele der EU-Gasbinnenmarktrichtlinie verfehlt und die Zukunft der Biomethanproduktion in Deutschland gefährdet.\r\n\r\nDie zentralen Forderungen lauten:\r\n- Die konsequente Ausrichtung der Gesetzgebung an den europäischen Klimazielen und die Förderung erneuerbarer Gase.\r\n- Die Sicherstellung von Versorgungssicherheit, Dekarbonisierung und Investitionsschutz für Biogasanlagen.\r\n- Die Forderung, dass wirtschaftliche Interessen der Netzbetreiber nicht über Gemeinwohl und Energieeffizienz gestellt werden dürfen.\r\n- Klare Vorgaben für Anschluss- und Nutzungskosten sowie Schutz vor willkürlicher Netztrennung.\r\n",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument behandelt ausschließlich Fragen der Gasnetztransformation, des Gasnetzzugangs und der Biomethaneinspeisung im Rahmen der Gasbinnenmarktrichtlinie. Gemäß den Richtlinien des BMWK fallen Gasspeicher und spezifische Gasnetzinfrastrukturthemen nicht in den Zuständigkeitsbereich der Unterabteilung IIIA (Schwerpunkt Strom und EU-Energiepolitik).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R000952",
+      "org_name": "Deutscher Anwaltverein e.V. ",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000952/90928",
+      "regulatory_project_title": "Der DAV äußert seine Kritik hinsichtlich des Verordnungsvorschlags der EU-Kommission zur Ausweitung der Befugnisse von Europol. ",
+      "sending_date": "2026-12-17",
+      "upload_date": "2026-12-23",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/df/c0/897678/Stellungnahme-Gutachten-SG2612230010.pdf",
+      "pdf_pages": 19,
+      "sg_number": "SG2612230010",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612230010",
+      "summary": "Der Deutsche Anwaltverein <b>kritisiert</b> den Verordnungsvorschlag zur Neufassung der Europol-Verordnung als rechtsstaatlich bedenklich. Die Reform baue die europäische Polizeibehörde zu einem umfassenden Datendrehkreuz aus und weite operative Befugnisse massiv aus. Gleichzeitig unterbleibe eine entsprechende Stärkung von Verteidigungsrechten und Waffengleichheit. Der DAV fordert verbindliche Standards für den Schutz anwaltlicher Vertraulichkeit bei der Datenverarbeitung. Zudem müssten unter Verletzung von Grundrechten gewonnene Ergebnisse von der Beweisverwertung ausgeschlossen werden. Betroffenen Personen und ihrer Verteidigung müsse ein effektiver und unabhängiger Rechtsschutz eingeräumt werden. Schließlich wird ein umfassender strafprozessualer Akten- und Informationszugang für die Verteidigung gefordert.",
+      "register_description": "\r\nDer DAV sieht die durch den Kommissionvorschlag zur erheblichen Ausweitung der Befugnisse die Agentur der Europäischen Union für die Zusammenarbeit auf dem Gebiet der Strafverfolgung (Europol) und die zunehmende Zentralisierung und Automatisierung der polizeilichen Datenverarbeitung kritisch und mahnt vor Schwächung entsprechender Verteidigungsrechte und Waffengleichheit.\r\n",
+      "recipients": [
+        "BMJV",
+        "BMI",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument betrifft die EU-Strafverfolgung und den Vorschlag zur Neufassung der Europol-Verordnung. Dies fällt nicht in die Themenfelder der Unterabteilung IIIA (BMWE), welche sich auf EU-Energiepolitik, Versorgungssicherheit Strom, Strommarkt, Kraftwerke, erneuerbare Energien (national), Klimaschutz und Energiewende, Energiepreise sowie Energiemonitoring konzentrieren.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R000952",
+      "org_name": "Deutscher Anwaltverein e.V. ",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000952/90928",
+      "regulatory_project_title": "Der DAV sieht Nachbesserungsbedarf bei der Wahrung der Verteidigungsrechte, der Waffengleichheit und der justiziellen Unabhängigkeit Eurojusts.",
+      "sending_date": "2026-12-17",
+      "upload_date": "2026-12-23",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/52/00/897676/Stellungnahme-Gutachten-SG2612230009.pdf",
+      "pdf_pages": 12,
+      "sg_number": "SG2612230009",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612230009",
+      "summary": "Der <b>Deutscher Anwaltverein</b> <b>kritisiert</b> in seiner Stellungnahme zum <b>Vorschlag zur Neufassung der Eurojust-Verordnung</b> erhebliche rechtsstaatliche Defizite und einen Mangel an Verteidigungsrechten. Der Verein bemängelt insbesondere die Vorverlagerung der Befugnisse in ein Stadium ohne konkretes Strafverfahren sowie die vorgesehene Weiterverarbeitung personenbezogener Daten nach einem Freispruch. Zudem fordert er einen <b>effektiven Zugang der Verteidigung</b> zu entlastendem Material bei Eurojust sowie den uneingeschränkten <b>Schutz des Berufsgeheimnisses</b>. Weitere Forderungen umfassen die richterliche Kontrolle von Eilmaßnahmen, klare Standards bei der Datenverarbeitung und wirksame gerichtliche Rechtsbehelfe für betroffene Personen. Das Reformpaket führe zu einer einseitigen Zentralisierung der Strafverfolgung zulasten der Waffengleichheit.",
+      "register_description": "Der DAV hält die angestrebte Stärkung der grenzüberschreitenden justiziellen Zusammenarbeit aus Effizienzgesichtspunkten durch die Neufassung der Eurojust-Verordnung für nachvollziehbar, sieht jedoch erheblichen Nachbesserungsbedarf bei der Wahrung der Verteidigungsrechte, der Waffengleichheit und der justiziellen Unabhängigkeit der europäischen Agentur.",
+      "recipients": [
+        "BMJV",
+        "BMI",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument betrifft die Neufassung der Eurojust-Verordnung im Bereich der grenzüberschreitenden Strafverfolgung und Justizkooperation. Es weist keinen Bezug zu den Energierechtsthemen oder den Zuständigkeitsbereichen der Unterabteilung IIIA des BMWE auf.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
     },
     {
       "register_number": "R004009",
@@ -225,7 +990,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt Kernaspekte der Versorgungssicherheit, des Strommarktdesigns und der Netzregulierung (Redispatch 2.0, Systembetrieb 2030, Netzengpässe), die unmittelbar in den Zuständigkeitsbereich der Unterabteilung IIIA fallen.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001011",
@@ -260,7 +1025,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft das Themenfeld Strommarktdesign und -regulierung sowie Stromerzeugung und Kraftwerke, insbesondere die Gesetzgebung zur Flexibilisierung des Stromsystems.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001011",
@@ -298,7 +1063,7 @@
       "abweichung": true,
       "abweichung_hinweis": "Das Dokument behandelt die bauplanungsrechtliche Privilegierung von Stromspeichern im Rahmen des Stromsystemflexibilitätsgesetzes, nicht die Netzentgeltstruktur.",
       "abweichung_thema": "Bauplanungsrecht für Batteriespeicher",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001011",
@@ -338,7 +1103,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument befasst sich mit der Beschleunigung des Netzausbaus, dem Strommarktdesign und der Regulierung von Verteilnetzbetreibern im Rahmen des EnWG.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001011",
@@ -377,7 +1142,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die Strommarktregulierung, Netzentgelte und netzbezogene Entlastungen, die unmittelbar unter das Themenfeld Strommarktdataign und -regulierung bzw. Erneuerbare Energien/Netzausbau der Unterabteilung IIIA fallen.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001011",
@@ -413,7 +1178,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft das Strommarktdesign und die Regulierung, insbesondere den Redispatch und netztechnische Rahmenbedingungen für Speicher und erneuerbare Energien im Rahmen des EnWG.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001011",
@@ -457,7 +1222,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt Regelungen zum netzlich getriebenen Ausbau von Erneuerbaren Energien und Energiespeichern, insbesondere die Steuerung am Netzverknüpfungspunkt sowie die Integration von Mischstromspeichern und Bezugskapazitäten nach EnWG und EEG.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001011",
@@ -489,7 +1254,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft das Themenfeld Strommarktdesign & -regulierung (Redispatch, Netzoptimierung) und behandelt die aktuelle Konsultation der Übertragungsnetzbetreiber zur Fortentwicklung von Redispatch 2.0 hinsichtlich Co-Location-Speichern.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001011",
@@ -521,7 +1286,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt Kernfragen des Redispatch-Regulierungssystems, des Strommarktdesigns und der Integration von Stromspeichern im Verteilnetz, was direkt in die Zuständigkeit der Unterabteilung IIIA (Strommarktdesign & -regulierung, Versorgungssicherheit) fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001011",
@@ -567,7 +1332,7 @@
       "abweichung": true,
       "abweichung_hinweis": "Das Dokument behandelt: Kleinanlagen-Direktvermarktung und MsbG-Novelle",
       "abweichung_thema": "Kleinanlagen-Direktvermarktung über MsbG",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001011",
@@ -594,7 +1359,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt die praktische Umsetzung von Energy Sharing nach § 42c EnWG, was direkt in das Themenfeld Strommarktdesign & -regulierung und Erneuerbare Energien fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000795",
@@ -621,7 +1386,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument behandelt relevante Themenfelder der Unterabteilung IIIA, insbesondere EU-Energiepreise, Wettbewerbsfähigkeit, indirekte CO2-Kosten (EU ETS) sowie die Regulierung der Netzentgelte für industrielle Verbraucher.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000795",
@@ -648,7 +1413,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument ist relevant für die Unterabteilung IIIA, da es zentrale energiepolitische Themen wie die Regulierung der Netzentgelte für industrielle Verbraucher, die Berücksichtigung indirekter CO2-Kosten (EU ETS) sowie den Zugang zu Förderinstrumenten und die Wettbewerbsfähigkeit energieintensiver Produktionsprozesse behandelt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000795",
@@ -683,7 +1448,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument thematisiert energiepolitische Kernfragen der Unterabteilung IIIA, insbesondere Energiepreise, die Belastung durch Netzentgelte für industrielle Verbraucher sowie den industriellen Strompreis.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000795",
@@ -714,7 +1479,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument behandelt energie- und industriepolitische Themen wie Energiepreise, Netzentgelte, EU ETS und den industriellen Mittelstand, die in den Zuständigkeitsbereich der Unterabteilung IIIA fallen.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001161",
@@ -750,7 +1515,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die Elektrizitätsbinnenmarktrichtlinie, die Umsetzung in nationales Recht und das Energiewirtschaftsgesetz (EnWG) hinsichtlich der Netzzugangs- und Netzbetreiberpflichten.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001555",
@@ -787,7 +1552,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt Rahmenbedingungen, Bestandsdaten und Investitionen der Bürgerenergie und fällt damit in den Bereich Erneuerbare Energien des BMWE.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001555",
@@ -824,7 +1589,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt die Rahmenbedingungen, Investitionen, Herausforderungen und den Status Quo der Bürgerenergie und leistet damit einen direkten Beitrag zu den Themenfeldern Erneuerbare Energien und Strommarktdesign.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001053",
@@ -859,7 +1624,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt das Strommarktdesign, die Reduzierung von Netzengpässen sowie netzseitige Prozesse im Rahmen des Dialogs zum Systembetrieb 2030, was direkt unter das Themenfeld Strommarktdesign & -regulierung fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001281",
@@ -886,7 +1651,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument behandelt Kernfragen der nationalen Erneuerbaren-Energien-Finanzierung und des EEG, was direkt in den Verantwortungsbereich der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_scan",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001053",
@@ -913,7 +1678,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument befasst sich direkt mit dem Energierecht, der Stromerzeugung aus erneuerbaren Energien (Windenergie auf See) und den Rahmenbedingungen des Strommarktdesigns.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001281",
@@ -940,7 +1705,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument betrifft nationale Regelungen im Bereich Erneuerbare Energien, Netzausbau, Redispatch und Einspeisevergütung.",
       "summary_quelle": "pdf_scan",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001281",
@@ -969,7 +1734,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument befasst sich mit der Flexibilisierung, Netzoptimierung, vorausschauender Netzplanung, transparenten Netzanschlüssen und Regulierungsfragen von Verteilnetzen, was direkt in das Themenfeld Strommarktdesign und -regulierung bzw. Netzbetrieb der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002402",
@@ -1000,7 +1765,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die Ausgestaltung der vom BMWE vorgeschlagenen Grüngasquote sowie die Einbindung von erneuerbarem und kohlenstoffarmem Wasserstoff (LCH) und das Industrie-Opt-in, was direkt unter die EU-Energiepolitik, den Wasserstoffmarkt und die Dekarbonisierung fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000885",
@@ -1031,7 +1796,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt energie- und klimapolitische Regelungsvorhaben bezueglich Kraftstoffen, EU-Flottenregulierung und EU-Emissionshandel im Sektor der mineraloelwirtschaftlichen und energieintensiven Industrie.",
       "summary_quelle": "pdf_scan",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R007834",
@@ -1062,7 +1827,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt die energiesteuerliche Behandlung von Wasserstoff als Kraftstoff im Verkehrssektor und beruehrt damit den EU-Wasserstoffmarkt sowie die Dekarbonisierungsziele im Rahmen der EU-Energie- und Klimapolitik.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000885",
@@ -1093,7 +1858,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft EU-Rahmenbedingungen für erneuerbaren Wasserstoff (RFNBO) und fällt damit in das relevante Themenfeld der Unterabteilung IIIA (EU-Energiepolitik & Energiegesetzgebung).",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000885",
@@ -1127,7 +1892,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die EU-Erneuerbare-Energien-Richtlinie (RED III), den EU-Rahmen für erneuerbaren Wasserstoff und strombasierte Kraftstoffe (RFNBO) sowie die Rahmenbedingungen für erneuerbare Energien und Sektorkopplung im Verkehrsbereich, welche in den Zuständigkeitsbereich der Unterabteilung IIIA fallen.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002402",
@@ -1155,7 +1920,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument betrifft die EU-Klimapolitik und Dekarbonisierung durch CCS sowie die finanzielle Absicherung von Wertschöpfungsketten im Rahmen des EU ETS.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R003891",
@@ -1186,7 +1951,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft direkt das Strommarktdesign, den Ausbau erneuerbarer Energien und netzwirtschaftliche Regulierungen (EEG und EnWG) im Zuständigkeitsbereich der Unterabteilung IIIA.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000885",
@@ -1217,7 +1982,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die Umsetzung der RED III und Nachhaltigkeitsverordnungen für Biokraftstoffe und Biomasse im Rahmen der Energiepolitik.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002507",
@@ -1248,7 +2013,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt unmittelbar die Novellierung des Kraft-Wärme-Kopplungsgesetzes (KWKG) und relevanter energierechtlicher Vorschriften, was direkt in das Themenfeld der Stromerzeugung, Kraftwerke und dezentralen Energiedienstleistungen des BMWE fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000885",
@@ -1290,7 +2055,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die EU-Klimapolitik und die Regulierung von CO2-Flottengrenzwerten für Kraftfahrzeuge sowie die Anerkennung von strombasierten Kraftstoffen und Biokraftstoffen, was unter EU-Klimapolitik und Sektorkopplung fällt.",
       "summary_quelle": "pdf_scan",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000885",
@@ -1331,7 +2096,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die EU-Klimapolitik und Vorschriften zu Kraftstoffen im Rahmen des Automotive Package, welches Schnittstellen zu den Aufgabenfeldern der Unterabteilung IIIA (EU-Klimapolitik, Erneuerbare Energien) berührt.",
       "summary_quelle": "pdf_scan",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000885",
@@ -1371,7 +2136,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt den Kommissvorschlag der irischen EU-Ratspräsidentschaft zur Überarbeitung der CO2-Regulierung für Fahrzeuge und betrifft damit die EU-Klimapolitik und erneuerbare Kraftstoffe (RFNBO).",
       "summary_quelle": "pdf_scan",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000885",
@@ -1411,7 +2176,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt den Kommissvorschlag der irischen EU-Ratspräsidentschaft zur CO2-Regulierung und betrifft damit unmittelbar EU-Klimapolitik, Fit for 55 sowie den Rahmen für erneuerbare Kraftstoffe (RFNBO).",
       "summary_quelle": "pdf_scan",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000885",
@@ -1445,7 +2210,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die Richtlinienkompetenzen und gesetzlichen Vorgaben zur THG-Quote, RFNBO und Biokraftstoffen sowie regulatorische Bedingungen für Raffinerien und den Treibstoffmarkt, welche unter die EU-Erneuerbare-Energien-Richtlinie (RED) und nationale Klimaschutz- und Energiemaßnahmen fallen.",
       "summary_quelle": "pdf_scan",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000885",
@@ -1481,71 +2246,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die EU-Energiepolitik, die EU-Klimapolitik und den EU-Emissionshandel (EU-ETS), welche in den Zuständigkeitsbereich der Unterabteilung fallen.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
-    },
-    {
-      "register_number": "R000885",
-      "org_name": "Wirtschaftsverband Fuels und Energie e.V. - en2x -",
-      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000885/90819",
-      "regulatory_project_title": "Ablehnung von Eingriffen in die Marktpreise von Kraftstoffen",
-      "sending_date": "2026-12-10",
-      "upload_date": "2026-12-22",
-      "pdf_url": "https://www.lobbyregister.bundestag.de/media/1c/ef/896560/Stellungnahme-Gutachten-SG2612220061.pdf",
-      "pdf_pages": 2,
-      "sg_number": "SG2612220061",
-      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612220061",
-      "summary": "Die Bundesregierung hat am 18. September angekündigt, mit der Mineralölwirtschaft über die Einführung eines temporären, krisenbedingten Spritpreisdeckels nach dem Vorbild Luxemburgs oder Belgiens zu sprechen. Dabei müsse der Gewährleistung der Versorgungssicherheit besondere Priorität zukommen. en2x warnt vor den negativen Auswirkungen eines Preisdeckels. Gerade in Knappheitssituationen könnte ein Preisdeckel zu Versorgungsproblemen und wirtschaftlichen Belastungen einzelner Marktteilnehmer und Wettbewerbsverzerrungen führen. Dies zeigen auch Erfahrungen aus anderen Ländern. Anstelle marktverzerrender Preisdeckel sollten vorrangig ordnungspolitische Instrumente geprüft werden. \r\n",
-      "register_description": "Die Bundesregierung hat am 18. September angekündigt, mit der Mineralölwirtschaft über die Einführung eines temporären, krisenbedingten Spritpreisdeckels nach dem Vorbild Luxemburgs oder Belgiens zu sprechen. Dabei müsse der Gewährleistung der Versorgungssicherheit besondere Priorität zukommen. en2x warnt vor den negativen Auswirkungen eines Preisdeckels. Gerade in Knappheitssituationen könnte ein Preisdeckel zu Versorgungsproblemen und wirtschaftlichen Belastungen einzelner Marktteilnehmer und Wettbewerbsverzerrungen führen. Dies zeigen auch Erfahrungen aus anderen Ländern. Anstelle marktverzerrender Preisdeckel sollten vorrangig ordnungspolitische Instrumente geprüft werden. \r\n",
-      "recipients": [
-        "BKAmt",
-        "BMF",
-        "BMWE"
-      ],
-      "fields": [
-        {
-          "code": "FOI_ENERGY_OVERALL",
-          "label": "Energie (allgemein)"
-        },
-        {
-          "code": "FOI_ECONOMY_COMPETITION_LAW",
-          "label": "Wettbewerbsrecht"
-        }
-      ],
-      "priority": 1,
-      "gemini_status": "pending"
-    },
-    {
-      "register_number": "R001306",
-      "org_name": "Uniper SE",
-      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001306/90826",
-      "regulatory_project_title": "Einführung von Regelungen zur Verbesserung des Marktdesigns für Erdgas- und Wasserstoffspeicher. ",
-      "sending_date": "2026-10-19",
-      "upload_date": "2026-12-22",
-      "pdf_url": "https://www.lobbyregister.bundestag.de/media/f3/2d/896108/Stellungnahme-Gutachten-SG2612220011.pdf",
-      "pdf_pages": 9,
-      "sg_number": "SG2612220011",
-      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612220011",
-      "summary": "Verbesserungen von Regelungen z. B. im EnWG, um im aktuellen nicht geeigneten Marktrahmen im dynamischen Marktumfeld der Energietransformation benötigte Wasserstoff- und Erdgas-Speicherkapazitäten effizient und bedarfsgerecht bereitzustellen. Einführung eines integrierten Contract-for-Differenz-Fördersystems, um einen effizienten Übergang von Erdgas- zur Wasserstoffspeicherung zu ermöglichen. ",
-      "register_description": "Verbesserungen von Regelungen z. B. im EnWG, um im aktuellen nicht geeigneten Marktrahmen im dynamischen Marktumfeld der Energietransformation benötigte Wasserstoff- und Erdgas-Speicherkapazitäten effizient und bedarfsgerecht bereitzustellen. Einführung eines integrierten Contract-for-Differenz-Fördersystems, um einen effizienten Übergang von Erdgas- zur Wasserstoffspeicherung zu ermöglichen. ",
-      "recipients": [
-        "BMWE"
-      ],
-      "fields": [
-        {
-          "code": "FOI_ENERGY_OVERALL",
-          "label": "Energie (allgemein)"
-        },
-        {
-          "code": "FOI_ENERGY_OTHER",
-          "label": "Energie (sonstige)"
-        },
-        {
-          "code": "FOI_ENVIRONMENT_CLIMATE",
-          "label": "Klimaschutz"
-        }
-      ],
-      "priority": 1,
-      "gemini_status": "pending"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001281",
@@ -2480,6 +3181,284 @@
       "gemini_relevanz": "Das Dokument betrifft die Umsetzung der EU-Luftqualitätsrichtlinie und die Neufassung der 39. BImSchV (Immissionsschutz, Häfen, Feinstaub, Schadstoffgrenzwerte) und fällt damit nicht in die Zuständigkeitsbereiche der Unterabteilung IIIA des BMWK (Energiepolitik, Strommarkt, Netze, EE, Versorgungssicherheit).",
       "summary_quelle": "pdf_text",
       "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R001169",
+      "org_name": "Bundesverband Öffentlicher Banken Deutschlands e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001169/90949",
+      "regulatory_project_title": "Vorschläge und Verbesserungspotenziale zum Umsetzungsgesetz für die europäische EIDAS-Verordnung \"Digitale Identitäten-Gesetz\" vom 26.03.2026",
+      "sending_date": "2026-08-20",
+      "upload_date": "2026-12-22",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/6e/87/897849/Stellungnahme-Gutachten-SG2612220159.pdf",
+      "pdf_pages": 8,
+      "sg_number": "SG2612220159",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612220159",
+      "summary": "Der Bundesverband der Deutschen Volksbanken und Raiffeisenbanken e.V. <b>begrüßt</b> im Namen der Deutschen Kreditwirtschaft den Regierungsentwurf des Digitalen Identitätengesetzes grundsätzlich, <b>fordert</b> jedoch Klarstellungen bezüglich des Zahlungsverkehrs. Der Verband warnt vor Unklarheiten im Verhältnis zum Zahlungsdiensterecht und fordert, dass § 15 DIdG-E keine eigenständigen Pflichten zur Einführung neuer Zahlungsinstrumente begründet. Zudem wird eine Gleichrangigkeit staatlicher und privatwirtschaftlicher EUDI-Wallets zur Vermeidung von Investitionsrisiken <b>gefordert</b>. Für die geldwäscherechtliche Identifizierung wird die eigenständige Abbildung im Geldwäschegesetz positiv hervorgehoben, während bezüglich der Dokumentationspflichten eine <b>Präzisierung</b> zur Vermeidung doppelter Datenerfassung angeregt wird. Hinsichtlich der Einbindung von Zahlungsmitteln in die Wallet wird eine vertragliche Freiwilligkeit der Zahlungsdienstleister <b>vorausgesetzt</b>.",
+      "register_description": "Das Setzen von relevanten Prämissen in den Bereichen Ökosystem um die Europäischen Digital Identity Wallets (EUDIW) für natürliche Personen, Modernisierung und Zusammenführung der öffentlichen Register, Klärung der Haftungsrisiken für Sicherheit und Verfügbarkeit, stabile Infrastruktur und klare Registrierungsprozesse soll die verschiedenen Herausforderungen verdeutlichen, vor denen die Einführung und eine hohe Adaptionsrate der  Digitalen Identitäten stehen.",
+      "recipients": [
+        "BMF",
+        "BMDS",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument betrifft das Digitale Identitätengesetz (DIdG) sowie eIDAS-Vorgaben und berührt keines der in der Richtlinie genannten energierechtlichen Themenfelder der Unterabteilung IIIA (BMWE).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R001169",
+      "org_name": "Bundesverband Öffentlicher Banken Deutschlands e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001169/90949",
+      "regulatory_project_title": "Vorschläge und Verbesserungspotenziale zum Umsetzungsgesetz für die europäische EIDAS-Verordnung \"Digitale Identitäten-Gesetz\" vom 26.03.2026",
+      "sending_date": "2026-08-20",
+      "upload_date": "2026-12-22",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/ce/d1/897847/Stellungnahme-Gutachten-SG2612220158.pdf",
+      "pdf_pages": 8,
+      "sg_number": "SG2612220158",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612220158",
+      "summary": "Die im Bundesverband der Deutschen Volksbanken und Raiffeisenbanken e.V. organisierten Kreditinstitute <b><b>begrüßen</b></b> grundsätzlich die Einführung der Europäischen Brieftasche für die Digitale Identität, <b><b>warnen</b></b> jedoch vor unklaren Regelungen im Verhältnis zum Zahlungsdiensterecht. Die Kreditwirtschaft <b><b>fordert</b></b> eine eindeutige Abgrenzung der Akzeptanzpflichten für die EUDI-Wallet bei starken Kundenauthentifizierungen und fordert, dass bestehende Zahlungsverfahren sowie die Wahlfreiheit bei Autorisierungen unberührt bleiben. Zudem <b><b>bemängeln</b></b> die Banken weitreichende Ermessensspielräume des Bundesministeriums für Digitales und Staatsmodernisierung bei der Bereitstellung von Wallets und <b><b>fordern</b></b> ein echtes Level-Playing-Field für private Anbieter. Hinsichtlich des Geldwäschegesetzes wird die eigenständige Abbildung der EUDI-Wallet ausdrücklich <b><b>befürwortet</b></b>, wobei gleichzeitig eine Klarstellung der aufzuzeichnenden elektronischen Daten zur Vermeidung von Doppelstrukturen <b><b>verlangt</b></b> wird. Schließlich <b><b>regen</b></b> die Institute ein zentrales europäisches Sperrkonzept sowie verbesserte Auskunfts- und Nachweisansprüche gegenüber Wallet-Anbietern zur effektiven Betrugsbekämpfung an.",
+      "register_description": "Das Setzen von relevanten Prämissen in den Bereichen Ökosystem um die Europäischen Digital Identity Wallets (EUDIW) für natürliche Personen, Modernisierung und Zusammenführung der öffentlichen Register, Klärung der Haftungsrisiken für Sicherheit und Verfügbarkeit, stabile Infrastruktur und klare Registrierungsprozesse soll die verschiedenen Herausforderungen verdeutlichen, vor denen die Einführung und eine hohe Adaptionsrate der  Digitalen Identitäten stehen.",
+      "recipients": [
+        "BMF",
+        "BMDS"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument betrifft das Digitale Identitätengesetz (DIdG) und die eIDAS-Verordnung. Es enthält keinerlei Bezüge zu den Energierechtsfeldern, der Strommarktregulierung oder der Energiepolitik der Unterabteilung IIIA des BMWK.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R000838",
+      "org_name": "Fairtrade Deutschland e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000838/90895",
+      "regulatory_project_title": "Weiterentwicklung der EU-Richtlinie zu unfairen Handelspraktiken (Unfair Trading Practices, UTP) und deren Umsetzung in deutsches Recht",
+      "sending_date": "2026-12-22",
+      "upload_date": "2026-12-22",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/0f/ae/897623/Stellungnahme-Gutachten-SG2612220113.pdf",
+      "pdf_pages": 3,
+      "sg_number": "SG2612220113",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612220113",
+      "summary": "Fairtrade Deutschland e.V. und weitere Organisationen <b>fordern</b> im Rahmen der anstehenden Reform der EU-Richtlinie gegen unlautere Handelspraktiken (UTP) eine <b>Ausweitung auf unfaire Preise</b>. Die Zahlung von Preisen unterhalb der Kosten einer nachhaltigen Produktion soll als unfaire Handelspraktik in die Richtlinie aufgenommen werden. Zur Bestimmung wird die Berechnung öffentlicher, transparenter <b>Referenzpreise</b> vorgeschlagen, die existenzsichernde Einkommen und nachhaltige Investitionen ermöglichen. Landwirtinnen und Landwirte sollen einen verbesserten, rechtlichen Schutz sowie vereinfachte Zugänge zu <b>nationalen Beschwerdemechanismen</b> und einem EU-Beschwerdeportal erhalten. Zudem wird ein Verbot des abrupten Abbruchs von Handelsbeziehungen zur Erhöhung der Planungssicherheit gefordert. Die vorgeschlagenen Maßnahmen zielen darauf ab, die globale Ernährungssicherheit, Preisstabilität und Resilienz der Landwirtschaft zu sichern.",
+      "register_description": "Fairtrade Deutschland setzt sich für die Weiterentwicklung der europäischen Richtlinien zu unfairen Handelspraktiken und die effektive und effiziente Umsetzung in die Deutsche Gesetzgebung ein. Damit die Bäuerinnen und Bauern, deren Produkte aus Ländern des Globalen Südens in die EU und nach Deutschland importiert werden, existenzsichernde Einkommen erzielen können, braucht es eine gesetzliche Grundlage für einen fairen Wettbewerb mit fairen Preisen für Agrarprodukte. Ziel ist die Berücksichtigung von unfairen Preisen im Kontext unfairer Handelspraktiken.",
+      "recipients": [
+        "BMAS",
+        "BMLEH",
+        "BMZ",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument betrifft die Agrar- und Ernährungswirtschaft sowie Handelspraktiken und fällt nicht in die Zuständigkeit der Unterabteilung IIIA (Energiepolitik, Strommarkt, EE-Förderung, Netze).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R006104",
+      "org_name": "OG Clean Fuels GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R006104/90542",
+      "regulatory_project_title": "Novelle Energiesteuer - Gesetz zur Modernisierung und zum Bürokratieabbau im Strom- und Energiesteuerrecht",
+      "sending_date": "2026-12-22",
+      "upload_date": "2026-12-22",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/a1/ed/898366/Stellungnahme-Gutachten-SG2612220098.pdf",
+      "pdf_pages": 1,
+      "sg_number": "SG2612220098",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612220098",
+      "summary": "Die OG Clean Fuels GmbH <b>fordert</b> eine kurzfristige <b>Senkung der Energiesteuer</b> für nachhaltige regenerative Kraftstoffe wie Bio-CNG und Bio-LNG auf das EU-Mindestniveau. Das Unternehmen kritisiert, dass klimaneutrales Bio-CNG und Bio-LNG in Deutschland deutlich höher besteuert werden, als es die EU-Mindestsätze erlauben. Durch den hohen deutschen Regelsteuersatz im Vergleich zum EU-Mindeststeuersatz fehle es an wirtschaftlichen Anreizen für Unternehmen zum Umstieg von Diesel auf erneuerbare Kraftstoffe. Als Praxisbeispiel wird eine Flottenumstellung von 30 Lkw bei DHL in Hannover-Anderten genannt, die jährliche CO2-Einsparungen von rund 5.000 Tonnen ermögliche. Eine steuerliche Entlastung <b>erhebt Klimaschutzpotenziale</b> im Lkw-Verkehr, erhöht die Wettbewerbsfähigkeit schwerer Lkw und <b>stärkt heimische regenerative Kraftstoffe</b>. Zudem könne dadurch die volkswirtschaftliche Resilienz gegenüber Weltmarktverwerfungen erhöht werden.",
+      "register_description": "Die Überarbeitung des Gesetzes ermöglicht eine Anpassung der Energiesteuersätze für Kraftstoffe unter Berücksichtigung der Klimawirkung. \r\nOG tritt dafür ein, die Energiesteuer für nachhaltige regenerative Kraftstoffe (insbesondere fortschrittliche Biokraftstoffe) auf die EU-Mindeststeuersätze zu senken und schlägt Kompensationsmaßnahmen für den dadurch ausgelösten Steuerausfall vor.",
+      "recipients": [
+        "BMF",
+        "BMLEH",
+        "BMUKN",
+        "BMV",
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument behandelt die Energiesteuer für Kraftstoffe im Verkehrssektor (Biokraftstoffe wie Bio-CNG und Bio-LNG). Verkehrspolitik und Kraftstoffe ohne direkten Bezug zu Sektorkopplung, Elektromobilität oder den spezifischen Energierechtsthemen des BMWK/BMWE (insbesondere Strommarkt, Netze, EE-Förderung im Strombereich) fallen laut den Kriterien unter die nicht relevanten Themenfelder (Verkehrspolitik ohne Bezug zu Sektorkopplung/E-Mobilitaet/Kraftstoffen).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R000885",
+      "org_name": "Wirtschaftsverband Fuels und Energie e.V. - en2x -",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000885/90819",
+      "regulatory_project_title": "Ablehnung von Eingriffen in die Marktpreise von Kraftstoffen",
+      "sending_date": "2026-12-10",
+      "upload_date": "2026-12-22",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/1c/ef/896560/Stellungnahme-Gutachten-SG2612220061.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612220061",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612220061",
+      "summary": "Der Wirtschaftsverband Fuels und Energie e.V. sowie weitere Branchenverbände <b>warnen vor</b> den Kabinettsbeschlüssen zur Einführung eines <b>Kraftstoffpreisdeckels</b> und sehen dadurch die <b>Versorgungssicherheit</b> sowie mittelständische Tankstellen gefährdet. Eine erste Analyse des beschlossenen Höchstpreismechanismus ergibt, dass an jedem dritten Tag ein wirtschaftlicher Tankstellenbetrieb in Höchstpreisregionen nicht möglich gewesen wäre. Die im Mechanismus festgelegten Margen liegen laut Verbänden um 8 bis 12 Cent pro Liter unter vergleichbaren Werten in Belgien. Die Verbände fordern eine Revision der Margen unter Berücksichtigung tatsächlicher Beschaffungs- und Betriebskosten sowie die Heranziehung der jeweils teuersten Region für die Notierung. Ohne diese Änderungen müssten die Bundesländer korrigierend eingreifen, um regionale Versorgungsengpässe zu verhindern, was mit hohem bürokratischen Aufwand verbunden wäre. Grundsätzlich wird der Preisdeckel als schwerwiegender Eingriff in den <b>Wettbewerb</b> kritisiert, der die globalen Ursachen hoher Kraftstoffpreise nicht beseitigt.",
+      "register_description": "Die Bundesregierung hat am 18. September angekündigt, mit der Mineralölwirtschaft über die Einführung eines temporären, krisenbedingten Spritpreisdeckels nach dem Vorbild Luxemburgs oder Belgiens zu sprechen. Dabei müsse der Gewährleistung der Versorgungssicherheit besondere Priorität zukommen. en2x warnt vor den negativen Auswirkungen eines Preisdeckels. Gerade in Knappheitssituationen könnte ein Preisdeckel zu Versorgungsproblemen und wirtschaftlichen Belastungen einzelner Marktteilnehmer und Wettbewerbsverzerrungen führen. Dies zeigen auch Erfahrungen aus anderen Ländern. Anstelle marktverzerrender Preisdeckel sollten vorrangig ordnungspolitische Instrumente geprüft werden. \r\n",
+      "recipients": [
+        "BKAmt",
+        "BMF",
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ECONOMY_COMPETITION_LAW",
+          "label": "Wettbewerbsrecht"
+        }
+      ],
+      "priority": 1,
+      "gemini_status": "filtered",
+      "gemini_relevanz": "Das Dokument betrifft Kraftstoffe und Mineralölwirtschaft, was nicht in die Zuständigkeit der Unterabteilung IIIA (EU-Energiepolitik, Strommarkt, Versorgungssicherheit Strom, Erneuerbare Energien etc.) des BMWK fällt.",
+      "summary_quelle": "pdf_text"
+    },
+    {
+      "register_number": "R000793",
+      "org_name": "Bundesverband der Deutschen Süßwarenindustrie e. V. ",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000793/87584",
+      "regulatory_project_title": "Position zur Plastiksteuer ",
+      "sending_date": "2026-10-26",
+      "upload_date": "2026-12-22",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/38/d6/897886/Stellungnahme-Gutachten-SG2612220037.pdf",
+      "pdf_pages": 5,
+      "sg_number": "SG2612220037",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612220037",
+      "summary": "Zahlreiche Wirtschaftsverbände der deutschen Ernährungswirtschaft <b>lehnen</b> die Einführung einer Zuckersteuer sowie einer Plastiksteuer <b>ab</b> und <b>warnen</b> vor neuen Kosten- und Bürokratiewellen. Die Verbände bemängeln, dass das Bundesfinanzministerium die Vorhaben mit großer Eile und ohne angemessene Einbeziehung der Wirtschaft vorantreibt. Insbesondere das für Erfrischungsgetränke geplante <b>Steuerlagerverfahren</b> wird als außerordentlich aufwändig kritisiert, da es bestehende Produktionsabläufe erschwert und zusätzliche Investitionen erfordert. Auch die geplante Plastiksteuer wird als zusätzliche Belastung angesehen, die ohne zusätzlichen ökologischen Nutzen zu Wettbewerbsnachteilen führt. Die unterzeichnenden Verbände fordern den <b>Stopp beider Steuervorhaben</b> sowie die sorgfältige Prüfung der wirtschaftlichen Folgen und der Auswirkungen auf den europäischen Binnenmarkt. Statt neuer Regulierung wird von der Bundesregierung mehr Planungssicherheit und ein konsequenter <b>Bürokratieabbau</b> gefordert.",
+      "register_description": "Wiederkehrend wird auf der Ebene der Bundesregierung über die Einführung einer Plastiksteuer diskutiert. Der BDSI lehnt eine solche nationale Plastiksteuer ab  und fordert, dass gezielt in den Ausbau der Sortier- und Recyclinginfrastruktur sowie in die Förderung recyclingfähiger Verpackungslösungen investiert wird. ",
+      "recipients": [
+        "BMUKN",
+        "BKAmt",
+        "BMF",
+        "BMG",
+        "BMLEH",
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument behandelt die von der Lebensmittelwirtschaft geplante Einführung einer Zucker- und Plastiksteuer sowie steuerliche Erhebungsverfahren (Steuerlager). Dies betrifft keines der in der Unterabteilung IIIA relevanten Themenfelder (kein Strommarkt, keine EU-Energiepolitik, kein spezifisches Energiegesetz, keine Versorgungssicherheit, keine Erneuerbaren im Sinne des EEG).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R000793",
+      "org_name": "Bundesverband der Deutschen Süßwarenindustrie e. V. ",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000793/87584",
+      "regulatory_project_title": "EU-Regelung zu MOAH in Lebensmitteln ",
+      "sending_date": "2026-11-10",
+      "upload_date": "2026-12-22",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/55/45/897866/Stellungnahme-Gutachten-SG2612220035.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612220035",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612220035",
+      "summary": "Der Bundesverband der Deutschen Süßwarenindustrie e.V. <b>äußert sich besorgt</b> zum geplanten MOAH-Höchstgehalt für Wachse in Lebensmitteln. Die EU-Kommission plant, für Wachse wie Bienenwachs und Carnaubawachs einen MOAH-Höchstgehalt von 2 mg/kg festzulegen. Für aromatische Mineralölkohlenwasserstoffe in Wachsen gibt es nach Verbandsangaben noch keine geprüfte Messmethode. Der geplante Wert liegt unterhalb dessen, was sich von spezialisierten Laboren verlässlich bestimmen lässt. Zudem werden natürliche Bestandteile der Wachse bei der Messung häufig fälschlich als MOAH erfasst. In den fertigen Erzeugnissen, in denen die Wachse eingesetzt werden, ist kein MOAH nachweisbar. Gleichzeitig sind die Wachse für die Herstellung von Produkten wie Fruchtgummis und Dragees technisch unverzichtbar. Bei einer Umsetzung des Werts könnten die Lieferanten die Wachse nicht mehr liefern und sie lassen sich nicht kurzfristig ersetzen.",
+      "register_description": "Der BDSI kritisiert das Working Document der EU-Kommission zur Festlegung von Höchstgehalten für MOAH in seiner aktuellen Fassung als unverhältnismäßig, nicht risikoorientiert und vor dem Hintergrund der aktuellen EFSA-Stellungnahme von September 2023 als nichts wissenschaftsbasiert und bittet das BMEL seine Ausführungen bei den weiteren Beratungen auf EU-Ebene zu berücksichtigen. ",
+      "recipients": [
+        "BMLEH"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument behandelt den geplanten MOAH-Höchstgehalt für Wachse in Lebensmitteln (Süßwarenindustrie). Dies fällt weder in die Zuständigkeit der Unterabteilung IIIA des BMWE noch unter die definierten energiepolitischen Relevanzkriterien.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R000793",
+      "org_name": "Bundesverband der Deutschen Süßwarenindustrie e. V. ",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000793/87584",
+      "regulatory_project_title": "Position zur Plastiksteuer ",
+      "sending_date": "2026-10-09",
+      "upload_date": "2026-12-22",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/7d/22/897884/Stellungnahme-Gutachten-SG2612220031.pdf",
+      "pdf_pages": 4,
+      "sg_number": "SG2612220031",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612220031",
+      "summary": "Der Bundesverband der Deutschen Süßwarenindustrie und zahlreiche weitere Verbände <b>lehnen eine neue Verbrauchsteuer</b> auf Kunststoffverpackungen <b>ab</b>. Die geplante Steuer verursache zusätzliche Kosten und Bürokratie für Unternehmen sowie die öffentliche Verwaltung. Zudem setze sie <b>keine Investitionsanreize</b> für nachhaltigere Verpackungen, da bereits europäische Regelungen wie die PPWR und die Ökomodulierung der Lizenzentgelte greifens. Die Verbände warnen vor Wettbewerbs- und Standortnachteilen für die inländische Industrie. Darüber hinaus führe die Steuer zu Preissteigerungen für Produkte des täglichen Bedarfs, die auf die Verbraucher überwälzt würden. Die unterzeichnenden Organisationen fordern daher, von der Einführung der Steuer Abstand zu nehmen und stattdessen ein geordnetes Gesetzgebungsverfahren mit einer umfassenden Gesetzesfolgenabschätzung sicherzustellen.",
+      "register_description": "Wiederkehrend wird auf der Ebene der Bundesregierung über die Einführung einer Plastiksteuer diskutiert. Der BDSI lehnt eine solche nationale Plastiksteuer ab  und fordert, dass gezielt in den Ausbau der Sortier- und Recyclinginfrastruktur sowie in die Förderung recyclingfähiger Verpackungslösungen investiert wird. ",
+      "recipients": [
+        "BKAmt",
+        "BMF",
+        "BMDS",
+        "BMUKN",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument behandelt eine geplante nationale Verbrauchsteuer auf Kunststoffverpackungen sowie steuer-, bürokratie- und wettbewerbspolitische Auswirkungen auf Unternehmen. Dies betrifft kein Fachgebiet der Unterabteilung IIIA des BMWK (wie EU-Energiepolitik, Versorgungssicherheit Strom, Strommarktdesign, erneuerbare Energien oder Kraftwerke), weshalb keine inhaltliche Relevanz vorliegt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R001306",
+      "org_name": "Uniper SE",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001306/90826",
+      "regulatory_project_title": "Einführung von Regelungen zur Verbesserung des Marktdesigns für Erdgas- und Wasserstoffspeicher. ",
+      "sending_date": "2026-10-19",
+      "upload_date": "2026-12-22",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/f3/2d/896108/Stellungnahme-Gutachten-SG2612220011.pdf",
+      "pdf_pages": 9,
+      "sg_number": "SG2612220011",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612220011",
+      "summary": "Das Unternehmen <b>Uniper begrüßt</b> im Grundsatz den Referentenentwurf zur Einführung einer <b>Gasreserve</b> zur Krisenvorsorge, sieht darin jedoch keinen Ersatz für ein langfristig tragfähiges Marktdesign. Es wird vorgeschlagen, die Beschaffung von Speicherkapazitäten und physischem Gas über <b>transparente öffentliche Ausschreibungen</b> durchzuführen. Die Verwaltung und Administration sollte durch eine hundertprozentige Tochtergesellschaft des Marktgebietsverantwortlichen erfolgen, welche der Regulierungsaufsicht der Bundesnetzagentur unterliegt. Zudem wird angeregt, die Reserve auf <b>mindestens zehn Speicherstandorte</b> in verschiedenen Regionen zu verteilen. Die Finanzierung soll über eine Umlage auf Bilanzkreisverantwortliche erfolgen, wobei Grenzübergangspunkte und Speicherpunkte ausgenommen bleiben sollen. Der <b>Abruf der Reserve</b> darf ausschließlich nach Ausrufung der Notfallstufe durch die Bundesnetzagentur als Bundeslastverteiler erfolgen.",
+      "register_description": "Verbesserungen von Regelungen z. B. im EnWG, um im aktuellen nicht geeigneten Marktrahmen im dynamischen Marktumfeld der Energietransformation benötigte Wasserstoff- und Erdgas-Speicherkapazitäten effizient und bedarfsgerecht bereitzustellen. Einführung eines integrierten Contract-for-Differenz-Fördersystems, um einen effizienten Übergang von Erdgas- zur Wasserstoffspeicherung zu ermöglichen. ",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ENERGY_OTHER",
+          "label": "Energie (sonstige)"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        }
+      ],
+      "priority": 1,
+      "gemini_status": "filtered",
+      "gemini_relevanz": "Das Dokument behandelt die Einführung einer strategischen Gasreserve (Handlungsreserve) im EnWG zur Krisenvorsorge. Gasspeicher fallen gemäß den Richtlinien der Unterabteilung IIIA (BMWE) unter den expliziten Ausschluss (Nicht relevant: Gasspeicher). Daher ist das Dokument trotz des Energiebezugs nicht relevant für die zugewiesenen Themenfelder.",
+      "summary_quelle": "pdf_text"
     },
     {
       "register_number": "R001655",
@@ -3488,7 +4467,7 @@
       "abweichung": true,
       "abweichung_hinweis": "Das Dokument behandelt die Offshore-Sektorenkopplung und die Novelle des Windenergie-auf-See-Gesetzes, während das zugeordnete Vorhaben den Einsatz von Wasserstoff in der Primärstahlindustrie betrifft.",
       "abweichung_thema": "Offshore-Sektorenkopplung und WindSeeG",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002296",
@@ -3520,7 +4499,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument befasst sich mit der Etablierung von Leitmärkten für klimafreundlichen Stahl im Rahmen des Industrial Accelerator Act, was direkt das BMWE-Themenfeld der EU-Gesetzgebung und Dekarbonisierung berührt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002296",
@@ -3551,7 +4530,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument behandelt die EU-Definition von Low Carbon Steel im Rahmen der Ökodesign-Verordnung, die Wettbewerbsfähigkeit der deutschen Stahlindustrie sowie Leitmärkte für klimafreundlichen Stahl, was unter die Themenfelder EU-Klimapolitik und Wettbewerbsfähigkeit im EU-Binnenmarkt fällt.",
       "summary_quelle": "pdf_scan",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002296",
@@ -3598,7 +4577,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument beruehrt zentrale Themen der EU-Energiepolitik, des EU-Binnenmarkts, der Industrie-Dekarbonisierung, des EU ETS/CBAM sowie von Strompreisen und Netzkosten (PPA, Netzentgelte), die in den Zustaendigkeitsbereich der Unterabteilung IIIA fallen.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002297",
@@ -3627,7 +4606,7 @@
         }
       ],
       "priority": 1,
-      "gemini_status": "processed",
+      "gemini_status": "cached",
       "gemini_relevanz": "Das Dokument behandelt die Netzanschlussanforderungen und Kostenallokation für Biomethan, die in das EnWG überführt werden sollen, und fällt damit direkt in den Zuständigkeitsbereich der Energiepolitik und Regulierung.",
       "summary_quelle": "pdf_text"
     },
@@ -4516,6 +5495,114 @@
       ],
       "priority": 2,
       "gemini_relevanz": "Das Dokument betrifft handelspolitische Schutzinstrumente und Zollkontingente für Stahl sowie Importe von Halbfertigerzeugnissen (Brammen und Knüppel). Dies fällt nicht unter die im BMWK (Unterabteilung IIIA) zu bearbeitenden Themenfelder der EU-Energiepolitik, Strommarktregulierung, Erneuerbaren Energien oder Versorgungssicherheit.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R000793",
+      "org_name": "Bundesverband der Deutschen Süßwarenindustrie e. V. ",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000793/87584",
+      "regulatory_project_title": "Aktive Veredelung für Zucker erhalten ",
+      "sending_date": "2026-11-05",
+      "upload_date": "2026-12-19",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/79/a6/897870/Stellungnahme-Gutachten-SG2612190004.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612190004",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612190004",
+      "summary": "Der <b>Bundesverband der Deutschen Süßwarenindustrie</b> <b>lehnt die Fortführung der Aussetzung</b> der Aktiven Veredelung von Rohzucker ab. Das Bundesministerium für Ernährung, Landwirtschaft und Heimat wird gebeten, sich bei der EU-Kommission für ein <b>Ende des Aussetzens</b> einzusetzen. Die EU-Kommission prognostiziert für das Wirtschaftsjahr 2026/2027 einen deutlichen Rückgang der europäischen Zuckerproduktion um 3,68 Millionen Tonnen auf 12,9 Millionen Tonnen. Auch die EU-Zuckerbestände sinken zum Ende des Wirtschaftsjahres voraussichtlich um 27 Prozent auf 2,22 Millionen Tonnen. Die International Sugar Organization erwartet zudem ein leichtes globales Produktionsdefizit und eine <b>zunehmende Anspannung am Weltzuckermarkt</b>. Eine Verlängerung der Aussetzung würde die Flexibilität der europäischen Zuckerwirtschaft und deren effiziente Versorgung weiter einschränken.",
+      "register_description": "Bei der aktiven Veredelung handelt es sich um ein in vielen Branchen etabliertes zollrechtliches Instrument zur Stärkung der Wertschöpfung in der Europäischen Union, welches einer strengen zollrechtlichen Kontrolle unterliegt. Es kommt ebenfalls in der zuckerverarbeitenden Lebensmittelwirtschaft zur Anwendung, wenn zusätzliche Voraussetzungen erfüllt sind, die dem Schutz der Landwirtschaft dienen. Der BDSI tritt daher für den Erhalt der Aktiven Veredelung bei Zucker ein und spricht sich gegen eine Aussetzung auf europäischer Ebene aus. ",
+      "recipients": [
+        "BMLEH"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument betrifft die zollrechtliche Regelung der Aktiven Veredelung von Rohzucker und betrifft damit die Agrar- und Handelspolitik sowie die zuckerverarbeitende Industrie, weist jedoch keinen Bezug zu den Energierechts- oder Energiepolitik-Themenfeldern der Unterabteilung IIIA des BMWE auf.",
+      "summary_quelle": "pdf_scan",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R000793",
+      "org_name": "Bundesverband der Deutschen Süßwarenindustrie e. V. ",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000793/87584",
+      "regulatory_project_title": "Position zur Plastiksteuer ",
+      "sending_date": "2026-10-29",
+      "upload_date": "2026-12-19",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/44/13/897882/Stellungnahme-Gutachten-SG2612190003.pdf",
+      "pdf_pages": 6,
+      "sg_number": "SG2612190003",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612190003",
+      "summary": "Der Bundesverband der Deutschen Süßwarenindustrie und zahlreiche weitere Verbände <b>lehnen die Einführung einer Kunststoffverpackungsteuer ab</b> und fordern, einen entsprechenden Entwurf von der Tagesordnung des Kabinetts zu nehmen. Sollte an dem Vorhaben festgehalten werden, wird ein <b>ordentliches und transparentes Gesetzgebungsverfahren</b> unter Einbeziehung des Nationalen Normenkontrollrats und der Verbände verlangt. Die Verbände argumentieren, dass eine nationale Steuer zu zusätzlicher Bürokratie, Wettbewerbsnachteilen, höheren Verbraucherpreisen und erheblichem Aufwand für die Zollverwaltung führt. Zudem wird kritisiert, dass das Vorhaben keine Investitionsanreize für nachhaltigere Verpackungen setzt und im Widerspruch zu bestehenden europäischen Vorgaben wie der PPWR steht. Alternativ soll auf eine finanzielle Besserstellung durch eine materialneutrale Ökomodulierung der Lizenzentgelte gesetzt werden. Es wird bemängelt, dass eine Beschlussfassung im Eilverfahren über das Haushaltsbegleitgesetz weder eine sachgerechte Prüfung noch eine angemessene parlamentarische Beratung erlaubt.",
+      "register_description": "Wiederkehrend wird auf der Ebene der Bundesregierung über die Einführung einer Plastiksteuer diskutiert. Der BDSI lehnt eine solche nationale Plastiksteuer ab  und fordert, dass gezielt in den Ausbau der Sortier- und Recyclinginfrastruktur sowie in die Förderung recyclingfähiger Verpackungslösungen investiert wird. ",
+      "recipients": [
+        "BKAmt"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument behandelt die Einführung einer Kunststoffverpackungsteuer (Plastiksteuer) sowie verfahrensrechtliche Forderungen zum Gesetzgebungsverfahren. Dieses Thema fällt unter keine der in der Unterabteilung IIIA des BMWK genannten Zuständigkeiten (Energienutzung, Strommarkt, Klimaschutz im Energiesektor, EU-Energiepolitik etc.).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R000793",
+      "org_name": "Bundesverband der Deutschen Süßwarenindustrie e. V. ",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000793/87584",
+      "regulatory_project_title": "Position zur Plastiksteuer ",
+      "sending_date": "2026-10-09",
+      "upload_date": "2026-12-19",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/8f/be/897880/Stellungnahme-Gutachten-SG2612190002.pdf",
+      "pdf_pages": 4,
+      "sg_number": "SG2612190002",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612190002",
+      "summary": "Der Bundesverband der Deutschen Süßwarenindustrie und zahlreiche weitere Verbände <b>lehnen</b> den Entwurf des Bundesfinanzministeriums für eine <b>Kunststoffverpackungssteuer</b> <b>ab</b>. Eine solche Steuer sei weder finanz-, wirtschafts- noch umweltpolitisch sinnvoll und führe zu zusätzlichen Belastungen für Verbraucher und Unternehmen. Die Maßnahme erhöhe die <b>Bürokratie</b>, schaffe parallele Nachweissysteme zur europäischen Verpackungsverordnung PPWR und verursache erhebliche Mehrkosten für die öffentliche Verwaltung durch zusätzliches Personal. Zudem bedeute die Steuer einen wettbewerbsschädlichen nationalen Sonderweg und treibe die Preise für Produkte des täglichen Bedarfs nach oben. Die Verbände fordern stattdessen, bestehende Instrumente wie die Ökomodulierung der Lizenzentgelte zu nutzen und von der Einführung der Steuer abzusehen.",
+      "register_description": "Wiederkehrend wird auf der Ebene der Bundesregierung über die Einführung einer Plastiksteuer diskutiert. Der BDSI lehnt eine solche nationale Plastiksteuer ab  und fordert, dass gezielt in den Ausbau der Sortier- und Recyclinginfrastruktur sowie in die Förderung recyclingfähiger Verpackungslösungen investiert wird. ",
+      "recipients": [
+        "BMUKN"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument behandelt eine geplante Verbrauchsteuer auf Kunststoffverpackungen (Steuerrecht, Bundesfinanzministerium). Dies fällt nicht in die Zuständigkeit der Unterabteilung IIIA des BMWK (EU-Energiepolitik, Strommarkt, Erneuerbare Energien, Versorgungssicherheit).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R000793",
+      "org_name": "Bundesverband der Deutschen Süßwarenindustrie e. V. ",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000793/87584",
+      "regulatory_project_title": "Position zur Plastiksteuer ",
+      "sending_date": "2026-10-20",
+      "upload_date": "2026-12-19",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/d0/f5/897878/Stellungnahme-Gutachten-SG2612190001.pdf",
+      "pdf_pages": 4,
+      "sg_number": "SG2612190001",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612190001",
+      "summary": "Der Bundesverband der Deutschen Süßwarenindustrie e.V. <b>lehnt die Einführung einer nationalen Plastiksteuer</b> auf Verpackungen ab. Die geplante Abgabe schaffe keine Kreislaufwirtschaft, sondern führe zu Mehrfachbelastungen, höheren Verbraucherpreisen sowie Standort- und Wettbewerbsnachteilen. Die Unternehmen würden bereits durch die erweiterte Herstellerverantwortung und den Einwegkunststofffonds finanziell belastet. Zudem werden massive Rechts- und Planungsunsicherheiten sowie ein unverhältnismäßiger Bürokratieaufwand kritisiert. Als Alternativen <b>fordert der Verband den Ausbau der Recyclingkapazitäten</b> und europaweit harmonisierte Regelungen. Sollte eine Plastiksteuer dennoch eingeführt werden, müssten nachweislich eingesetzte Rezyklatanteile vollständig ausgenommen und die Einnahmen zweckgebunden verwendet werden.",
+      "register_description": "Wiederkehrend wird auf der Ebene der Bundesregierung über die Einführung einer Plastiksteuer diskutiert. Der BDSI lehnt eine solche nationale Plastiksteuer ab  und fordert, dass gezielt in den Ausbau der Sortier- und Recyclinginfrastruktur sowie in die Förderung recyclingfähiger Verpackungslösungen investiert wird. ",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument behandelt die Ablehnung einer nationalen Plastiksteuer auf Verpackungen, Kreislaufwirtschaft und Verpackungsabfälle. Dies fällt nicht in die Zuständigkeit der Unterabteilung IIIA des BMWK (Energiethemen, Strommarkt, EU-Energiepolitik, Versorgungssicherheit).",
       "summary_quelle": "pdf_text",
       "gemini_status": "filtered"
     },
@@ -7423,6 +8510,68 @@
       "gemini_status": "cached"
     },
     {
+      "register_number": "R007556",
+      "org_name": "Made for Germany",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R007556/90676",
+      "regulatory_project_title": "Impulse für eine erfolgreiche Digitalisierung und technologische Souveränität",
+      "sending_date": "2026-10-19",
+      "upload_date": "2026-12-18",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/d5/94/897826/Stellungnahme-Gutachten-SG2612180198.pdf",
+      "pdf_pages": 31,
+      "sg_number": "SG2612180198",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612180198",
+      "summary": "Die Initiative Made for Germany <b>schlägt vor</b>, das deutsche Wirtschaftspotenzial durch strategische Investitionen von insgesamt 2,9 bis 4,1 Billionen Euro bis 2035 in fünf Kernbereichen zu <b>aktivieren</b>. Dabei <b>identifiziert</b> das Dokument industrielle KI, industrielle Erneuerung, resiliente Energiesysteme, Kerninfrastruktur sowie Sicherheit und Verteidigung als wesentliche Handlungsfelder. Die <b>beteiligten Unternehmen betonen</b>, dass Deutschland über fundamentale Stärken wie politische Stabilität, Finanzkraft und technologisches Know-how verfügt, aber strukturelle Reformen bei Energiepreisen, Bürokratie und Steuern beschleunigen muss. <b>Laut Bericht</b> wurden erste Maßnahmen zur Beschleunigung von Genehmigungsverfahren und zur Senkung von Belastungen bereits eingeleitet. Zudem <b>verpflichten sich</b> 147 Unternehmen der Initiative zu privaten Investitionen von über 850 Milliarden Euro zwischen 2025 und 2028. Das Dokument <b>hebt hervor</b>, dass der Ausbau erneuerbarer Energien, Netze und Speicher die Grundlage für eine wettbewerbsfähige und klimaneutrale Stromversorgung bildet. Abschließend <b>fordert</b> die Organisation verlässliche regulatorische Rahmenbedingungen, um privates und internationales Kapital langfristig im Land zu <b>bündeln</b>.",
+      "register_description": "Eine erfolgreiche Digitalisierung von Staat und Wirtschaft ist entscheidend für Deutschlands künftige Wettbewerbsfähigkeit. Dazu muss die Position in drei Bereichen ausgebaut werden: sichere digitale Identitäten (Personen, Organisationen, industrielle Assets), performante Cloud-Infrastrukturen und industrielle KI-Modelle/-Anwendungen.\r\n\r\nRelevante Rahmenwerke sind die eIDAS-Verordnung (EUDI/Business Wallet), die Rechenzentrumsstrategie, das Energieeffizienzgesetz und der EU Cloud and AI Development Act. Zudem sind Harmonisierung und massive Vereinfachung europäischer Digitalregulierung (AI Act, Data Act, Cyber Resilience Act, Datenschutz) essenziell.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument behandelt resilientete Energiesysteme, Energieinfrastruktur, Dekarbonisierung und den Ausbau der erneuerbaren Energien als zentralen Investitionsbereich.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R007556",
+      "org_name": "Made for Germany",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R007556/90676",
+      "regulatory_project_title": "Impulse für eine erfolgreiche Digitalisierung und technologische Souveränität",
+      "sending_date": "2026-12-07",
+      "upload_date": "2026-12-18",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/17/60/897824/Stellungnahme-Gutachten-SG2612180195.pdf",
+      "pdf_pages": 14,
+      "sg_number": "SG2612180195",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612180195",
+      "summary": "Die Arbeitsgruppe 6 „Digitalisierung beschleunigen“ der Initiative Made for Germany <b>empfiehlt</b> in ihrem Positionspapier zu Künstlicher Intelligenz gezielte Maßnahmen zur Beschleunigung von Anwendungen, Vereinfachung der Regulierung und Stärkung von Investitionsbedingungen. Das Papier fordert, nationales und europäisches Gold-Plating bei Digitalgesetzen zu vermeiden und Überschneidungen zwischen Rechtsakten wie dem AI Act, Data Act und Datenschutzrecht abzubauen. Zur Verbesserung der Standortbedingungen für KI-Investitionen wird vorgeschlagen, Rechenzentren in den <b>Industriestrompreis-Rahmen</b> einzubeziehen, das Energieeffizienzgesetz an das EU-Niveau anzupassen und Netzanschlussverfahren zu beschleunigen. Zudem soll das Deutsche AI Security Institute (DE-AISI) als technische Einrichtung für Modelltests und Evaluierungsmethoden ohne zusätzliche Aufsichtsbehörden aufgebaut werden. Fortschritte sollen ab 2027 über einen jährlichen <b>KI-Standortindex</b> gemessen werden, der Infrastruktur, Investitionen und Nutzung abbildet. Die Initiative spricht sich ausdrücklich gegen eine eigene Agenten-Regulierung aus und fordert stattdessen EU-Leitlinien sowie praxistaugliche Auslegungshilfen für agentische Systeme. Staatliche Rechenleistungsbedarfe sollen gebündelt und in verbindliche Abnahmezusagen überführt werden, um den Aufbau von KI-Infrastruktur zu unterstützen.",
+      "register_description": "Eine erfolgreiche Digitalisierung von Staat und Wirtschaft ist entscheidend für Deutschlands künftige Wettbewerbsfähigkeit. Dazu muss die Position in drei Bereichen ausgebaut werden: sichere digitale Identitäten (Personen, Organisationen, industrielle Assets), performante Cloud-Infrastrukturen und industrielle KI-Modelle/-Anwendungen.\r\n\r\nRelevante Rahmenwerke sind die eIDAS-Verordnung (EUDI/Business Wallet), die Rechenzentrumsstrategie, das Energieeffizienzgesetz und der EU Cloud and AI Development Act. Zudem sind Harmonisierung und massive Vereinfachung europäischer Digitalregulierung (AI Act, Data Act, Cyber Resilience Act, Datenschutz) essenziell.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument betrifft die Standortbedingungen für Rechenzentren, die Einbeziehung in den Industriestrompreis-Rahmen sowie das Energieeffizienzgesetz, was unmittelbar in die Zuständigkeit des BMWK fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
       "register_number": "R000337",
       "org_name": "Bundesverband Direktvertrieb Deutschland (BDD) e.V.",
       "org_url": "https://www.lobbyregister.bundestag.de/suche/R000337/90698",
@@ -8136,6 +9285,44 @@
       "abweichung": true,
       "abweichung_hinweis": "Das Dokument behandelt das Schweizer Kleinbankenregime und dessen Erfahrungen für den Bankensektor, nicht die Wettbewerbsfähigkeit und Effizienz des Bankensektors in der EU im Allgemeinen.",
       "abweichung_thema": "Schweizer Kleinbankenregime",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R007556",
+      "org_name": "Made for Germany",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R007556/90676",
+      "regulatory_project_title": "Impulse zur Senkung der Energiekosten",
+      "sending_date": "2026-10-19",
+      "upload_date": "2026-12-18",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/a1/0b/897822/Stellungnahme-Gutachten-SG2612180199.pdf",
+      "pdf_pages": 31,
+      "sg_number": "SG2612180199",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612180199",
+      "summary": "Die Initiative <b>Made for Germany</b> <b>beschreibt</b> in ihrem Bericht <b>Investitionsmöglichkeiten</b> in Höhe von 2,9 bis 4,1 Billionen Euro in fünf Kernbereichen. Der Bericht hebt hervor, dass Deutschland über fundamentale Stärken wie politische Stabilität, finanzielle Kraft und ein starkes industrielles Fundament verfügt. Gleichzeitig werden strukturelle Herausforderungen wie hohe Energie- und Arbeitskosten sowie regulatorische Belastungen benannt. Erste Reformen zur Beschleunigung von Genehmigungsverfahren und zur Entlastung der Wirtschaft sind bereits eingeleitet. Die beteiligten Unternehmen betonen ihre Bereitschaft, massiv in Deutschland zu investieren, sofern konsistente und wachstumsorientierte Reformen umgesetzt werden.",
+      "register_description": "Wettbewerbsfähige Energiekosten sind essenziell für die Zukunftsfähigkeit und Investitionsbereitschaft der deutschen Wirtschaft. Kurzfristiges Ziel ist die strukturelle Senkung der Strompreise durch politische Maßnahmen. Dazu zählen die Absenkung der Stromsteuer auf EU-Mindestmaß, die Verstetigung des ÜNB-NNE-Zuschusses, die Ausweitung der Strompreiskompensation sowie die Einführung eines beihilfekonformen Industriestrompreises. Auch die Anpassung der EU-ETS-Beihilfeleitlinien für weitere energieintensive Branchen ist erforderlich.\r\nMittel- bis langfristig sollen Strompreise durch eine eng verzahnte Umsetzung von EEG, Netzausbaugesetzen und Lastenmanagement gesenkt werden.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument befasst sich mit makroökonomischen Investitionschancen in fünf Kernbereichen (KI, Industrie, Energie, Infrastruktur, Verteidigung) und ist daher für die spezifischen Themenfelder der Unterabteilung IIIA (EU-Energiepolitik, Strommarkt, EE) in diesem Kontext nicht direkt relevant.",
+      "summary_quelle": "pdf_text",
+      "abweichung": true,
+      "abweichung_hinweis": "Das Dokument behandelt allgemeine Investitionsmöglichkeiten und Wachstumsbereiche in Deutschland, nicht die Senkung der Energiekosten.",
+      "abweichung_thema": "Wirtschafts- und Investitionsstandort",
       "gemini_status": "filtered"
     },
     {
@@ -11268,6 +12455,37 @@
       ],
       "priority": 1,
       "gemini_relevanz": "Das Dokument befasst sich mit der Integration von Solarenergie in innovative Kraft-Wärme-Kopplungs-Systeme (iKWK) und Wärmenetzen. Wärmenetze und Wärmewende fallen gemäß den Vorgaben der Unterabteilung IIIA ausdrücklich in den Bereich 'Nicht relevant'.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R000793",
+      "org_name": "Bundesverband der Deutschen Süßwarenindustrie e. V. ",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000793/87584",
+      "regulatory_project_title": "Einwegkunststofffondgesetz: Bürokratieabbau beim EWKFondsG und Ausnahme von für den Export bestimmter Produkte",
+      "sending_date": "2026-12-03",
+      "upload_date": "2026-12-16",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/60/23/897868/Stellungnahme-Gutachten-SG2612160005.pdf",
+      "pdf_pages": 5,
+      "sg_number": "SG2612160005",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612160005",
+      "summary": "Mehrere Wirtschaftsverbände und Organisationen <b>fordern</b> in einer Stellungnahme an das Umweltministerium und das Umweltbundesamt eine <b>belastbare Datengrundlage</b> sowie den <b>Nachweis der Kosteneffizienz</b> für die Überarbeitung der EWK-Abgabesätze. Die Verbände kritisieren erhebliche Spannbreiten bei den gemeldeten kommunalen Reinigungskosten sowie starke Kostensteigerungen, deren Ausmaß durch allgemeine Preissteigerungen nicht hinreichend erklärt sei. Zudem wird bemängelt, dass sich von den erwarteten 56.000 Herstellern bislang nur rund 9.065 registriert haben, wodurch eine Minderheit die Kosten trägt. Die Unterzeichner fordern, dass vor einer Erhöhung der Herstellerabgaben zunächst die Zahl der Registrierungen erhöht und die Berechnungsmethode vollständig transparent gemacht wird. Auch eine wirksame Beteiligung der Verbände im weiteren Verfahren wird gefordert, solange noch Anpassungen möglich sind.",
+      "register_description": "Das Einweg-Kunststoff-Fonds-Gesetz bzw. die Auslegung weisen noch Unklarheiten auf, die zu erhöhten Bürokratiekosten und Benachteiligungen deutscher Hersteller beim Export führen. Diese gilt es durch eine entsprechende zielgerichtete Auslegung und Anwendung abzustellen.",
+      "recipients": [
+        "BMUKN"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        },
+        {
+          "code": "FOI_EU_DOMESTIC_MARKET",
+          "label": "EU-Binnenmarkt"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument betrifft Abfallrecht, Kreislaufwirtschaft und das Einwegkunststofffondsgesetz (Umweltrecht/Verbraucherschutz), welches nicht zu den in der Unterabteilung IIIA (BMWE) zugeordneten Themenfeldern (EU-Energiepolitik, Versorgungssicherheit, Strommarkt, Kraftwerke, EE, Klimaschutz/Sektorkopplung, Energiepreise, Energiemonitoring) gehört.",
       "summary_quelle": "pdf_text",
       "gemini_status": "filtered"
     },
@@ -23143,6 +24361,74 @@
       "gemini_status": "filtered"
     },
     {
+      "register_number": "R001246",
+      "org_name": "Zentralverband Deutsches Kraftfahrzeuggewerbe e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001246/90968",
+      "regulatory_project_title": "Durchführungsverordnung zum Zugang zum Batteriepass nach der Verordnung (EU) 2023/1542",
+      "sending_date": "2026-11-13",
+      "upload_date": "2026-11-17",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/46/3e/897710/Stellungnahme-Gutachten-SG2611170015.pdf",
+      "pdf_pages": 6,
+      "sg_number": "SG2611170015",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2611170015",
+      "summary": "Der Zentralverband Deutsches Kraftfahrzeuggewerbe und der Bundesinnungsverband des Kraftfahrzeughandwerks <b>begrüßen</b> den Entwurf für eine Durchführungsverordnung zum <b>Batteriepass</b>, <b>fordern</b> jedoch wesentliche Ergänzungen für die Kfz-Praxis. Der Entwurf bleibe unvollständig, da er sich auf Lesezugriffe beschränke und die unterschiedlichen Anforderungen der Gewerke nicht abbilde. Daher wird eine <b>gewerkespezifische Ausgestaltung</b> des Zugangs für das Kfz-Gewerbe und das Elektrohandwerk gefordert. Neben Leserechten sollen qualifizierte Betriebe definierte <b>Schreibrechte für eigene Reparatur-, Zustands- und Sicherheitsdaten</b> erhalten. Zudem wird ein einheitliches, transparentes und herstellerunabhängiges <b>Autorisierungsverfahren</b> ohne geschäftspolitische Freigabe durch den Hersteller verlangt. Die Beauftragung durch den Fahrzeughalter soll einfach und digital nachweisbar sein.",
+      "register_description": "Ziel der Interessenvertretung ist die Ausgestaltung der Durchführungsverordnung zum Zugang zu Informationen des Batteriepasses nach der Verordnung (EU) 2023/1542. Dabei setzt sich der ZDK für eine gewerkespezifische Berücksichtigung des Kfz-Gewerbes, die ausdrückliche Anerkennung qualifizierter freier und markengebundener Betriebe als zugangsberechtigte Akteure sowie ein transparentes, herstellerunabhängiges Zugangsverfahren ein. Zudem sollen Schreibrechte für eigene Reparatur-, Zustands- und Sicherheitsdaten sowie praxistaugliche und verhältnismäßige Zugangsbedingungen vorgesehen werden.",
+      "recipients": [
+        "BMUKN",
+        "BMV"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        },
+        {
+          "code": "FOI_EU_DOMESTIC_MARKET",
+          "label": "EU-Binnenmarkt"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument behandelt den Zugang zum Batteriepass für Elektrofahrzeugbatterien im Kfz-Gewerbe. Dies betrifft weder die EU-Energiepolitik, Strommarktregulierung, Versorgungssicherheit, erneuerbare Energien (national) noch andere in der Unterabteilung IIIA verortete Themenfelder und fällt nicht unter die Zuständigkeit.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R001246",
+      "org_name": "Zentralverband Deutsches Kraftfahrzeuggewerbe e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001246/90968",
+      "regulatory_project_title": "Digital Omnibus: Änderungen am Data Act",
+      "sending_date": "2026-10-20",
+      "upload_date": "2026-11-17",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/1c/58/897708/Stellungnahme-Gutachten-SG2611170013.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2611170013",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2611170013",
+      "summary": "Der Zentralverband Deutsches Kraftfahrzeuggewerbe <b>fordert im Rahmen des Data Acts einen wirksamen und diskriminierungsfreien Datenzugang</b> für Nutzer sowie unabhängige Marktteilnehmer. Dabei wird betont, dass der <b>Schutz von Geschäftsgeheimnissen nicht als pauschaler Ablehnungsgrund</b> für den Datenzugang missbraucht werden darf. Jede Verweigerung muss auf objektiven Nachweisen beruhen und ein konkretes Risiko eines schwerwiegenden wirtschaftlichen Schadens belegen. Zudem unterliegen Verweigerungen der Datenherausgabe einer verbindlichen behördlichen Überprüfung. Das in der Verordnung vorgesehene <b>Regel-Ausnahme-Verhältnis muss gewahrt bleiben</b>, wobei der Datenzugang stets die Regel darstellt. Schließlich dürfen Unternehmensverbindungen zu Drittländern nicht automatisch zu einer Verweigerung des Datenzugangs führen.",
+      "register_description": "Ziel der Interessenvertretung ist die Ausgestaltung der im Digital Omnibus vorgesehenen Änderungen an der Verordnung (EU) 2023/2854 (Data Act). Dabei setzt sich der ZDK insbesondere für die Sicherstellung eines wirksamen und diskriminierungsfreien Zugangs zu Fahrzeugdaten für Nutzer und unabhängige Marktteilnehmer sowie für eine verhältnismäßige Ausgestaltung der Regelungen zum Schutz von Geschäftsgeheimnissen ein. Kopieren",
+      "recipients": [
+        "BMDS",
+        "BMV",
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_DOMESTIC_MARKET",
+          "label": "EU-Binnenmarkt"
+        },
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument behandelt den EU Data Act und den Datenzugang im Mobilitätssektor (Kraftfahrzeuggewerbe). Dies betrifft kein Themenfeld der Unterabteilung IIIA (kein Bezug zu EU-Energiepolitik, Versorgungssicherheit Strom, Strommarktdata/-regulierung, Kraftwerke, EE national, Klimaschutz/Energiewende oder Energiemonitoring).",
+      "summary_quelle": "pdf_text",
+      "abweichung": true,
+      "abweichung_hinweis": "Das Dokument behandelt den Data Act und den Datenzugang für unabhängige Marktteilnehmer im Mobilitätssektor, was nicht zu den Energie-Themenfeldern der Unterabteilung IIIA gehört.",
+      "abweichung_thema": "Datenzugang im Mobilitätssektor",
+      "gemini_status": "filtered"
+    },
+    {
       "register_number": "R000134",
       "org_name": "ENGIE Deutschland AG",
       "org_url": "https://www.lobbyregister.bundestag.de/suche/R000134/87635",
@@ -29319,6 +30605,70 @@
       ],
       "priority": 2,
       "gemini_relevanz": "Das Dokument befasst sich ausschließlich mit verbraucherschutzrechtlichen Aspekten der digitalen Werbewirtschaft (Dark Patterns, Personalisierung, Influencer-Marketing) im Rahmen des Digital Fairness Act. Es besteht kein inhaltlicher Bezug zu den energiepolitischen Themenfeldern der Unterabteilung IIIA (Energiepolitik, Strommarkt, Erneuerbare Energien).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R002508",
+      "org_name": "Bundesverband des Deutschen Exporthandels e.V. (BDEx)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002508/88114",
+      "regulatory_project_title": "Stellungnahme zu den Überlegungen der Europäischen Kommission zur Einführung von Ausfuhrzöllen auf Aluminiumschrott",
+      "sending_date": "2026-07-06",
+      "upload_date": "2026-10-28",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/48/51/897910/Stellungnahme-Gutachten-SG2610280026.pdf",
+      "pdf_pages": 4,
+      "sg_number": "SG2610280026",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2610280026",
+      "summary": "Der Bundesverband des Deutschen Exporthandels <b>lehnt die Überlegungen der Europäischen Kommission zur Einführung von Ausfuhrzöllen auf Aluminiumschrott ab</b> und warnt vor einem handelspolitischen Paradigmenwechsel. Durch Exportzölle entstehe keine einzige Tonne Aluminiumschrott zusätzlich in Europa, sondern es werde lediglich eine Umverteilung vorhandener Mengen bewirkt. Die eigentlichen Ursachen von Versorgungsengpässen wie hohe Energiepreise und unzureichende Verarbeitungskapazitäten blieben von der Maßnahme unberührt. Der Verband warnt zudem vor dem <b>Verlust an handelspolitischer Glaubwürdigkeit</b> und möglichen Gegenreaktionen wichtiger Partnerländer. Statt neuer Handelshemmnisse sollten <b>marktwirtschaftliche Instrumente wie Investitionen in Recyclingkapazitäten</b> und wettbewerbsfähige Energiepreise Vorrang erhalten. Die Bundesregierung wird aufgefordert, sich bei der Kommission eindeutig <b>gegen Ausfuhrzölle und Exportbeschränkungen auszusprechen</b>.",
+      "register_description": "Die EU-Kommission kündigt für Q4 2026 die Veröffentlichung eines Gesetzesentwurfs für die Einführung von Handelsbeschränkungen, beispielsweise Ausfuhrzölle oder Zollkontingente, für Aluminiumschrott. Ziel der Stellungnahme ist es, die Bundesregierung dazu aufzufordern, sich gegenüber der Europäischen Kommission gegen die Einführung von Ausfuhrzöllen auf Aluminiumschrott und weitere Rohstoffe auszusprechen. Statt neuer Handelshemmnisse setzt sich der BDEx für marktwirtschaftliche Maßnahmen zur Stärkung der europäischen Rohstoffversorgung, wettbewerbsfähiger Verarbeitungs- und Recyclingkapazitäten sowie offener und resilienter Lieferketten ein.",
+      "recipients": [
+        "AA",
+        "BKAmt",
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument behandelt handelspolitische Maßnahmen (Ausfuhrzölle auf Aluminiumschrott und Rohstoffe) und fällt damit nicht in die spezifischen Themenfelder der Unterabteilung IIIA des BMWK (EU-Energiepolitik, Strommarkt, Netze, Erneuerbare Energien, Versorgungssicherheit etc.).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R002508",
+      "org_name": "Bundesverband des Deutschen Exporthandels e.V. (BDEx)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002508/88114",
+      "regulatory_project_title": "Deutsche Außenhandelsstrategie für mehr Wettbewerbsfähigkeit, wirtschaftliche Sicherheit und offenen Welthandel",
+      "sending_date": "2026-09-11",
+      "upload_date": "2026-10-28",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/a6/b4/897908/Stellungnahme-Gutachten-SG2610280025.pdf",
+      "pdf_pages": 20,
+      "sg_number": "SG2610280025",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2610280025",
+      "summary": "Der Bundesverband des Deutschen Exporthandels e.V. <b>empfiehlt</b> in seinem Grundsatzpapier eine umfassende <b>Deutsche Außenhandelsstrategie 2026/2027</b> zur Stärkung von Wettbewerbsfähigkeit und wirtschaftlicher Sicherheit. Das Dokument <b>fordert</b> die Vollendung des europäischen Binnenmarktes sowie den Abbau von Handelshemmnissen und Bürokratie. Zur Erhöhung der <b>wirtschaftlichen Sicherheit</b> sollen Lieferketten durch strategische Partnerschaften diversifiziert werden. Zudem wird eine Harmonisierung der europäischen <b>Exportkontrolle</b> sowie eine praxisnahe Reform des Unionszollkodex angestrebt. Die <b>Außenwirtschaftsförderung</b> soll zu einem integrierten System aus Export-, Import- und Investitionsförderung weiterentwickelt werden.",
+      "register_description": "Erreichung einer Deutschen Außenhandelsstrategie 2026/2027, die für mehr Wettbewerbsfähigkeit, wirtschaftliche Sicherheit und offenen Welthandel steht, um den nationalen und eruopäischen Markt zu stärken und den Außenhändlern offenen, bürokratiearmen und regelbasierten Handel zu ermöglichen",
+      "recipients": [
+        "AA",
+        "BKAmt",
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        },
+        {
+          "code": "FOI_EU_DOMESTIC_MARKET",
+          "label": "EU-Binnenmarkt"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument befasst sich mit der allgemeinen deutschen Außenhandels- und Außenwirtschaftsstrategie (Binnenmarkt, Handelspolitik, Diversifizierung, Exportkontrolle, Zollrecht, Außenwirtschaftsförderung). Es enthält keinen Bezug zu den in der Unterabteilung IIIA relevanten Themenfeldern wie EU-Energiepolitik, Strommarkt, Kraftwerke oder Erneuerbare Energien.",
       "summary_quelle": "pdf_text",
       "gemini_status": "filtered"
     },
@@ -41881,7 +43231,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument befasst sich direkt mit dem Netzanschlusspaket, der Synchronisierung von Erneuerbaren Energien und Netzausbau, Redispatch-Vorbehalten, Wirkleistungsbegrenzungen und Netzanschlussregulierungen, was zentrale Aspekte des Strommarktdesigns und der Netze in der Unterabteilung IIIA sind.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R003891",
@@ -41914,7 +43264,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft unmittelbar das Strommarktdesign, die EEG-Finanzierung sowie die Erneuerbaren Energien (national) im Rahmen des Netzausbaus und der Netzintegration.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000098",
@@ -137380,6 +138730,6 @@
       "abweichung_thema": "Gesetzliche Regelung der Berufsbezeichnungen Gutachter und…"
     }
   ],
-  "gemini_filtered_out": 1580,
+  "gemini_filtered_out": 1617,
   "gemini_legacy_open": 0
 }
