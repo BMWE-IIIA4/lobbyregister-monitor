@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T08:15:11.819309+01:00",
-  "newly_added": 46,
+  "generated_at": "2026-12-25T08:32:52.394904+01:00",
+  "newly_added": 1,
   "statements": [
     {
       "register_number": "R007167",
@@ -81,7 +81,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument behandelt die Ausgestaltung und Teilnahmebedingungen von Klimaschutzverträgen (Carbon Contracts for Difference), welche dem Themenfeld Klimaschutz und Dekarbonisierung zugeordnet sind.",
       "summary_quelle": "pdf_scan",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R006902",
@@ -109,7 +109,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument befasst sich direkt mit der nationalen Umsetzung der EU-Gas-Richtlinie (EU 2024/1788) im E-EnWG und betrifft damit die EU-Energiepolitik, das Strom- und Gasmarktendesign sowie den Netzanschluss und Netzzugang für erneuerbare Gase.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001688",
@@ -140,7 +140,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft direkt das EEG 2027, das Netzanschlusspaket sowie Strommarkt- und Redispatch-Regelungen, welche in die Zuständigkeit der Unterabteilung IIIA fallen.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R007660",
@@ -167,7 +167,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument befasst sich intensiv mit dem Netzausbau, der Versorgungssicherheit, dem Strommarkt und den regulatorischen Rahmenbedingungen für die Netzinfrastruktur in Deutschland, was direkt in den Zuständigkeitsbereich der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R007372",
@@ -194,7 +194,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt den Ausbau des deutschen Übertragungsnetzes, den Netzentwicklungsplan Strom sowie den Bundesbedarfsplan, was direkt in den Bereich der Versorgungssicherheit und des Strommarktdesigns bzw. der Netzinfrastruktur der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R007372",
@@ -221,7 +221,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt den Netzausbau, den Bundesbedarfsplan, das Strommarktdesign, Strompreiszonen sowie die Versorgungssicherheit im Rahmen der Energiewende und fällt damit direkt in die Zuständigkeit der Unterabteilung IIIA.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R007372",
@@ -248,7 +248,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt den Strombedarf und den Netzausbau als strategische Frage für Industrie, Rechenzentren und Sektorkopplung, was direkt in den Zuständigkeitsbereich der Unterabteilung IIIA (Versorgungssicherheit Strom, Strommarktdesign und -regulierung, Netzinfrastruktur) fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R007372",
@@ -279,7 +279,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt den EU-Wasserstoffmarkt, die Dekarbonisierung des Verkehrssektors als Teil der europäischen Energie- und Klimapolitik sowie den industriellen Wasserstoffhochlauf.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000553",
@@ -310,7 +310,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die im WindSeeG-Referentenentwurf geregelten Offshore-Anbindungen und Wasserstoffinfrastrukturen in der AWZ und fällt damit direkt unter die Stromerzeugung & Kraftwerke / Erneuerbare Energien / Energienetze der Unterabteilung IIIA.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001248",
@@ -3459,6 +3459,37 @@
       "gemini_status": "filtered",
       "gemini_relevanz": "Das Dokument behandelt die Einführung einer strategischen Gasreserve (Handlungsreserve) im EnWG zur Krisenvorsorge. Gasspeicher fallen gemäß den Richtlinien der Unterabteilung IIIA (BMWE) unter den expliziten Ausschluss (Nicht relevant: Gasspeicher). Daher ist das Dokument trotz des Energiebezugs nicht relevant für die zugewiesenen Themenfelder.",
       "summary_quelle": "pdf_text"
+    },
+    {
+      "register_number": "R002297",
+      "org_name": "EnBW Energie Baden-Württemberg AG",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002297/90921",
+      "regulatory_project_title": "Gasversorgungssicherheit - Lieferantenverpflichtung",
+      "sending_date": "2026-12-17",
+      "upload_date": "2026-12-22",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/6b/92/898834/Stellungnahme-Gutachten-SG2612220179.pdf",
+      "pdf_pages": 3,
+      "sg_number": "SG2612220179",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612220179",
+      "summary": "Die EnBW Energie Baden-Württemberg AG <b>lehnt die Einführung einer zusätzlichen Lieferantenverpflichtung</b> zur Gasversorgungssicherheit grundsätzlich ab, da bereits ausreichende marktbasierte Vorsorge- und Beschaffungspflichten bestehen. Ohne nachweisbaren Zusatznutzen drohen zusätzliche Bürokratie, Kosten sowie Fehlanreize für bestehende Instrumente. Für den Fall der Weiterverfolgung schlägt das Unternehmen vor, die Regelung durch eine <b>Präzisierung des § 53a EnWG</b> oder eine separate Gasversorgungsstandardverordnung umzusetzen. Dabei sollten die Szenarien auf <b>7-tägige beziehungsweise 30-tägige Kältewellen</b> begrenzt und der Ausfall der Importinfrastruktur ausgenommen werden. Zudem wird gefordert, die Verpflichtung direkt bei den Lieferanten für sämtliche Letztverbraucher anzusetzen und <b>technologie- und beschaffungsneutrale Erfüllungsoptionen</b> wie Speicherverträge oder LNG-Bezüge anzuerkennen. Die Einhaltung soll durch eine anlassbezogene Ex-post-Kontrolle anstelle einer jährlichen unaufgeforderten Datenübermittlung überprüft werden.",
+      "register_description": "Das Bundesministerium für Wirtschaft und Energie hat im Kontext der Gasversorgungssicherheit die mögliche Einführung einer Lieferantenverpflichtung angekündigt. Ziel ist die Einführung einer Lieferantenverpflichtung, die den zusätzlichen bürokratischen Aufwand und die Mehrkosten möglichst gering hält und zugleich die unterschiedlichen Beschaffungsmodelle der Marktteilnehmer berücksichtigt.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OTHER",
+          "label": "Energie (sonstige)"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument behandelt das Thema Gasspeicher bzw. Gasversorgungssicherheit, welches gemäss den Ausschlusskriterien der Unterabteilung IIIA (Gasspeicher, Wärmewende etc.) nicht in den Zuständigkeitsbereich fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
     },
     {
       "register_number": "R001655",
@@ -8538,7 +8569,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt resilientete Energiesysteme, Energieinfrastruktur, Dekarbonisierung und den Ausbau der erneuerbaren Energien als zentralen Investitionsbereich.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R007556",
@@ -8569,7 +8600,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die Standortbedingungen für Rechenzentren, die Einbeziehung in den Industriestrompreis-Rahmen sowie das Energieeffizienzgesetz, was unmittelbar in die Zuständigkeit des BMWK fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000337",
@@ -138730,6 +138761,6 @@
       "abweichung_thema": "Gesetzliche Regelung der Berufsbezeichnungen Gutachter und…"
     }
   ],
-  "gemini_filtered_out": 1617,
+  "gemini_filtered_out": 1618,
   "gemini_legacy_open": 0
 }

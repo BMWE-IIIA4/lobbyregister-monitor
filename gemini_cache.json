@@ -52345,5 +52345,18 @@
     "abweichung": false,
     "abweichung_hinweis": "",
     "geprueft_am": "2026-12-24"
+  },
+  "SG2612220179": {
+    "relevant": false,
+    "relevanz_grund": "Das Dokument behandelt das Thema Gasspeicher bzw. Gasversorgungssicherheit, welches gemäss den Ausschlusskriterien der Unterabteilung IIIA (Gasspeicher, Wärmewende etc.) nicht in den Zuständigkeitsbereich fällt.",
+    "zusammenfassung": "Die EnBW Energie Baden-Württemberg AG <b>lehnt die Einführung einer zusätzlichen Lieferantenverpflichtung</b> zur Gasversorgungssicherheit grundsätzlich ab, da bereits ausreichende marktbasierte Vorsorge- und Beschaffungspflichten bestehen. Ohne nachweisbaren Zusatznutzen drohen zusätzliche Bürokratie, Kosten sowie Fehlanreize für bestehende Instrumente. Für den Fall der Weiterverfolgung schlägt das Unternehmen vor, die Regelung durch eine <b>Präzisierung des § 53a EnWG</b> oder eine separate Gasversorgungsstandardverordnung umzusetzen. Dabei sollten die Szenarien auf <b>7-tägige beziehungsweise 30-tägige Kältewellen</b> begrenzt und der Ausfall der Importinfrastruktur ausgenommen werden. Zudem wird gefordert, die Verpflichtung direkt bei den Lieferanten für sämtliche Letztverbraucher anzusetzen und <b>technologie- und beschaffungsneutrale Erfüllungsoptionen</b> wie Speicherverträge oder LNG-Bezüge anzuerkennen. Die Einhaltung soll durch eine anlassbezogene Ex-post-Kontrolle anstelle einer jährlichen unaufgeforderten Datenübermittlung überprüft werden.",
+    "quelle": "pdf_text",
+    "hauptgegenstand": "Gasversorgungssicherheit - Lieferantenverpflichtung",
+    "bezug": "kern",
+    "hauptgesetz": "EnWG",
+    "thema_kurz": "Lieferantenverpflichtung Gasversorgung",
+    "abweichung": false,
+    "abweichung_hinweis": "",
+    "geprueft_am": "2026-12-25"
   }
 }
