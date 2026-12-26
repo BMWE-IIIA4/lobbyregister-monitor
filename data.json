@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T08:32:52.394904+01:00",
+  "generated_at": "2026-12-26T08:07:00.380822+01:00",
   "newly_added": 1,
   "statements": [
     {
@@ -14097,6 +14097,41 @@
       "gemini_relevanz": "Das Dokument adressiert direkt die Finanzierung des Wasserstoffhochlaufs durch Differenzkostenverträge (CfDs), was ein zentrales Element der EU-Energiepolitik und der nationalen Wasserstoffstrategie des BMWE darstellt.",
       "summary_quelle": "pdf_text",
       "gemini_status": "cached"
+    },
+    {
+      "register_number": "R001753",
+      "org_name": "BP Europa SE",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001753/90346",
+      "regulatory_project_title": "Verschiedene Änderungen in der nationalen Umsetzung der RED II- Novelle",
+      "sending_date": "2026-11-05",
+      "upload_date": "2026-12-15",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/35/4e/899352/Stellungnahme-Gutachten-SG2612150096.pdf",
+      "pdf_pages": 1,
+      "sg_number": "SG2612150096",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612150096",
+      "summary": "Die BP Europa SE <b>fordert die umgehende Schließung</b> des sogenannten maritimen Schlupflochs. Die bestehende Regulierungslücke erlaubt derzeit die Anrechnung von Kraftstoffen aus dem Seeverkehr sowohl auf die Treibhausgasquote als auch auf die Mindestanteile. Eine solche Regelung führt nachweislich zu Verzerrungen der Marktbedingungen und beeinträchtigt das Vertrauen in die Integrität des Treibhausgasquotensystems. Das Unternehmen spricht sich daher dafür aus, die gesetzliche Ermächtigungsgrundlage nach § 37d Abs. 2 Nr. 22 BImSchG <b>umgehend umzusetzen</b>. Dadurch soll ab dem 1. Januar 2027 die Anrechnung von Kraftstoffmengen <b>auf den landgebundenen Verkehr beschränkt</b> werden.",
+      "register_description": "Ambitionierte und zeitnahe Umsetzung der Revision der EU Erneuerbare-Energien-Richtlinie mit Erhöhung des THG-Minderungs-Mandats unter Beibehaltung der sektoralen Ziele für Straße, Marine und Luftfahrt, uneingeschränkter Nutzung aller RED-konformen und zertifiziert nachhaltigen Roh- und Kraftstoffe sowie Technologien, Stärkung von Zertifizierungs- und Kontrollprozessen. Um die Treibhausgasquote und die rechtlichen Vorgaben im Jahr 2026 effizient und kostengünstig umzusetzen, benötigen Marktteilnehmer klare Zeitvorgaben und ausreichend Zeit zur Umsetzung, insb. angesichts bedeutender Veränderungen auf dem Markt aufgrund erhöhter Ambition und der Abschaffung der Doppelzählung für fortschrittliche Biokraftstoffe - Abschaffung der Doppelzählung muss rückwirkend zum 1.1.26 umgesetzt werden.",
+      "recipients": [
+        "BMUKN"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument betrifft die nationale Umsetzung der RED II-Novelle und Regelungen zur Treibhausgasquote im Rahmen der EU-Energie- und Klimapolitik, welche in den Zuständigkeitsbereich der Unterabteilung IIIA fallen.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
     },
     {
       "register_number": "R001459",
