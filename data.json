@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-26T08:07:00.380822+01:00",
-  "newly_added": 1,
+  "generated_at": "2026-12-27T07:58:54.067666+01:00",
+  "newly_added": 0,
   "statements": [
     {
       "register_number": "R007167",
@@ -14131,7 +14131,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die nationale Umsetzung der RED II-Novelle und Regelungen zur Treibhausgasquote im Rahmen der EU-Energie- und Klimapolitik, welche in den Zuständigkeitsbereich der Unterabteilung IIIA fallen.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001459",
