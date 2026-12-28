@@ -52371,5 +52371,31 @@
     "abweichung": false,
     "abweichung_hinweis": "",
     "geprueft_am": "2026-12-26"
+  },
+  "SG2612270005": {
+    "relevant": false,
+    "relevanz_grund": "Das Dokument betrifft die Telekommunikations- und Mobilfunkinfrastruktur sowie deren Stromanschlüsse, was nicht in die spezifischen Themenfelder der Unterabteilung IIIA (Elektrizitätsbinnenmarkt, Strommarkt, Netze im Sinne von EnWG/Redispatch, Erneuerbare Energien, Kraftwerke etc.) fällt. Telekommunikationsinfrastruktur und Mobilfunkstandorte sind nicht dem originären Energierecht oder den Energiemarktthemen des BMWK-Bereichs Energie zugeordnet.",
+    "zusammenfassung": "Die <b>ATC EH GmbH & Co. KG</b> betont die <b>Zusammenarbeit von Mobilfunk- und Energieinfrastruktur</b> als zentrale Herausforderung. Das Unternehmen <b>hebt hervor</b>, dass eine verlässliche Stromversorgung für die Konnektivität unerlässlich ist. Gleichzeitig wird eine leistungsfähige Konnektivität für die umfassende <b>Digitalisierung der Stromnetze</b> benötigt. Im vorliegenden Dokument sind weite Teile des Textes geschwärzt oder nicht lesbar. Aus den sichtbaren Passagen ergeben sich keine weiteren konkreten Forderungen oder detaillierten Regelungsvorschläge. Weitere spezifische Sachverhalte werden in der Stellungnahme nicht genannt.",
+    "quelle": "pdf_text",
+    "hauptgegenstand": "Stromanbindung neuer Mobilfunkstandorte",
+    "bezug": "kern",
+    "hauptgesetz": "",
+    "thema_kurz": "Stromanbindung Mobilfunkstandorte",
+    "abweichung": false,
+    "abweichung_hinweis": "",
+    "geprueft_am": "2026-12-28"
+  },
+  "SG2612270001": {
+    "relevant": false,
+    "relevanz_grund": "Das Dokument betrifft ausschließlich den Mobilfunkausbau, Telekommunikationsinfrastrukturen und digitale Netze. Zwar wird die Abhängigkeit von Strominfrastrukturen erwähnt, es handelt sich jedoch um ein telekommunikationsrechtliches Thema, das nicht in die Zuständigkeit der Unterabteilung IIIA (Energiepolitik) fällt.",
+    "zusammenfassung": "Das Unternehmen <b>ATC EH GmbH & Co. KG</b> fordert verbesserte Rahmenbedingungen für einen flächendeckenden und zukunftsfähigen Mobilfunkausbau. Verzögerungen beim Stromanschluss mit einem typischen Bedarf von 30 bis 40 kW werden als größter Engpass insbesondere im ländlichen Raum benannt. Das Unternehmen verlangt eine <b>priorisierte Bearbeitung</b> von Stromanschlüssen sowie <b>verbindliche Fristen</b> für vollständige Angebote und Realisierung. Zudem wird ein transparenter Zugang zu Netzverläufen, Kosten und dem geeignetsten Netzanschlusspunkt gefordert. Mobilfunkstandorte müssten in regulatorischen Anpassungen im Energie- und Telekommunikationsbereich berücksichtigt werden. Schließlich plädiert das Unternehmen dafür, Neutral-Host-TowerCos in den Ausbau einzubeziehen und Ausnahmen von PV-Dachverpflichtungen zugunsten der Mobilfunkinfrastruktur vorzusehen.",
+    "quelle": "pdf_text",
+    "hauptgegenstand": "Prüfung und Anpassung der rechtlichen Rahmenbedingungen für beschleunigte Stromanschlüsse neuer Mobilfunkstandorte",
+    "bezug": "kern",
+    "hauptgesetz": "",
+    "thema_kurz": "Stromanschlüsse Mobilfunkstandorte",
+    "abweichung": false,
+    "abweichung_hinweis": "",
+    "geprueft_am": "2026-12-28"
   }
 }

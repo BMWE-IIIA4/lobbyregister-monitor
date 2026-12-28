@@ -1,7 +1,62 @@
 {
-  "generated_at": "2026-12-27T07:58:54.067666+01:00",
-  "newly_added": 0,
+  "generated_at": "2026-12-28T08:55:44.084982+01:00",
+  "newly_added": 2,
   "statements": [
+    {
+      "register_number": "R005983",
+      "org_name": "ATC EH GmbH & Co. KG",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R005983/90986",
+      "regulatory_project_title": "Prüfung und Anpassung der rechtlichen Rahmenbedingungen für beschleunigte Stromanschlüsse neuer Mobilfunkstandorte",
+      "sending_date": "2026-11-27",
+      "upload_date": "2026-12-27",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/82/9f/900491/Stellungnahme-Gutachten-SG2612270005.pdf",
+      "pdf_pages": 1,
+      "sg_number": "SG2612270005",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612270005",
+      "summary": "Die <b>ATC EH GmbH & Co. KG</b> betont die <b>Zusammenarbeit von Mobilfunk- und Energieinfrastruktur</b> als zentrale Herausforderung. Das Unternehmen <b>hebt hervor</b>, dass eine verlässliche Stromversorgung für die Konnektivität unerlässlich ist. Gleichzeitig wird eine leistungsfähige Konnektivität für die umfassende <b>Digitalisierung der Stromnetze</b> benötigt. Im vorliegenden Dokument sind weite Teile des Textes geschwärzt oder nicht lesbar. Aus den sichtbaren Passagen ergeben sich keine weiteren konkreten Forderungen oder detaillierten Regelungsvorschläge. Weitere spezifische Sachverhalte werden in der Stellungnahme nicht genannt.",
+      "register_description": "Prüfung und Anpassung der rechtlichen Rahmenbedingungen für schnelle und effiziente Stromanschlüsse neuer Mobilfunkstandorte mittels Fristen für Angebotserstellung, unverzüglicher Realisierung, erhöhter Transparenz bei den Kosten sowie den Netzverläufen, mehr Auswahlmöglichkeiten sowie einer Priorisierung von Mobilfunkstandorten bei der Stromanbindung durch Verteilnetzbetreiber.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument betrifft die Telekommunikations- und Mobilfunkinfrastruktur sowie deren Stromanschlüsse, was nicht in die spezifischen Themenfelder der Unterabteilung IIIA (Elektrizitätsbinnenmarkt, Strommarkt, Netze im Sinne von EnWG/Redispatch, Erneuerbare Energien, Kraftwerke etc.) fällt. Telekommunikationsinfrastruktur und Mobilfunkstandorte sind nicht dem originären Energierecht oder den Energiemarktthemen des BMWK-Bereichs Energie zugeordnet.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R005983",
+      "org_name": "ATC EH GmbH & Co. KG",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R005983/90986",
+      "regulatory_project_title": "Prüfung und Anpassung der rechtlichen Rahmenbedingungen für beschleunigte Stromanschlüsse neuer Mobilfunkstandorte",
+      "sending_date": "2026-11-27",
+      "upload_date": "2026-12-27",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/b4/1b/900487/Stellungnahme-Gutachten-SG2612270001.pdf",
+      "pdf_pages": 5,
+      "sg_number": "SG2612270001",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612270001",
+      "summary": "Das Unternehmen <b>ATC EH GmbH & Co. KG</b> fordert verbesserte Rahmenbedingungen für einen flächendeckenden und zukunftsfähigen Mobilfunkausbau. Verzögerungen beim Stromanschluss mit einem typischen Bedarf von 30 bis 40 kW werden als größter Engpass insbesondere im ländlichen Raum benannt. Das Unternehmen verlangt eine <b>priorisierte Bearbeitung</b> von Stromanschlüssen sowie <b>verbindliche Fristen</b> für vollständige Angebote und Realisierung. Zudem wird ein transparenter Zugang zu Netzverläufen, Kosten und dem geeignetsten Netzanschlusspunkt gefordert. Mobilfunkstandorte müssten in regulatorischen Anpassungen im Energie- und Telekommunikationsbereich berücksichtigt werden. Schließlich plädiert das Unternehmen dafür, Neutral-Host-TowerCos in den Ausbau einzubeziehen und Ausnahmen von PV-Dachverpflichtungen zugunsten der Mobilfunkinfrastruktur vorzusehen.",
+      "register_description": "Prüfung und Anpassung der rechtlichen Rahmenbedingungen für schnelle und effiziente Stromanschlüsse neuer Mobilfunkstandorte mittels Fristen für Angebotserstellung, unverzüglicher Realisierung, erhöhter Transparenz bei den Kosten sowie den Netzverläufen, mehr Auswahlmöglichkeiten sowie einer Priorisierung von Mobilfunkstandorten bei der Stromanbindung durch Verteilnetzbetreiber.",
+      "recipients": [
+        "BMDS",
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument betrifft ausschließlich den Mobilfunkausbau, Telekommunikationsinfrastrukturen und digitale Netze. Zwar wird die Abhängigkeit von Strominfrastrukturen erwähnt, es handelt sich jedoch um ein telekommunikationsrechtliches Thema, das nicht in die Zuständigkeit der Unterabteilung IIIA (Energiepolitik) fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
     {
       "register_number": "R007167",
       "org_name": "BALANCE Erneuerbare Energien GmbH",
@@ -138796,6 +138851,6 @@
       "abweichung_thema": "Gesetzliche Regelung der Berufsbezeichnungen Gutachter und…"
     }
   ],
-  "gemini_filtered_out": 1618,
+  "gemini_filtered_out": 1620,
   "gemini_legacy_open": 0
 }
