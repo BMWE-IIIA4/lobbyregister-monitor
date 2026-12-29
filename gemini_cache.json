@@ -52397,5 +52397,44 @@
     "abweichung": false,
     "abweichung_hinweis": "",
     "geprueft_am": "2026-12-28"
+  },
+  "SG2612280017": {
+    "relevant": true,
+    "relevanz_grund": "Das Dokument behandelt die Netzintegration von erneuerbaren Energien und die Steuerbarkeit von Erzeugungsanlagen in Verteilnetzen, was direkt in das Themenfeld der Unterabteilung IIIA (Strommarktdesign & -regulierung / Erneuerbare Energien) faellt.",
+    "zusammenfassung": "Die envia Mitteldeutsche Energie AG <b>lehnt</b> eine kurzfristige Verpflichtung zur <b>Steuerbarkeit aller Bestandsanlagen</b>, insbesondere kleiner PV-Anlagen, kritisch ab. Grund dafür sind sehr unterschiedliche Wechselrichter, Zählerschränke und Schnittstellen sowie das Fehlen einer standardisierten Nachrüstlösung. Das Unternehmen sammelt derzeit praktische Erfahrungen mit Steuerboxen und arbeitet an einer standardisierten Plug-and-Play-Lösung. Für den Erfolg seien einheitliche technische Schnittstellen und eine klare Verantwortungsgrenze zwischen Messstellenbetreiber und Anlagenbetreiber erforderlich. Zudem müssten Kosten, Entschädigungsfragen sowie Prozess- und Abrechnungsaufwände gesetzlich gelöst werden. Eine <b>Steuerbarkeit von Einspeiseanlagen</b> im Bereich von 7 bis 100 kW sollte nach Empfehlung des Unternehmens <b>nur für Neuanlagen</b> umgesetzt werden.",
+    "quelle": "pdf_text",
+    "hauptgegenstand": "Steuerbarkeit von Einspeiseanlagen im Verteilnetz",
+    "bezug": "teilaspekt",
+    "hauptgesetz": "",
+    "thema_kurz": "Steuerbarkeit von EE-Bestandsanlagen",
+    "abweichung": false,
+    "abweichung_hinweis": "",
+    "geprueft_am": "2026-12-29"
+  },
+  "SG2612280008": {
+    "relevant": false,
+    "relevanz_grund": "Das Dokument betrifft ausschließlich Verfahrensfragen und Bürokratieabbau bei Verbraucherschlichtungsstellen der Finanzwirtschaft (Änderung von FinSV und VSBG) und weist keinen Bezug zu den Energierechtsthemen der Unterabteilung IIIA auf.",
+    "zusammenfassung": "Die <b>Finanzschlichtungsstellen schlagen vor</b>, Maßnahmen zur <b>Verfahrensvereinfachung und zum Bürokratieabbau</b> anlässlich steigender Verfahrenszahlen durch KI-Eingaben umzusetzen. Wegen des massiven Anstiegs komplexer und umfangreicher Anträge drohen längere Verfahrensdauern und eine Überlastung. Als Zulässigkeitsvoraussetzung soll die vorherige Beschwerde beim Unternehmen auch in der FinSV verankert werden. Nach einer Rücknahme des Schlichtungsantrags soll ein erneuter Antrag unstatthaft sein. Die Pflicht zur Einholung einer schriftlichen Versicherung soll entfallen und die Entscheidungskompetenz der Geschäftsstellen gestärkt werden. Zudem werden die Annahme von Schlichtungsvorschlägen über ein Webportal, der Verzicht auf Annahmeerklärungen bei vollständig bindenden Sprüngen sowie datenschutzrechtliche Klarstellungen und Aufbewahrungsfristen gefordert.",
+    "quelle": "pdf_text",
+    "hauptgegenstand": "Änderung von FinSV und VSBG",
+    "bezug": "kern",
+    "hauptgesetz": "",
+    "thema_kurz": "Verbraucherstreitbeilegung FinSV VSBG",
+    "abweichung": false,
+    "abweichung_hinweis": "",
+    "geprueft_am": "2026-12-29"
+  },
+  "SG2612230012": {
+    "relevant": false,
+    "relevanz_grund": "Das Dokument behandelt die Gasinfrastruktur, Biomethanerzeugung, Wärmeplanung (WPG) und Fernwärme/Gasnetze. Gemäß den Richtlinien der Unterabteilung IIIA fallen Wärme, Wärmenetze und Gasnetze/Gasspeicher nicht in den originären Zuständigkeitsbereich (Nicht relevant: Prozesswärme, Wärmenetze, Wärmewende, Fernwärme, BEG, Gasspeicher).",
+    "zusammenfassung": "Die <b>GASAG AG</b> <b>schlägt vor</b>, <b>Biomethannetzgebiete rechtlich</b> im Energiewirtschaftsgesetz zu <b>verankern</b>. Verteil- und Fernleitungsnetzbetreiber sollen Gebiete anhand von Potenzial, Kapazität und Nachfrage ausweisen. Für Biomethanerzeuger soll <b>Investitionssicherheit</b> durch Anschlussprivilegien und Bestandsschutz geschaffen werden, allerdings beschränkt auf geeignete Standorte. Die <b>bundesweite Kostenwälzung</b> für Anschlüsse soll fortgeführt und als effizient anerkannt werden. Zudem wird eine Integration der Netzgebiete in das Wärmeplanungsgesetz und vorgelagerte Netzplanungen gefordert. Ein zukunftsfähiges Methannetz soll neben dem Wasserstoffnetz als Teil der Zielinfrastruktur gesichert werden. Schließlich fordert das Unternehmen faire Wettbewerbsbedingungen für die regionale Biomethanerzeugung im Kontext der Grüngasquote.",
+    "quelle": "pdf_text",
+    "hauptgegenstand": "Schaffung eines regulatorischen Rahmens für Biomethan-Netzgebiete",
+    "bezug": "kern",
+    "hauptgesetz": "EnWG",
+    "thema_kurz": "Biomethan-Netzgebiete",
+    "abweichung": true,
+    "abweichung_hinweis": "Das Dokument behandelt: Schaffung eines regulatorischen Rahmens für Biomethan-Netzgebiete",
+    "geprueft_am": "2026-12-29"
   }
 }
