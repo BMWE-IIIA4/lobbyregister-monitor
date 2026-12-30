@@ -1,7 +1,395 @@
 {
-  "generated_at": "2026-12-29T09:01:05.219306+01:00",
-  "newly_added": 3,
+  "generated_at": "2026-12-30T08:47:07.166450+01:00",
+  "newly_added": 19,
   "statements": [
+    {
+      "register_number": "R002500",
+      "org_name": "Aluminium Deutschland e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002500/89840",
+      "regulatory_project_title": "Industrial Accelerator Act IAA",
+      "sending_date": "2026-10-19",
+      "upload_date": "2026-12-29",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/77/28/902014/Stellungnahme-Gutachten-SG2612290053.pdf",
+      "pdf_pages": 4,
+      "sg_number": "SG2612290053",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612290053",
+      "summary": "Der Verband <b>Aluminium Deutschland</b> <b>begruesst</b> den Vorschlag der EU-Kommission für einen Industrial Accelerator Act (IAA) zur Stärkung industrieller Wertschöpfung. Freihandels- und Abkommenspartner dürfen nach Auffassung des Verbands nicht pauschal dem Unionsursprung gleichgestellt werden. Eine Einbeziehung weiterer Drittstaaten soll ausschließlich über eine strenge Opt-in-Klausel mit Gegenseitigkeit, vergleichbaren CO2-Kosten und gleichwertigen Nachhaltigkeitsstandards erfolgen. Der CO2-Fußabdruck von Aluminium darf methodisch nicht mit CBAM- oder ETS-Logiken vermischt werden. Die Definition von CO2-arem Aluminium soll branchenspezifisch und unter Berücksichtigung des Recyclings entwickelt werden. Für Anwendungen in Gebäuden, Infrastruktur und zivilen Kraftfahrzeugen wird eine Mindestquote von 25 % CO2-armem Aluminium mit Unionsursprung vorgeschlagen. Zusätzliche Nachweispflichten und Berichtssysteme müssen einfach und mit bestehenden Systemen kompatibel sein.",
+      "register_description": "Aluminium Deutschland setzt sich für die Stärkung der Nachfrage nach CO2-armem Aluminium mit Unionsursprung im Rahmen der öffentlichen Beschaffung und öffentlicher Förderprogramme ein. Eine pauschale Gleichstellung von Freihandels- und Abkommenspartnern mit dem Unionsursprung soll verhindert werden. Die Einbeziehung weiterer Drittstaaten soll an Gegenseitigkeit beim Marktzugang, vergleichbare CO2-Kosten und gleichwertige Nachhaltigkeitsstandards geknüpft werden.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        },
+        {
+          "code": "FOI_EU_DOMESTIC_MARKET",
+          "label": "EU-Binnenmarkt"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument behandelt den EU-Vorschlag zum Industrial Accelerator Act (IAA) hinsichtlich CO2-armer Materialien, europäischer Herkunftsregeln und industriepolitischer Rahmenbedingungen im EU-Binnenmarkt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R002500",
+      "org_name": "Aluminium Deutschland e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002500/89840",
+      "regulatory_project_title": "Reform der allgemeinen Netzentgeltsystematik (Festlegung)",
+      "sending_date": "2026-09-01",
+      "upload_date": "2026-12-29",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/eb/f0/902008/Stellungnahme-Gutachten-SG2612290052.pdf",
+      "pdf_pages": 5,
+      "sg_number": "SG2612290052",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612290052",
+      "summary": "Der Verband Aluminium Deutschland e.V. <b>fordert</b> im Rahmen der BNetzA-Reform eine kosteneffiziente und verursachergerechte Ausgestaltung der Netzentgeltsystematik sowie die <b>Vermeidung zusätzlicher Netzentgeltbelastungen</b> für energieintensive Unternehmen. Um unkalkulierbare Kostenrisiken durch Netzausbau und Netzanschlusskapazitäten abzuwenden, wird die <b>Einführung eines absoluten Caps</b> für stromintensive Abnahmestellen vorgeschlagen. Bezüglich betrieblicher Flexibilität wird betont, dass Potenziale in der Aluminiumproduktion durch technische, ökonomische und rechtliche Restriktionen stark begrenzt sind und Flexibilität <b>asymmetrisch sowie freiwillig</b> bleiben muss. Bei einer Umstellung auf Kapazitätspreise warnt der Verband vor drakonischen Pönalen und fordert flexible Buchungszeiträume sowie Ausnahmen für Lastspitzen. Zudem wird die grundsätzliche Beteiligung von Erzeugungsanlagen an den Netzkosten <b>befürwortet</b>, sofern dadurch keine zusätzlichen Strompreiseffekte für die Industrie entstehen. Hinsichtlich der Industrienetzentgelte fordert der Verband einen <b>abnahmestellenscharfen Schattenprozess</b> vor Einführung der neuen Systematik sowie eine <b>Verlängerung der Übergangsfrist bis Ende 2035</b> unter Beibehaltung der bisherigen Bandlastregelung.",
+      "register_description": "Reform der allgemeinen Netzentgeltsystematik sowie Reform der Sondernetzentgelte Industrie durch die Bundesnetzagentur (BNetzA). Aluminium Deutschland setzt sich für eine praxistaugliche Ausrichtung der zukünftigen Netzentgeltsystematik unter Berücksichtigung der technischen, ökonomischen und betrieblichen Restriktionen von Industrieunternehmen ein. Ziele sind eine kosteneffiziente und verursachergerechte Ausgestaltung der Netzentgeltsystematik, der Erhalt der Entlastungswirkung für stromintensive Industrieunternehmen sowie die Vermeidung zusätzlicher Netzentgeltbelastungen.",
+      "recipients": [
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument behandelt unmittelbar die von der BNetzA angestoßene Reform der allgemeinen Netzentgeltsystematik sowie der Sondernetzentgelte Industrie, was direkt in das Themenfeld der Strommarktdesign und -regulierung im BMWK fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R002500",
+      "org_name": "Aluminium Deutschland e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002500/89840",
+      "regulatory_project_title": "Reform des EU-Emissionshandelssystems nach 2030",
+      "sending_date": "2026-10-09",
+      "upload_date": "2026-12-29",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/33/ce/902012/Stellungnahme-Gutachten-SG2612290051.pdf",
+      "pdf_pages": 5,
+      "sg_number": "SG2612290051",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612290051",
+      "summary": "Der Unternehmensverband <b>Aluminium Deutschland</b> <b>lehnt die geplante Investitionskonditionalität</b> sowie die Mindestversteigerungsquote im Rahmen der <b>EU-ETS-Reform nach 2030</b> ab. Die Organisation fordert, dass die benchmarkbasierte kostenlose Zuteilung vollständig gewährt wird und die pauschale Mindestabsenkung der Benchmarks entfällt. Zudem wird verlangt, dass die CBAM-bedingte Kürzung der kostenlosen Zuteilung für Aluminium ausgesetzt wird, bis ein gleichwertiger Carbon-Leakage-Schutz nachgewiesen ist. Der lineare Reduktionsfaktor von 3,7 % für die Jahre 2031 bis 2035 wird als zu hoch kritisiert, und die Fallback-Regel zur Anhebung des Faktors auf 2,7 % soll gestrichen werden. Die Einbeziehung hochwertiger internationaler Gutschriften und dauerhafter CO2-Entnahmen wird grundsätzlich begrüßt, um unvermeidbare Prozessemissionen abzudecken. Schließlich wird betont, dass die <b>Strompreiskompensation</b> für stromintensive Industrien über 2030 hinaus verlässlich fortgeführt werden muss.",
+      "register_description": "Aluminium Deutschland setzt sich für den Erhalt der vollständigen benchmarkbasierten kostenlosen Zuteilung nach 2030 ein. Die geplante Investitionskonditionalität, die Mindestversteigerungsquote von 57 % und die jährliche Mindestabsenkung der Benchmarks um 0,3 % sollen entfallen. Zudem sollen sektorspezifische Benchmarks für die Aluminiumindustrie entwickelt, die CBAM-bedingte Kürzung der kostenlosen Zuteilung ausgesetzt und die Strompreiskompensation über 2030 hinaus fortgeführt werden",
+      "recipients": [
+        "BMUKN",
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument behandelt die Reform des EU-Emissionshandelssystems (EU-ETS) nach 2030, insbesondere die kostenlose Zuteilung als Carbon-Leakage-Schutz, den Reduktionspfad und die Strompreiskompensation, was direkt unter die EU-Klimapolitik und den EU Green Deal der Unterabteilung IIIA fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R002500",
+      "org_name": "Aluminium Deutschland e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002500/89840",
+      "regulatory_project_title": "Sicherheit und Wettbewerbsfähigkeit der Gasversorgung",
+      "sending_date": "2026-12-09",
+      "upload_date": "2026-12-29",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/39/1f/902010/Stellungnahme-Gutachten-SG2612290050.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612290050",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612290050",
+      "summary": "Der Wirtschaftsverband Aluminium Deutschland e.V. <b>warnt vor Risiken durch hohe Gaspreise</b> sowie niedrige Gasspeicherfüllstände und <b>fordert</b> eine <b>Diversifizierung der Gasversorgung</b> sowie <b>wettbewerbsfähige Preise</b>. In der Stellungnahme wird dargelegt, dass geopolitische Spannungen und Unsicherheiten bei Lieferketten zu einem angespannten Marktumfeld führen und kurzfristige Preisschwankungen auslösen können. Erdgas bleibe für die Aluminiumindustrie beim Umschmelzen und bei thermischen Prozessen kurzfristig unverzichtbar, wodurch Versorgungssicherheit essenziell für die Produktion in Deutschland sei. Maßnahmen zur Krisenabsicherung wie die geplante strategische Gasreserve werden grundsätzlich unterstützt, sofern sie bedarfsgerecht dimensioniert und kosteneffizient umgesetzt werden. Die Organisation <b>lehnt die geplante Gasreserveumlage ab</b> und <b>unterstützt Entlastungen</b> für energieintensive Unternehmen.",
+      "register_description": "Sicherstellung der Erdgasversorgungssicherheit und Vermeidung zusätzlicher Kostenbelastungen.",
+      "recipients": [
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument behandelt die Gasversorgungssicherheit, Speicherfüllstände und Gaspreise, was unmittelbare Auswirkungen auf die Strompreise (Gaskraftwerke im Merit-Order-Modell) und die energieintensive Industrie hat.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R002297",
+      "org_name": "EnBW Energie Baden-Württemberg AG",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002297/91020",
+      "regulatory_project_title": "Gesetz zur Optimierung und Absicherung des Ausbaus der Windenergie auf See (WindseeG)",
+      "sending_date": "2026-12-22",
+      "upload_date": "2026-12-29",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/8a/4f/901671/Stellungnahme-Gutachten-SG2612290025.pdf",
+      "pdf_pages": 23,
+      "sg_number": "SG2612290025",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612290025",
+      "summary": "Die <b>EnBW Energie Baden-Württemberg AG</b> <b>begrüßt grundsätzlich den Regierungsentwurf</b> zur Weiterentwicklung des regulatorischen Rahmens für die Offshore-Windenergie, fordert jedoch <b>nachgebesserte Höchstwerte</b> und eine <b>phasenspezifische Indexierung</b> der Zuschlagswerte. Das Unternehmen plädiert für eine <b>Zuschlagsbegrenzung zur Vermeidung von Klumpenrisiken</b> und lehnt die Bevorzugung förderfreier Gebote im zweistufigen Auktionssystem ab. Für bereits zwischen 2023 und 2025 bezuschlagte Projekte wird eine <b>Ausnahme vom pauschalen Teilnahmeausschluss</b> bei nachgewiesenem Realisierungsfortschritt gefordert. Zudem fordert EnBW die <b>Anwendung der verlängerten Laufzeiten auf Bestandsanlagen</b> und spricht sich gegen eine verpflichtende Überbauung der Flächen von über zehn Prozent aus. Kritisiert wird zudem die <b>vorgesehene Gesamtschuld der Betreiber</b> bei der Offshore-Rettungskette.",
+      "register_description": "Gegenstand der Interessenvertretung ist das parlamentarische und ministerielle Verfahren zur Änderung des Gesetzes zur Entwicklung und Förderung der Windenergie auf See (WindSeeG) sowie der damit verbundenen energiewirtschaftsrechtlichen Regelungen. Die Interessenvertretung bezieht sich insbesondere auf die gesetzlichen Rahmenbedingungen für Ausschreibungen, Flächenentwicklung, Offshore-Netzanbindung, internationale Offshore-Kooperationsprojekte, Überbauung von Windparkflächen, Wasserstoffinfrastruktur auf See sowie weitere Vorgaben zur Planung, Genehmigung und Umsetzung des Offshore-Windenergieausbaus in Deutschland.",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        },
+        {
+          "code": "FOI_ENERGY_OTHER",
+          "label": "Energie (sonstige)"
+        },
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        },
+        {
+          "code": "FOI_EU_DOMESTIC_MARKET",
+          "label": "EU-Binnenmarkt"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument behandelt detailliert den Entwurf zur Novellierung des WindSeeG und betrifft damit unmittelbar die EEG-Finanzierung, Ausschreibungsbedingungen, Netzanbindungen und den Erneuerbare-Energien-Ausbau im Bereich der Unterabteilung IIIA (BMWE).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R002297",
+      "org_name": "EnBW Energie Baden-Württemberg AG",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002297/91020",
+      "regulatory_project_title": "Gesetz zur Optimierung und Absicherung des Ausbaus der Windenergie auf See (WindseeG)",
+      "sending_date": "2026-12-18",
+      "upload_date": "2026-12-29",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/31/65/901669/Stellungnahme-Gutachten-SG2612290023.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612290023",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612290023",
+      "summary": "Die EnBW Energie Baden-Württemberg AG <b>fordert</b> eine Ausnahme vom pauschalen Teilnahmeausschluss bei der <b>Rückgabe und Neuausschreibung von Offshore-Flächen</b> für bisherige Zuschlagsinhaber mit nachgewiesenem Realisierungsfortschritt. Der Kabinettsbeschluss vom 2. Dezember 2026 sieht diesen Ausschluss vor, berücksichtigt jedoch nicht die unterschiedlichen Realisierungsperspektiven der Projektentwickler. Das Unternehmen verweist am Beispiel des Projekts Dreekant auf erhebliche erbrachte Entwicklungsleistungen, substanzielle Investitionen und einen fortgeschrittenen Planungsstand. Gleichzeitig hätten sich die Rahmenbedingungen durch gestiegene Investitions- und Finanzierungskosten sowie eine Verschiebung des Netzananschlusstermins drastisch verschlechtert. Eine Differenzierung nach tatsächlichem Realisierungsfortschritt sei volkswirtschaftlich sinnvoll, um erbrachte Leistungen zu erhalten und Leerstandszeiten zu reduzieren. Um ein Ungleichgewicht zu den verbesserten Bedingungen für zukünftige Projekte zu verhindern, soll eine Wiederbewerbung bei technischen Entwicklungsleistungen, kontinuierlicher Projektentwicklung und einem belastbaren Realisierungsplan möglich sein. Das wettbewerbliche Ausschreibungsverfahren bliebe von dieser objektiv begründeten Ausnahme unberührt.",
+      "register_description": "Gegenstand der Interessenvertretung ist das parlamentarische und ministerielle Verfahren zur Änderung des Gesetzes zur Entwicklung und Förderung der Windenergie auf See (WindSeeG) sowie der damit verbundenen energiewirtschaftsrechtlichen Regelungen. Die Interessenvertretung bezieht sich insbesondere auf die gesetzlichen Rahmenbedingungen für Ausschreibungen, Flächenentwicklung, Offshore-Netzanbindung, internationale Offshore-Kooperationsprojekte, Überbauung von Windparkflächen, Wasserstoffinfrastruktur auf See sowie weitere Vorgaben zur Planung, Genehmigung und Umsetzung des Offshore-Windenergieausbaus in Deutschland.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        },
+        {
+          "code": "FOI_ENERGY_OTHER",
+          "label": "Energie (sonstige)"
+        },
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        },
+        {
+          "code": "FOI_EU_DOMESTIC_MARKET",
+          "label": "EU-Binnenmarkt"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument behandelt die gesetzlichen Rahmenbedingungen für Ausschreibungen und Flächenentwicklung im Bereich der Windenergie auf See (WindSeeG), was direkt in den Zuständigkeitsbereich der Unterabteilung IIIA fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R001306",
+      "org_name": "Uniper SE",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001306/91014",
+      "regulatory_project_title": "Vorschläge zum Gesetz zur Einführung einer Gasreserve zur Krisenvorsorge",
+      "sending_date": "2026-10-19",
+      "upload_date": "2026-12-29",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/2c/dc/901539/Stellungnahme-Gutachten-SG2612290001.pdf",
+      "pdf_pages": 9,
+      "sg_number": "SG2612290001",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612290001",
+      "summary": "Das Unternehmen <b>Uniper</b> <b>begrüßt</b> im Grundsatz den Referentenentwurf zur Einführung einer Gasreserve, sieht jedoch Anpassungsbedarf bei Ausgestaltung und Governance. Eine begrenzte Reserve könne die Resilienz erhöhen, sei aber kein Ersatz für ein langfristig tragfähiges Marktdesign in der Speicherregulierung. Die Beschaffung von Speicherkapazitäten und physischem Gas soll über <b>marktabsizierte, transparente und diskriminierungsfreie öffentliche Ausschreibungen</b> erfolgen. Uniper regt an, dass der Marktgebietsverantwortliche Trading Hub Europe für die Aufgaben eine <b>hundertprozentige Tochtergesellschaft</b> gründet. Die Reserve soll auf <b>mindestens zehn Speicherstandorte</b> in verschiedenen Regionen verteilt und nach Ausrufung der Notfallstufe eingesetzt werden. Die Finanzierung über eine Umlage auf Bilanzkreisverantwortliche wird unterstützt, wobei Grenzübergangspunkte und Speicherpunkte entlastet bleiben sollen.",
+      "register_description": "Ziel ist, dass die Einführung einer Gasreserve ein klar abgegrenztes und definiertes Instrument zur Krisenvorsorge beinhaltet. Hierzu gehört insbesondere auch eine öffentliche, transparente und zweckgebundene Ausschreibung der Beschaffung des physischen Gases. ",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ENERGY_FOSSILE",
+          "label": "Fossile Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument betrifft die nationale Versorgungssicherheit und Speichermarktregulierung im Gasbereich.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R002500",
+      "org_name": "Aluminium Deutschland e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002500/89840",
+      "regulatory_project_title": "Ausfuhr von Aluminiumschrott im Rahmen der EU-Abfallverbringungsverordnung",
+      "sending_date": "2026-10-20",
+      "upload_date": "2026-12-29",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/93/ac/902016/Stellungnahme-Gutachten-SG2612290054.pdf",
+      "pdf_pages": 5,
+      "sg_number": "SG2612290054",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612290054",
+      "summary": "Die Organisation Aluminium Deutschland <b>begrüßt den Entwurf des delegierten Rechtsakts</b> zur Liste zugelassener Nicht-OECD-Staaten, fordert jedoch ergänzend einen <b>Exportzoll von 30 % auf Aluminiumschrott</b>. Der Export von Aluminiumschrott ist 2024 auf über 1,25 Millionen Tonnen gestiegen, wobei rund 75 % nach Asien gingen und die europäischen Recycler benachteiligen. Die Abfallverbringungsverordnung allein reiche nicht aus, um die wirtschaftlichen Ursachen des Schrottabflusses zu erfassen und internationale Wettbewerbsverzerrungen auszugleichen. Zudem wird kritisiert, dass der <b>End-of-Waste-Status</b> als Schlupfloch für Exporte dienen könnte, weshalb dieser außerhalb des EWR, der Schweiz und des Vereinigten Königreichs nicht anerkannt werden darf. Für Drittstaaten müssen strengere Exportanforderungen gelten, die an <b>tatsächlich gleichwertige Umwelt-, Verarbeitungs-, Arbeits- und Vollzugsstandards</b> gekoppelt sind. Die Wirksamkeit der Regelungen erfordert zudem ein striktes Monitoring von Weiterexporten und die <b>Benennung der endgültigen Recyclinganlage</b> für jede Ausfuhrsendung.",
+      "register_description": "Aluminium Deutschland setzt sich für strengere Anforderungen an die Ausfuhr von Aluminiumschrott in Staaten außerhalb des Europäischen Wirtschaftsraums, der Schweiz und des Vereinigten Königreichs ein. Weitere Drittstaaten sollen nur bei nachweislich gleichwertigen Umwelt-, Verwertungs-, Arbeits- und Vollzugsstandards zugelassen werden. Umgehungen durch Weiterexporte und die Inanspruchnahme des End-of-Waste-Status sollen verhindert und die Rückverfolgbarkeit bis zur endgültigen Recyclinganlage sichergestellt werden.",
+      "recipients": [
+        "BMUKN",
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_DOMESTIC_MARKET",
+          "label": "EU-Binnenmarkt"
+        },
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument behandelt abfallrechtliche Vorschriften und handelspolitische Maßnahmen bezüglich Aluminiumschrott (Abfallverbringungsverordnung, Exportzölle, End-of-Waste-Status). Dies betrifft weder die EU-Energiepolitik, die Versorgungssicherheit im Strombereich, das Strommarktdesign noch nationale Regelungen zu erneuerbaren Energien oder zur Energiepreiskrise im Zuständigkeitsbereich der Unterabteilung IIIA des BMWK.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R000749",
+      "org_name": "Waren-Verein der Hamburger Börse e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000749/91029",
+      "regulatory_project_title": "Änderungsentwurf PLAN/2026/2417 zur Delegierten Verordnung (EU) 2023/2429",
+      "sending_date": "2026-12-15",
+      "upload_date": "2026-12-29",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/0c/27/901928/Stellungnahme-Gutachten-SG2612290045.pdf",
+      "pdf_pages": 5,
+      "sg_number": "SG2612290045",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612290045",
+      "summary": "Der Waren-Verein der Hamburger Börse e.V. <b>lehnt die geplante Neuregelung ab</b> und fordert die <b>Beibehaltung der aktuellen Regelungen</b> zur Herkunftskennzeichnung bei getrockneten Früchten und Schalenobst. Die Organisation warnt vor <b>erheblichen Kostensteigerungen</b> im <b>sechsstelligen Bereich</b> für Unternehmen durch notwendige technische Anpassungen und Designänderungen bei Verpackungen. Schwankende Ursprünge der Rohwaren je nach Saison und Verfügbarkeit machen kurzfristige Produktkennzeichnungen im laufenden Abfüllprozess wirtschaftlich unpraktikabel. Zudem führt eine detaillierte Auflistung aller Herkunftsländer bei mehrsprachigen Verpackungen zu unlösbaren Platzproblemen auf Etiketten. Die geforderte Kennzeichnung liefert aus Sicht der Unternehmen keinen Mehrwert für Verbraucher, da wichtige Pflichtinformationen bereits auf der Rückseite gebündelt zu finden sind. Abschließend fordert der Verband im Falle einer Verabschiedung der Verordnung unbedingt <b>sinnvolle Übergangsregelungen</b> für bestehende Verpackungsbestände.",
+      "register_description": "Beibehaltung der aktuellen Regelungen in der Delegierten Verordnung (EU) 2023/2429 zum Ort der Herkunftskennzeichnung auf Packungen, die für Endverbraucher:innen bestimmt sind, sowie Beibehaltung der Kennzeichnung von Mischungen.",
+      "recipients": [
+        "BMLEH"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument behandelt ausschließlich lebensmittelrechtliche Vorschriften zur Herkunftskennzeichnung und Verpackung von getrockneten Früchten und Schalenobst (Delegierte Verordnung (EU) 2023/2429). Dies fällt nicht in die Zuständigkeit der Unterabteilung IIIA des BMWK (Energiepolitik, Strommarkt, Netze, Erneuerbare Energien).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R000398",
+      "org_name": "Bundesverband der Deutschen Spirituosen-Industrie und -Importeure e. V. (BSI)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000398/91030",
+      "regulatory_project_title": "Entwurf einer Verordnung zur Anpassung des Bundesrechts an das Unionsrecht auf dem Gebiet des Agrargeoschutzes",
+      "sending_date": "2026-11-30",
+      "upload_date": "2026-12-29",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/55/28/901798/Stellungnahme-Gutachten-SG2612290043.pdf",
+      "pdf_pages": 5,
+      "sg_number": "SG2612290043",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612290043",
+      "summary": "Der Bundesverband der Deutschen Spirituosen-Industrie und -Importeure <b>begrüßt</b> den Entwurf für einen einheitlichen nationalen Rahmen, fordert jedoch eine <b>Berücksichtigung der Branchenstrukturen</b> mittelständischer Hersteller. Der Verband <b>kritisiert</b> formelle Härten bei der Verwendung amtlicher Formblätter und <b>empfiehlt</b> stattdessen eine Frist zur Korrektur nach behördlichem Hinweis. Zudem wird eine Streichung der Regelungen zur nachträglichen geografischen Ausweitung sowie eine <b>Ergänzung der Anerkennungsvoraussetzungen</b> für Erzeugervereinigungen anhand des Vermarktungsanteils gefordert. Zur Vermeidung wettbewerbsrechtlicher Bedenken bei der Stimmgewichtung soll eine <b>Mitteilung an eine unabhängige Stelle</b> statt direkt unter Erzeugern erfolgen. Schließlich plädiert der Verband für eine verbindliche Branchenbeteiligung im Fachausschuss und eine <b>gesetzliche Kostenbeteiligung von Nichtmitgliedern</b> zur Finanzierung der Erzeugervereinigungen.",
+      "register_description": "Der BSI plädiert dafür, die Ausgestaltung des nationalen Rechtsrahmens zum Schutz geografischer Angaben so anzupassen, dass die Besonderheiten der Spirituosenbranche angemessen berücksichtigt, Rechtssicherheit gewährleistet und unverhältnismäßige bürokratische sowie wirtschaftliche Belastungen für die betroffenen Unternehmen vermieden werden.",
+      "recipients": [
+        "BMLEH"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ECONOMY_COMPETITION_LAW",
+          "label": "Wettbewerbsrecht"
+        }
+      ],
+      "priority": 3,
+      "gemini_relevanz": "Das Dokument betrifft den Schutz geografischer Angaben für Agrarprodukte und Spirituosen (AgrarGeoSchDV) und berührt keine energierechtlichen Themenfelder der Unterabteilung IIIA des BMWK.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R000398",
+      "org_name": "Bundesverband der Deutschen Spirituosen-Industrie und -Importeure e. V. (BSI)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000398/91030",
+      "regulatory_project_title": "Entwurf einer Verordnung zur Anpassung des Bundesrechts an das Unionsrecht auf dem Gebiet des Agrargeoschutzes",
+      "sending_date": "2026-11-30",
+      "upload_date": "2026-12-29",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/97/b7/901796/Stellungnahme-Gutachten-SG2612290042.pdf",
+      "pdf_pages": 5,
+      "sg_number": "SG2612290042",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612290042",
+      "summary": "Der Bundesverband der Deutschen Spirituosen-Industrie und -Importeure e. V. (BSI) <b>begrüßt</b> den Entwurf einer Agrargeoschutz-Durchführungsverordnung, fordert jedoch <b>Anpassungen zum Schutz der Spirituosenbranche</b>. Die Regelungen zu amtlichen Formblättern, Satzungsanforderungen und geografischen Gebietsänderungen müssten praxisgerechter gestaltet werden. Zudem wird kritisiert, dass eine nachträgliche Ausweitung geografischer Gebiete durch Einzelhersteller den Vertrauensschutz gefährde. Für die Anerkennung von Erzeugervereinigungen soll neben der Mitgliederanzahl auch der <b>Anteil an der vermarkteten Erzeugung</b> maßgeblich sein. Bei der Stimmgewichtung und Auskunftspflicht fordert der BSI Ausnahmen für Kleinstunternehmen sowie datenschutzrechtliche Verbesserungen. Schließlich wird eine verbindliche Branchenbeteiligung im Fachausschuss und eine <b>gesetzliche Kostenbeteiligung von Nichtmitglieder</b> angeregt.",
+      "register_description": "Der BSI plädiert dafür, die Ausgestaltung des nationalen Rechtsrahmens zum Schutz geografischer Angaben so anzupassen, dass die Besonderheiten der Spirituosenbranche angemessen berücksichtigt, Rechtssicherheit gewährleistet und unverhältnismäßige bürokratische sowie wirtschaftliche Belastungen für die betroffenen Unternehmen vermieden werden.",
+      "recipients": [
+        "BMLEH"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ECONOMY_COMPETITION_LAW",
+          "label": "Wettbewerbsrecht"
+        }
+      ],
+      "priority": 3,
+      "gemini_relevanz": "Das Dokument behandelt den nationalen Rechtsrahmen zum Schutz geografischer Angaben für Agrarerzeugnisse und Spirituosen (AgrarGeoSchDV). Dies fällt nicht in die Zuständigkeit der Unterabteilung IIIA des BMWK (Energiepolitik, Strommarkt, Versorgungssicherheit, Erneuerbare Energien).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R003297",
+      "org_name": "Bund der Versicherten e. V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R003297/86332",
+      "regulatory_project_title": "Finanzbildungsstrategie: Verbraucherbildung statt Produktkunde",
+      "sending_date": "2026-10-06",
+      "upload_date": "2026-12-29",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/cd/d8/901739/Stellungnahme-Gutachten-SG2612290004.pdf",
+      "pdf_pages": 8,
+      "sg_number": "SG2612290004",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612290004",
+      "summary": "Der <b>Bund der Versicherten</b> kritisiert den Referentenentwurf für eine nationale Finanzbildungsstrategie und <b>bemängelt unklare Zielgruppen</b> sowie fehlende Zielmarken. Zudem weist der Verband auf das <b>Fehlen pädagogischer Qualitätsstandards</b> und den blinden Fleck bezüglich der Grenzen von Finanzbildung angesichts bestehender Interessenskonflikte und Provisionen hin. Es wird gefordert, politische und ökonomische Zusammenhänge darzustellen sowie <b>Pluralität und Kontroversität</b> zu gewährleisten. Der Entwurf weist laut Stellungnahme einen grundlegenden Konstruktionsfehler auf, da er die Verantwortung für Anlageentscheidungen einseitig bei den Verbrauchern belässt, anstatt Informationsasymmetrien oder ungleiche Marktmacht zu adressieren. Schließlich fordert die Organisation eine <b>verbindliche Einbindung des Verbraucherschutzes</b> und die Vermeidung neuer Doppelstrukturen.",
+      "register_description": "Das Bundesministerium der Finanzen (BMF) hat einen Entwurf für eine Finanzbildungsstrategie veröffentlicht und zur Diskussion eingeladen. \r\nDer Bund der Versicherten e. V. (BdV) hat sich mit einer Stellungnahme beteiligt und Anforderungen an eine unabhängige, verbraucherorientierte Finanzbildung formuliert.\r\nFür den BdV fehlt eine Festlegung auf inhaltliche Ziele: Was soll in der Finanzbildung vermittelt werden – die Kunde über einzelne Produkte oder Wissen über Zusammenhänge von Finanzen und Wirtschaft? Er kritisiert fehlende Qualitätskriterien in der Finanzbildungsstrategie. Fokussiert werden müssen Zusammenhangsdarstellungen, Pluralität und Kontroversität, vernetztes Lernen und Verbraucherschutz sowie Klarheit, wer unabhängiges und kompetentes Wissen vermitteln kann.",
+      "recipients": [
+        "BMF"
+      ],
+      "fields": [
+        {
+          "code": "FOI_OTHER",
+          "label": "Sonstige Interessenbereiche"
+        }
+      ],
+      "priority": 3,
+      "gemini_relevanz": "Das Dokument behandelt ausschließlich eine Stellungnahme zur nationalen Finanzbildungsstrategie des Bundesministeriums der Finanzen. Es liegt kein Bezug zu den energiepolitischen Themenfeldern der Unterabteilung IIIA des BMWK vor (keine EU-Energiepolitik, Versorgungssicherheit Strom, Strommarktdesign, Erneuerbare Energien national oder Energiepreise).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
     {
       "register_number": "R002247",
       "org_name": "envia Mitteldeutsche Energie AG",
@@ -35,7 +423,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt die Netzintegration von erneuerbaren Energien und die Steuerbarkeit von Erzeugungsanlagen in Verteilnetzen, was direkt in das Themenfeld der Unterabteilung IIIA (Strommarktdesign & -regulierung / Erneuerbare Energien) faellt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001169",
@@ -3652,6 +4040,34 @@
       "gemini_status": "filtered"
     },
     {
+      "register_number": "R003297",
+      "org_name": "Bund der Versicherten e. V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R003297/86332",
+      "regulatory_project_title": "Erarbeitung eines Referentenentwurf mit dem Ziel Elementarschäden besser abzusichern",
+      "sending_date": "2026-12-02",
+      "upload_date": "2026-12-22",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/34/b9/901737/Stellungnahme-Gutachten-SG2612220051.pdf",
+      "pdf_pages": 35,
+      "sg_number": "SG2612220051",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612220051",
+      "summary": "Der Bund der Versicherten e. V. <b>kritisiert</b> das gemeinsame Diskussionspunktepapier von BMJV und BMF zur <b>Elementarschadenversicherung</b> als fachlich unzureichend und fordert eine grundlegende <b>Überarbeitung</b>. Die Organisation bemängelt, dass wesentliche Vereinbarungen des Koalitionsvertrags wie die staatliche Rückversicherung, regulierte Versicherungsbedingungen und Konkretisierungen zur Staatshaftung unerfüllt bleiben. Zudem wird kritisiert, dass das Papier anstelle konkreter Regelungen überwiegend ergebnisoffene Prüfaufträge enthält und in zentralen Punkten hinter den Forderungen der Länder sowie dem Vorschlag der Versicherungswirtschaft zurückbleibt. Der Verband fordert verbindliche Mindeststandards, einen Kontrahierungszwang für Versicherer in Hochrisikolagen sowie einen effektiven Schutz für Mieterinnen und Mieter. Die im Papier erwogene Opt-out-Lösung sowie die Ausgestaltung von Selbstbehalten werden als risikoreich und unzureichend abgelehnt.",
+      "register_description": "Der BdV fordert die zügige Umsetzung des Koalitionsvertrags: Einführung einer staatlichen Rückversicherung, ein gesetzliches Leitbild für regulierte Versicherungsbedingungen sowie die Einbeziehung fehlender Gefahren wie Sturmflut und Grundwasserschäden. Für Neu- und Bestandsgeschäft braucht es Kontrahierungszwang, Kündigungsschutz, eine Kündigungssperre vor Umstellung, praxistaugliche Selbstbehalte und ein Sonderkündigungsrecht bei Prämienanpassungen. Bei einem Opt-out muss ein verpflichtender Mindestschutz greifen. Zudem verlangen wir konkrete Staatshaftungsregeln, klare Vorgaben für Mieter, einen Anspruch auf Prämiennachlässe bei Prävention, ein öffentliches Naturgefahrenportal samt Gebäudeausweis sowie die Trennung von privater Extremwettervorsorge und öffentlicher Katastrophenhilfe.",
+      "recipients": [
+        "BMF",
+        "BMJV"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument betrifft das Versicherungsrecht und den Verbraucherschutz im Bereich der Elementarschadenversicherung von Wohngebäuden. Es ist keinem der in den Themenfeldern der Unterabteilung IIIA (BMWE) definierten Energiepolitik- oder Energierechtsthemen zuzuordnen.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
       "register_number": "R001655",
       "org_name": "RWE",
       "org_url": "https://www.lobbyregister.bundestag.de/suche/R001655/90608",
@@ -4802,6 +5218,35 @@
       "summary_quelle": "pdf_text"
     },
     {
+      "register_number": "R002184",
+      "org_name": "Allgemeiner Deutscher Automobil-Club e.V. (ADAC)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002184/90636",
+      "regulatory_project_title": "Der ADAC spricht sich für nachhaltige Biokraftstoffe im Verkehr aus inkl. verlässlicher Zertifizierung und Missbrauchsprävention",
+      "sending_date": "2026-12-09",
+      "upload_date": "2026-12-21",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/b2/a7/902079/Stellungnahme-Gutachten-SG2612210057.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612210057",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612210057",
+      "summary": "Der ADAC spricht sich für die stärkere Nutzung von nachhaltigen Biokraftstoffen im Verkehr aus. Sie stellen einen wichtigen Baustein dar, um beim Klimaschutz in diesem Sektor rasch Fortschritte zu erzielen und zugleich die Mobilität bestmöglich zu erhalten.\r\nDer ADAC erachtet die Änderungen der Verordnung über Anforderungen an eine nachhaltige Herstellung von Biomasse zur Stromerzeugung (BioSt-NachV) und der Verordnung über Anforderungen an eine nachhaltige Herstellung von Biokraftstoffen (Biokraft-NachV) in Summe als notwendige Schritte, um die Nachhaltigkeit von Biokraftstoffen zukünftig besser zu gewährleisten sowie die Gefahr für Missbrauch durch falsche Zertifizierung einzudämmen.",
+      "register_description": "Der ADAC spricht sich für die stärkere Nutzung von nachhaltigen Biokraftstoffen im Verkehr aus. Sie stellen einen wichtigen Baustein dar, um beim Klimaschutz in diesem Sektor rasch Fortschritte zu erzielen und zugleich die Mobilität bestmöglich zu erhalten.\r\nDer ADAC erachtet die Änderungen der Verordnung über Anforderungen an eine nachhaltige Herstellung von Biomasse zur Stromerzeugung (BioSt-NachV) und der Verordnung über Anforderungen an eine nachhaltige Herstellung von Biokraftstoffen (Biokraft-NachV) in Summe als notwendige Schritte, um die Nachhaltigkeit von Biokraftstoffen zukünftig besser zu gewährleisten sowie die Gefahr für Missbrauch durch falsche Zertifizierung einzudämmen.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        }
+      ],
+      "priority": 1,
+      "gemini_status": "pending"
+    },
+    {
       "register_number": "R002999",
       "org_name": "Genossenschaftsverband Bayern e. V.",
       "org_url": "https://www.lobbyregister.bundestag.de/suche/R002999/90811",
@@ -5686,6 +6131,68 @@
       ],
       "priority": 2,
       "gemini_relevanz": "Das Dokument betrifft handelspolitische Schutzinstrumente und Zollkontingente für Stahl sowie Importe von Halbfertigerzeugnissen (Brammen und Knüppel). Dies fällt nicht unter die im BMWK (Unterabteilung IIIA) zu bearbeitenden Themenfelder der EU-Energiepolitik, Strommarktregulierung, Erneuerbaren Energien oder Versorgungssicherheit.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R002184",
+      "org_name": "Allgemeiner Deutscher Automobil-Club e.V. (ADAC)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002184/90636",
+      "regulatory_project_title": "Verhältnismäßige Umsetzung EU-Luftqualitätsrichtlinie und Anpassung 39. BImSchV",
+      "sending_date": "2026-11-13",
+      "upload_date": "2026-12-21",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/c5/e7/902083/Stellungnahme-Gutachten-SG2612210044.pdf",
+      "pdf_pages": 14,
+      "sg_number": "SG2612210044",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612210044",
+      "summary": "Der <b>Allgemeine Deutsche Automobil-Club e.V. (ADAC)</b> <b>unterstützt grundsätzlich die Neuordnung der Autobahnfinanzierung</b> durch ein Drei-Säulen-Modell, fordert jedoch eine ausreichende Ausstattung mit Haushaltsmitteln. Zudem warnt der Verband vor den Belastungsspekten steigender Kraftstoffpreise und der THG-Quote zum Jahreswechsel und schlägt verschiedene <b>Entlastungsoptionen wie eine Stromsteuersenkung</b> vor. Zur Verbesserung der Luftqualität und Umsetzung der EU-Richtlinie fordert der ADAC, dass <b>Verkehrsbeschränkungen nur als letztes Mittel</b> angewendet werden. Außerdem soll auf Luftreinhaltefahrpläne verzichtet werden, wenn Grenzwerte prognostisch eingehalten werden, und Haftungstatbestände sind klar zu begrenzen. Ergänzend begrüßt der Verband den Bundestagsbeschluss zur <b>Modernisierung der Fahrschulausbildung</b> mit flexibilisiertem Theorieunterricht.",
+      "register_description": "Ziel der Interessenvertretung ist eine verhältnismäßige und praktikable Umsetzung der Richtlinie (EU)2024/2881 in nationales Recht. Insbesondere sollen nationale Umsetzungsspielräume genutzt werden, um unverhältnismäßige Maßnahmen, insbesondere im Verkehrsbereich, zu vermeiden. Es soll klargestellt werden, dass Verkehrsbeschränkungen nur als letztes Mittel angewendet werden. Zudem sollen Anforderungen an Luftreinhalteplanung und Luftreinhaltefahrpläne so ausgestaltet werden, dass auf zusätzliche Maßnahmen verzichtet werden kann, wenn Grenzwerte prognostisch eingehalten werden. Mess- und Berichtspflichten sollen auf entscheidungsrelevante Daten beschränkt und Haftungsregelungen präzisiert werden. Technologische Entwicklungen und Flexibilitätsinstrumente der EU sollen berücksichtigt werden.",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument behandelt verkehrspolitische Themen wie Fahrschulreform, Infrastrukturfinanzierung der Autobahn GmbH, Bezahlbarkeit von Kraftstoffpreisen und Luftreinhaltung im Straßenverkehr. Diese fallen nicht unter die energiepolitischen Zuständigkeiten der Unterabteilung IIIA des BMWK (keine Strommarktregulierung, keine EU-Energiepolitik, keine Netze, keine Kraftwerke, keine nationalen Erneuerbaren Energien nach EEG).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R002184",
+      "org_name": "Allgemeiner Deutscher Automobil-Club e.V. (ADAC)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002184/90636",
+      "regulatory_project_title": "Entlastung von Verbrauchern durch Senkung der Stromsteuer",
+      "sending_date": "2026-11-13",
+      "upload_date": "2026-12-21",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/a1/d0/902077/Stellungnahme-Gutachten-SG2612210043.pdf",
+      "pdf_pages": 14,
+      "sg_number": "SG2612210043",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612210043",
+      "summary": "Der <b>Allgemeine Deutsche Automobil-Club</b> (ADAC) <b>äußert sich</b> in seiner Agenda zu verschiedenen verkehrs- und infrastrukturpolitischen Themen. Zum Thema Infrastrukturfinanzierung wird die Neuordnung der Autobahn GmbH nach dem Drei-Säulen-Modell grundsätzlich begrüßt, allerdings wird vor Risiken wie potenzieller Überschuldung und unzureichenden Haushaltsmitteln gewarnt. Hinsichtlich der Bezahlbarkeit der Mobilität werden verschiedene Entlastungsoptionen wie eine <b>Direktauszahlung</b>, die <b>Senkung der Stromsteuer</b> auf EU-Mindestniveau sowie die Anpassung der Entfernungspauschale bei anstehenden Preissteigerungen ins Spiel gebracht. Im Bereich der Luftreinhaltung zur Umsetzung der EU-Luftqualitätsrichtlinie plädiert der Verband dafür, <b>Verkehrsbeschränkungen</b> nur als letztes Mittel einzusetzen und Umsetzungsspielräume bei Haftungstatbeständen zu nutzen. Zudem wird eine Modernisierung der Fahrschulausbildung mit flexibilisiertem Theorieunterricht unterstützt.",
+      "register_description": "Der ADAC fordert die Entlastung der Verbraucherinnen und Verbraucher durch eine Senkung der Stromsteuer auf EU-Minimum für private Haushalte (0,1 Cent/kWh). Eine Zusage, die Stromsteuer nicht nur für Unternehmen, sondern auch für private Haushalte zu senken, ist im Koalitionsvertrag verankert. Strom gehört zu den Grundausgaben aller Haushalte und gerade einkommensschwächere Haushalte würden von der Stromsteuersenkung profitieren, da Energieausgaben einen größeren Anteil ihres Budgets ausmachen. Niedrigere Strompreise machen gleichzeitig die Nutzung von Elektroautos, den Umstieg auf Wärmepumpen sowie die allgemeine Elektrifizierung von Haushalten wirtschaftlich attraktiver für die Menschen.",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_FOSSILE",
+          "label": "Fossile Energie"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument behandelt verkehrspolitische Themen wie Fahrschulreform, Autobahnfinanzierung, Kraftstoffpreise und Luftreinhaltung, welche nicht in die Zuständigkeit der Unterabteilung IIIA (Energiepolitik) fallen.",
       "summary_quelle": "pdf_text",
       "gemini_status": "filtered"
     },
@@ -10761,6 +11268,33 @@
       "gemini_status": "filtered"
     },
     {
+      "register_number": "R000996",
+      "org_name": "ITAD - Interessengemeinschaft der Thermischen Abfallbehandlungsanlagen in Deutschland e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000996/90527",
+      "regulatory_project_title": "Sachgerechte Regelungen für den Umgang mit Abwasser aus thermischen Abfallbehandlungsanlagen (Anhang 33 der Abwasserverordnung). ",
+      "sending_date": "2026-12-17",
+      "upload_date": "2026-12-17",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/fc/13/901719/Stellungnahme-Gutachten-SG2612170057.pdf",
+      "pdf_pages": 14,
+      "sg_number": "SG2612170057",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612170057",
+      "summary": "Die <b>ITAD e.V.</b> <b>begrüßt</b> in ihrer Stellungnahme grundsätzlich die Öffnung des Anhangs 33 der Abwasserverordnung für innovative Technologien, <b>fordert</b> jedoch gleichzeitig eine Reihe weitreichender Änderungen. Insbesondere soll das generelle Gebot der abwasserfreien Abgasreinigung für Siedlungsabfallverbrennungsanlagen gestrichen oder hilfsweise technologieoffen gefasst werden. Zudem wird kritisiert, dass die Anforderung zur Maximierung der Chloridkonzentration ungeeignet sei und die Anforderungen an die Abwasserbehandlung ausschließlich auf nachgeschaltete Verfahren abstellen. Der Verband plädiert stattdessen für die Anerkennung prozessintegrierter Maßnahmen, die Zulassung einer gemeinsamen Ableitung nach entsprechender Behandlung sowie die Berücksichtigung nachgeschalteter Abwasserbehandlungsanlagen bei Indirekteinleitungen. Abschließend wird eine redaktionelle Korrektur der Bestandsregelung angeregt.",
+      "register_description": "Technologieoffene Behandlung von Abwasser aus thermischer Abfallbehandlung",
+      "recipients": [
+        "BMUKN"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument betrifft ausschließlich immissionsschutzrechtliche und wasserrechtliche Vorgaben für Abwasser aus thermischen Abfallbehandlungsanlagen (Anhang 33 der Abwasserverordnung). Es besteht keinerlei Bezug zu den in der Unterabteilung IIIA relevanten Themenfeldern wie EU-Energiepolitik, Strommarkt, Versorgungssicherheit, Erneuerbare Energien (EEG), Netze oder Kraftwerksstrategie.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
       "register_number": "R000479",
       "org_name": "Handelsverband Deutschland - HDE - e. V.",
       "org_url": "https://www.lobbyregister.bundestag.de/suche/R000479/90398",
@@ -12677,6 +13211,37 @@
       ],
       "priority": 2,
       "gemini_relevanz": "Das Dokument betrifft Abfallrecht, Kreislaufwirtschaft und das Einwegkunststofffondsgesetz (Umweltrecht/Verbraucherschutz), welches nicht zu den in der Unterabteilung IIIA (BMWE) zugeordneten Themenfeldern (EU-Energiepolitik, Versorgungssicherheit, Strommarkt, Kraftwerke, EE, Klimaschutz/Sektorkopplung, Energiepreise, Energiemonitoring) gehört.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R002002",
+      "org_name": "Bundesärztekammer - Arbeitsgemeinschaft der deutschen Ärztekammern",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002002/90442",
+      "regulatory_project_title": "Beschleunigungen bei der Anerkennung ausländischer ärztlicher Berufsqualifikationen praxisgerecht und patientensicher ausgestalten",
+      "sending_date": "2026-12-16",
+      "upload_date": "2026-12-16",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/21/a5/901822/Stellungnahme-Gutachten-SG2612160102.pdf",
+      "pdf_pages": 26,
+      "sg_number": "SG2612160102",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612160102",
+      "summary": "Die Bundesärztekammer <b>befürwortet grundsätzlich eine Beschleunigung</b> der Anerkennungsverfahren für ausländische Qualifikationen, warnt jedoch vor negativen Folgen für die Patientensicherheit. Sie <b>lehnt die automatische Anerkennung</b> von Qualifikationen und Ausbildungsprogrammen aus Drittstaaten nachdrücklich ab. Zudem bezweifelt sie die unionsrechtliche Kompetenzgrundlage für das entsprechende Anerkennungssystem. Stattdessen schlägt die Organisation ein <b>automatisiertes Vergleichsinstrument</b> und eine Datenbank auf Basis überprüfter Ausbildungsgänge vor. Die Verantwortung für die Anerkennung und die Festlegung von Ausgleichsmaßnahmen soll vollständig bei den zuständigen nationalen Stellen verbleiben. Auch die Einführung eines partiellen Zugangs für Drittstaatsqualifikationen wird wegen unklarer Haftungsstrukturen und Risiken für die Patientenversorgung abgelehnt. Schließlich wird ein vorgeschlagener Entschädigungsmechanismus für die Nichteinhaltung von Bearbeitungsfristen kritisiert.",
+      "register_description": "Die vorgeschlagenen Beschleunigungen der Berufsanerkennungsverfahren müssen so ausgestaltet werden, dass sie für die zuständigen Stellen zu bewältigen sind. Pauschale Entschädigungszahlungen für Überschreitungen von Bearbeitungsfristen werden abgelehnt.\r\nEin Mechanismus zur automatischen Anerkennung ärztlicher Qualifikationen aus Drittstaaten ohne Möglichkeit der Prüfung der Ausbildungs- und Weiterbildungsinhalte durch die zuständigen Stellen wird abgelehnt. Stattdessen wird ein automatisiertes Tool zum Vergleich von Ausbildungsinhalten vorgeschlagen.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        },
+        {
+          "code": "FOI_EU_DOMESTIC_MARKET",
+          "label": "EU-Binnenmarkt"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument betrifft ausschliesslich europaeisches Berufsqualifikations- und Berufszulassungsrecht sowie die Anerkennung ärztlicher Berufsqualifikationen aus Drittstaaten und der EU. Es weist keinen Bezug zu den Energierechtsszenarien oder den Aufgabenfeldern der Unterabteilung IIIA des BMWE auf.",
       "summary_quelle": "pdf_text",
       "gemini_status": "filtered"
     },
@@ -52479,6 +53044,34 @@
       "register_description": "Die Brennerstrecke ist eine Zentralachse des Güterverkehrs in Europa. Der EU-Binnenmarkt ist aber nur so gut wie der freie Fluss des Warenverkehrs. Ziel ist ein klimagerechter freier Warenverkehr, der die Bedürfnisse der Bevölkerung, der Wirtschaft und der Umwelt gleichermaßen achtet. Wir brauchen eine klare zeitliche Perspektive für Planung und Bau der Nordzulaufstrecke zum Brenner-Basistunnel. Es muss auch entsprechende Verlademöglichkeiten geben, inklusive des Baus neuer Terminals. Die Schnittstellen zwischen Schiene und Straße gilt es, zügig zu verbessern und eine Tank- und Ladeinfrastruktur für alternative Kraftstoffe aufzubauen.",
       "gemini_relevanz": "Das Dokument befasst sich ausschließlich mit verkehrspolitischer Infrastrukturplanung (Schienengüterverkehr) und weist keinen inhaltlichen Bezug zu den Themenfeldern der Unterabteilung IIIA (Energiepolitik) auf.",
       "summary_quelle": "pdf_text"
+    },
+    {
+      "register_number": "R003297",
+      "org_name": "Bund der Versicherten e. V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R003297/86332",
+      "regulatory_project_title": "Zustimmung zu den Zielen der Frühstartrente und Verbesserungsvorschläge hinsichtlich der Umsetzung",
+      "sending_date": "2026-07-31",
+      "upload_date": "2026-09-24",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/0a/45/901735/Stellungnahme-Gutachten-SG2609240007.pdf",
+      "pdf_pages": 8,
+      "sg_number": "SG2609240007",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2609240007",
+      "summary": "Der Bund der Versicherten <b>kritisiert</b> den Referentenentwurf zur Frühstartrente wegen mangelnder dauerhafter individueller Kontenführung und <b>fordert</b> eine <b>Verzahnung</b> mit der gesetzlichen Kapitalrente. Der Entwurf sehe ein eigenes Sondervermögen und eine Rückführung der Mittel an den Bundeshaushalt vor, wenn bis zum 25. Lebensjahr kein privater Altersvorsorgedepot-Vertrag abgeschlossen werde. Dies widerspreche den Empfehlungen der Alterssicherungskommission zur Vermeidung von Doppelstrukturen und belaste insbesondere Personen mit geringerer Finanzkompetenz. Zudem würden durch steuerlich begünstigte Zuzahlungsmöglichkeiten unerwünschte Mitnahmeeffekte für höhere Einkommen erzeugt. Anstelle von privaten Sondervermögen und drohendem Kapitalverlust bei Passivität wird ein dauerhaftes öffentliches Standard-Default-System gefordert. Als Übergangslösung bei noch nicht betriebsbereiter Kapitalrente wird ein gesetzlich ausdrücklich als Übergangsvehikel definiertes Sondervermögen mit automatisierter Überführung vorgeschlagen.",
+      "register_description": "Wir empfehlen die Vermeidung von Doppelstrukturen und Schaffung von Synergien durch die automatische Einbindung in ein individuelles Kapitalkonto bei der gesetzlichen Rentenversicherung anstelle privater Sondervermögens- / Depotstrukturen. Wir fordern zur Überarbeitung der Regelung, nach der nicht abgerufene Mittel bis zum 25. Lebensjahr an den Bundeshaushalt zurückfließen und zum Einführen eines dauerhaften öffentlichen „Default-Systems“ ohne Hürden für finanzschwache oder bildungsfernere Haushalte auf. Zudem fordern wir  dieÜberarbeitung von privaten Zuzahlungsmöglichkeiten um steuerlich begünstigte Mitnahmeeffekte bei höheren Einkommen zu verhindern und den ursprünglichen Sozial- und Altersvorsorgezweck für alle Kinder zu sichern. ",
+      "recipients": [
+        "BMF",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_OTHER",
+          "label": "Sonstige Interessenbereiche"
+        }
+      ],
+      "priority": 3,
+      "gemini_relevanz": "Das Dokument betrifft die Renten- und Altersvorsorgepolitik (Frühstartrente) und fällt damit nicht in die Zuständigkeit der Unterabteilung IIIA des BMWK (Energiepolitik, Strommarkt, Netze).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
     },
     {
       "register_number": "R001667",
@@ -113845,7 +114438,7 @@
       ],
       "priority": 3,
       "gemini_status": "filtered",
-      "register_description": "Wir sprechen uns dafür aus, dass §221a Absatz 2 VAG-E Krankenversicherungsverträge des Vz 02 der Anlage 1 zur BerVersV in der Sicherungssystematik erfasst werden. Für Verträge mit  langfristiger Bindung/Kalkulation nach Art der Lebensversicherung ist eine Regelung zur Vertragsfortführung/Bestandslösung notwendig.\r\nWir setzen uns für Informationspflichten für VN ein. Mit Abgabe der Mitteilung nach § 133 Absatz 1 SAGV-E sollte der Versicherer individuell in Textform über die Mitteilung,  Rechtsfolgen, Leistungsbeschränkungen und Handlungsoptionen informieren.\r\nZusätzlich sollte ein Sonderkündigungsrecht bei Abgabe der Mitteilung bestehen\r\nWir fordern die Schließung der Regelungslücke bei grenzüberschreitendem Dienstleistungsverkehr oder hilfsweise eine Informations- und Beratungspflicht.",
+      "register_description": "Der Entwurf schließt Schutzlücken durch einen neuen Sicherungsfonds für Schaden- und Unfallversicherungen. Langfristige Krankenversicherungen mit Alterungsrückstellungen wie Pflegezusatzpolicen sollten jedoch zur Sicherung ihrer Fortführung dem etablierten Sicherungsfonds Medicator AG zugeordnet werden. Bei Krisen müssen Versicherer ihre Kundschaft künftig unverzüglich und individuell in Textform informieren, anstatt sich auf Allgemeinverfügungen zu stützen. Zudem braucht es ein klares Sonderkündigungsrecht für Versicherte ab der offiziellen Krisenmitteilung vor einem Insolvenzfall. Schutzlücken bei ausländischen EU/EWR-Anbietern im Dienstleistungsverkehr sind durch eine Pflichtmitgliedschaft oder strenge Beratungspflichten zu schließen.",
       "gemini_relevanz": "Das Dokument betrifft ausschließlich das Versicherungsaufsichtsrecht und die Sanierung von Versicherungsunternehmen. Es besteht kein inhaltlicher Bezug zu den Themenfeldern der Unterabteilung IIIA (Energiepolitik, Strommarkt, Klimaschutz).",
       "summary_quelle": "pdf_text",
       "abweichung": true,
@@ -138956,6 +139549,6 @@
       "abweichung_thema": "Gesetzliche Regelung der Berufsbezeichnungen Gutachter und…"
     }
   ],
-  "gemini_filtered_out": 1622,
+  "gemini_filtered_out": 1633,
   "gemini_legacy_open": 0
 }
