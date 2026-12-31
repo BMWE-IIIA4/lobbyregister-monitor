@@ -1,7 +1,214 @@
 {
-  "generated_at": "2026-12-30T08:47:07.166450+01:00",
-  "newly_added": 19,
+  "generated_at": "2026-12-31T08:50:21.000851+01:00",
+  "newly_added": 15,
   "statements": [
+    {
+      "register_number": "R000958",
+      "org_name": "Wirtschaftsverband der deutschen Kautschukindustrie e.V. (wdk)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000958/90772",
+      "regulatory_project_title": "Forderung nach Maßnahmen zur Erzielung wettbewerbsfähiger Energiekosten",
+      "sending_date": "2026-11-06",
+      "upload_date": "2026-12-30",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/11/14/902482/Stellungnahme-Gutachten-SG2612300042.pdf",
+      "pdf_pages": 3,
+      "sg_number": "SG2612300042",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612300042",
+      "summary": "Das <b>Bündnis faire Energiewende</b>, dem mehrere Wirtschaftsverbände angehören, <b>fordert</b> in einer Stellungnahme an den Deutschen Bundestag <b>gezielte Maßnahmen für wettbewerbsfähige Energiekosten</b> und eine <b>Entlastung des industriellen Mittelstands</b> bei Netzentgelten. Angesichts hoher Energiepreise und des Transformationsdrucks wird als konkrete Lösung ein <b>Mittelstandstransformationsfonds</b> vorgeschlagen, der Mittel aus dem Klima- und Transformationsfonds (KTF) für Anfangsinvestitionen (CAPEX) und laufende Betriebskosten (OPEX) bürokratiearm bündelt. Zudem wird ein <b>Bundeszuschuss für Verteilnetzkosten</b> und netzbezogene Umlagen gefordert, um die überwiegend an Verteilnetze angeschlossenen Betriebe dauerhaft zu entlasten. Der bestehende Bundeszuschuss zu den Übertragungsnetzkosten soll gleichzeitig stabilisiert und eine geplante Kürzung zurückgenommen werden. Das Bündnis vertritt branchenübergreifend mehr als 10 000 mittelständische Unternehmen mit rund einer Million Beschäftigten.",
+      "register_description": "Der wdk setzt sich auch im Rahmen des \"Bündnis faire Energiewende\" für international wettbewerbsfähige Energiekosten ein, wie etwa durch Stromkostenkompensationen, und betreibt eine entsprechende Interessenvertretung. Zudem fordert der wdk die Einrichtung eines Mittelstandstransformationsfonds im Rahmen des Klima- und Transformationsfonds (KTF), der sowohl Investitionen (CAPEX) als auch transformationsbedingte Betriebskosten (OPEX) des industriellen Mittelstands gezielt und bürokratiearm fördert. Zur Finanzierung sollen insbesondere Einnahmen aus dem nationalen Brennstoffemissionshandel (BEHG) und perspektivisch aus dem europäischen Emissionshandel (ETS 2) herangezogen werden.",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        },
+        {
+          "code": "FOI_EU_DOMESTIC_MARKET",
+          "label": "EU-Binnenmarkt"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        },
+        {
+          "code": "FOI_ENERGY_FOSSILE",
+          "label": "Fossile Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument behandelt energiepolitische Maßnahmen wie die Senkung von Netzentgelten und die Förderung von Transformationskosten für energieintensive Unternehmen, was unmittelbar die Themenfelder Strommarkt, Netzentgelte und Klimaschutz/Energiepreise der Unterabteilung IIIA berührt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R002716",
+      "org_name": "Bundesarbeitsgemeinschaft der Freien Wohlfahrtspflege e.V. (BAGFW)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002716/86802",
+      "regulatory_project_title": "Sozialgerechte Ausgestaltung des europäischen Vergaberechts (Public Procurement Act)",
+      "sending_date": "2026-12-22",
+      "upload_date": "2026-12-30",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/c8/96/902381/Stellungnahme-Gutachten-SG2612300030.pdf",
+      "pdf_pages": 17,
+      "sg_number": "SG2612300030",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612300030",
+      "summary": "Die <b>Bundesarbeitsgemeinschaft der Freien Wohlfahrtspflege (BAGFW)</b> lehnt das Verordnungsinstrument im EU-Vergaberecht <b>ab</b> und fordert stattdessen den Erhalt von Richtlinien mit entsprechenden Gestaltungsspielräumen für die Mitgliedstaaten. Der Verband warnt vor einer Gefährdung bewährter, nicht selektiver sozialrechtlicher Zulassungsmodelle und fordert die ausdrückliche Verankerung der Auswahlentscheidung sowie des Subsidiaritätsprinzips. Zudem wird kritisiert, dass Tarifbindungen von Sozialunternehmen im Preiswettbewerb zu unfairen Nachteilen führen, weshalb eine <b>freiwillige Anerkennung von Tarifverträgen</b> bei der Angebotswertung und der sozial verantwortlichen Vergabe berücksichtigt werden muss. Die Organisation fordert zudem Mindeststandards für soziale Dienstleistungen, die Sicherung der Bereichsausnahme für gemeinnützige Rettungsdienste sowie die <b>praktische Wirksamkeit von Qualitätskriterien</b> entgegen reiner Preisorientierung.",
+      "register_description": "Die BAGFW setzt sich für Änderungen am Vorschlag der Europäischen Kommission für einen Public Procurement Act (COM(2026) 590 final) ein. Ziel ist die ausdrückliche Ausnahme nicht selektiver sozialrechtlicher Zulassungs- und Vertragsmodelle vom Vergaberecht, die Sicherung der mitgliedstaatlichen Gestaltungsfreiheit bei sozialen Dienstleistungen sowie die verbindliche Berücksichtigung sozialer Qualitätskriterien. Angestrebt werden zudem die Gleichstellung kirchlicher Arbeitsvertragsrichtlinien mit Tarifverträgen, die Stärkung vorbehaltener Aufträge für gemeinnützige Organisationen und die Sicherung von Trägerpluralität und Wunsch- und Wahlrechten.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_DOMESTIC_MARKET",
+          "label": "EU-Binnenmarkt"
+        },
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument behandelt ausschließlich aspekte des europäischen Vergaberechts (Public Procurement Act) und den Schutz sozialer Dienstleistungen sowie gemeinnütziger Träger. Es besteht kein Bezug zu den Themenfeldern der Unterabteilung IIIA (BMWK) wie Energiepolitik, Strommarkt, Netze oder erneuerbare Energien.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R002716",
+      "org_name": "Bundesarbeitsgemeinschaft der Freien Wohlfahrtspflege e.V. (BAGFW)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002716/86802",
+      "regulatory_project_title": "Soziale Ausgestaltung des Deutschen Nationalen und Regionalen Partnerschaftsplans für die EU-Förderperiode 2028 bis 2034",
+      "sending_date": "2026-11-20",
+      "upload_date": "2026-12-30",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/8e/68/902393/Stellungnahme-Gutachten-SG2612300024.pdf",
+      "pdf_pages": 14,
+      "sg_number": "SG2612300024",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612300024",
+      "summary": "Die <b>Bundesarbeitsgemeinschaft der Freien Wohlfahrtspflege e.V. (BAGFW)</b> <b>fordert</b> in ihrer Stellungnahme eine <b>starke Ausrichtung des Deutschen Nationalen und Regionalen Partnerschaftsplans (DNRPP) auf soziale Teilhabe</b> in der EU-Förderperiode 2028 bis 2034. Sie <b>verlangt</b> eine <b>ausreichende Finanzmittelausstattung</b> für soziale Maßnahmen sowie eine <b>verbindliche Beteiligung</b> der Wohlfahrtsverbände an Planung und Umsetzung. Zudem wird empfohlen, mindestens 25 Prozent der Mittel über den Europäischen Sozialfonds (ESF) zu investieren und die Fördersätze durch Bund und Länder auf mindestens 70 Prozent aufzustocken. Für den Klimasozialfonds <b>schlägt</b> die Organisation <b>sozialverträgliche Maßnahmen</b> im Gebäude- und Verkehrsberich vor, darunter den Ausbau von Energieberatungen und bezahlbaren Mobilitätsangeboten. Abschließend <b>plädiert</b> die BAGFW für eine <b>Entbürokratisierung</b> und Digitalisierung der Antrags- sowie Nachweisverfahren.",
+      "register_description": "Die BAGFW setzt sich für eine sozial ausgerichtete Ausgestaltung des Deutschen Nationalen und Regionalen Partnerschaftsplans (DNRPP) für die EU-Förderperiode 2028 bis 2034 ein. Angestrebt werden eine ausreichende Mittelausstattung für soziale Maßnahmen, die verbindliche Beteiligung der Freien Wohlfahrtspflege an Planung und Umsetzung, höhere Kofinanzierungssätze, vereinfachte Förderverfahren und die Antragsberechtigung gemeinnütziger Träger. Weitere Ziele sind die Stärkung sozialer Teilhabe im Europäischen Sozialfonds, die bedarfsgerechte Finanzierung von Integrationsmaßnahmen, Investitionen in soziale Infrastruktur und die sozialverträgliche Verwendung der Mittel des Klimasozialfonds.",
+      "recipients": [
+        "BMAS",
+        "BMBFSFJ",
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument befasst sich mit der sozialen Ausgestaltung des Deutschen Nationalen und Regionalen Partnerschaftsplans für die EU-Förderperiode 2028 bis 2034 (ESF, AMIF, EFRE, ELER, Klima-Sozialfonds) mit Schwerpunkt auf sozialer Infrastruktur, Armutsbekämpfung, Integration und Wohlfahrtspflege. Dies fällt unter Arbeits-, Sozial- und Strukturpolitik ohne direkten Bezug zu den spezifischen energiepolitischen Zuständigkeitsbereichen der Unterabteilung IIIA (BMWE).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R002716",
+      "org_name": "Bundesarbeitsgemeinschaft der Freien Wohlfahrtspflege e.V. (BAGFW)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002716/86802",
+      "regulatory_project_title": "Sozialgerechte Ausgestaltung des europäischen Vergaberechts (Public Procurement Act)",
+      "sending_date": "2026-10-07",
+      "upload_date": "2026-12-30",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/c4/b5/902379/Stellungnahme-Gutachten-SG2612300016.pdf",
+      "pdf_pages": 17,
+      "sg_number": "SG2612300016",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612300016",
+      "summary": "Die <b>Bundesarbeitsgemeinschaft der Freien Wohlfahrtspflege (BAGFW)</b> <b>begrüßt</b> im Entwurf zum <b>Public Procurement Act</b> die Klarstellungen zur mitgliedstaatlichen Kompetenz bei der Organisation sozialer Dienstleistungen, <b>fordert</b> jedoch weitergehende Anpassungen zum Schutz des sozialrechtlichen Dreiecksverhältnisses. Das Dokument <b>kritisiert</b>, dass Ausschreibungen im Bereich sozialer Dienstleistungen zu Preiswettbewerb und Qualitätsverlusten führen und die Trägerpluralität gefährden. Es wird <b>vorgeschlagen</b>, nicht selektive Zulassungssysteme und Zuwendungsfinanzierungen ausdrücklich vom Anwendungsbereich des Vergaberechts auszunehmen. Zudem <b>bemängelt</b> die Stellungnahme, dass die vorgesehenen Mindestquoten für Qualitätskriterien nicht ausreichen, um prekäre Arbeitsverhältnisse und Lohndumping durch nicht tarifgebundene Anbieter zu verhindern. Die Organisation <b>betont</b>, dass soziale Kriterien und die Beachtung von Tarif- und Arbeitsrechtsbindungen bei der Vergabe zwingend vorgeschaltet werden müssen.",
+      "register_description": "Die BAGFW setzt sich für Änderungen am Vorschlag der Europäischen Kommission für einen Public Procurement Act (COM(2026) 590 final) ein. Ziel ist die ausdrückliche Ausnahme nicht selektiver sozialrechtlicher Zulassungs- und Vertragsmodelle vom Vergaberecht, die Sicherung der mitgliedstaatlichen Gestaltungsfreiheit bei sozialen Dienstleistungen sowie die verbindliche Berücksichtigung sozialer Qualitätskriterien. Angestrebt werden zudem die Gleichstellung kirchlicher Arbeitsvertragsrichtlinien mit Tarifverträgen, die Stärkung vorbehaltener Aufträge für gemeinnützige Organisationen und die Sicherung von Trägerpluralität und Wunsch- und Wahlrechten.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_DOMESTIC_MARKET",
+          "label": "EU-Binnenmarkt"
+        },
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument betrifft das EU-Vergaberecht (Public Procurement Act) und soziale Dienstleistungen, was nicht unter die energierechtlichen Zuständigkeiten der Unterabteilung IIIA des BMWK fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R002228",
+      "org_name": "Facebook Germany GmbH ",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002228/91015",
+      "regulatory_project_title": "EU KIDS Act: Festlegung klarer, branchenweiter digitaler Sicherheitsstandards für junge Menschen",
+      "sending_date": "2026-12-09",
+      "upload_date": "2026-12-30",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/2f/0d/902566/Stellungnahme-Gutachten-SG2612300014.pdf",
+      "pdf_pages": 4,
+      "sg_number": "SG2612300014",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612300014",
+      "summary": "Das Unternehmen Facebook Germany GmbH <b>begrüßt</b> den Vorschlag für einen <b>EU KIDS Act</b> und fordert eine zeitnahe Verabschiedung einheitlicher, branchenweiter Standards zum <b>Jugendschutz</b>. Es wird eine datenschutzfreundliche Altersverifikation auf <b>Geräteebene</b> als verbindlicher Ausgangspunkt für alle Dienste vorgeschlagen. Bei der Personalisierung sollten statt Einschränkungen der Funktionsweise eher Wahlmöglichkeiten und Kontrollwerkzeuge bereitgestellt werden. Zudem wird betont, dass die eigenen <b>Teen-Konten</b> bereits umfassende Schutzmechanismen wie Inhaltsfilter und Zeitlimits integrieren. Hinsichtlich KI-Chatbots wird gefordert, eher den Speicher zu sichern als Funktionen pauschal abzuschalten. Schließlich soll der EU KIDS Act nahtlos mit dem <b>Digital Services Act</b> (DSA) harmonisiert werden, um Doppelprüfungen zu vermeiden.",
+      "register_description": "Befürwortung einer Regulierung, die klare, branchenweite digitale Sicherheitsstandards für junge Menschen festlegt und gleiche Wettbewerbsbedingungen für alle Plattformen gewährleistet.",
+      "recipients": [
+        "BKAmt",
+        "BMBFSFJ",
+        "BMDS",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        },
+        {
+          "code": "FOI_EU_DOMESTIC_MARKET",
+          "label": "EU-Binnenmarkt"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument betrifft den EU KIDS Act und den Schutz von Minderjährigen im Internet, was nicht zu den energierechtlichen und -politischen Themenfeldern der Unterabteilung IIIA (BMWE) gehört.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R002228",
+      "org_name": "Facebook Germany GmbH ",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002228/91015",
+      "regulatory_project_title": "Einführung von Ausnahmen von der EU-Batterie-Verordnung im Rahmen des Umwelt-Omnibus",
+      "sending_date": "2026-11-18",
+      "upload_date": "2026-12-30",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/83/07/902570/Stellungnahme-Gutachten-SG2612300013.pdf",
+      "pdf_pages": 1,
+      "sg_number": "SG2612300013",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612300013",
+      "summary": "<b>Meta</b> <b>begrüßt</b> in einem Schreiben an das Ministerium die Herauslösung der Regelungen zur <b>Austauschbarkeit von Batterien</b> aus dem Paket des Umwelt-Omnibus. Durch die Verhandlungen im Europäischen Parlament droht eine Verzögerung, weshalb Artikel 11 der EU-Batterieverordnung bereits ab Februar 2027 in Kraft treten könnte, bevor eine Verschiebung beschlossen ist. Das Unternehmen bittet daher darum, dass sich Deutschland im Rat für eine rechtzeitige Herauslösung und Verschiebung bis spätestens Februar 2027 einsetzt. Eine zu späte Regelung würde für Hersteller in Europa ansonsten zu erheblicher <b>Rechtsunsicherheit</b> führen. Für Produktplanungen, Fertigungsprozesse und Investitionen im europäischen Wearables-Ökosystem wird eine <b>Übergangsfrist</b> von mindestens 18 Monaten benötigt. Das Unternehmen bittet um die Mitwirkung in den laufenden Verhandlungen und bietet ein persönliches Gespräch an.",
+      "register_description": "Befürwortung spezifischer Ausnahmen für Wearables-Technologien aufgrund des geringen Batteriekapazitäten, Sicherheitsüberlegungen und der unverhältnismäßigen und unbeabsichtigten Folgen für aufkommende Technologien in der EU.",
+      "recipients": [
+        "BMUKN"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_DOMESTIC_MARKET",
+          "label": "EU-Binnenmarkt"
+        },
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument behandelt die Austauschbarkeit von Batterien nach Artikel 11 der EU-Batterieverordnung und den Umwelt-Omnibus für Wearables-Geräte. Dies fällt nicht in die Zuständigkeit der Unterabteilung IIIA (BMWE), da kein Bezug zu den dortigen Themenfeldern wie Energiepolitik, Strommarkt, Netzen oder erneuerbaren Energien besteht.",
+      "summary_quelle": "pdf_scan",
+      "gemini_status": "filtered"
+    },
     {
       "register_number": "R002500",
       "org_name": "Aluminium Deutschland e.V.",
@@ -35,7 +242,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument behandelt den EU-Vorschlag zum Industrial Accelerator Act (IAA) hinsichtlich CO2-armer Materialien, europäischer Herkunftsregeln und industriepolitischer Rahmenbedingungen im EU-Binnenmarkt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002500",
@@ -63,7 +270,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt unmittelbar die von der BNetzA angestoßene Reform der allgemeinen Netzentgeltsystematik sowie der Sondernetzentgelte Industrie, was direkt in das Themenfeld der Strommarktdesign und -regulierung im BMWK fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002500",
@@ -95,7 +302,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument behandelt die Reform des EU-Emissionshandelssystems (EU-ETS) nach 2030, insbesondere die kostenlose Zuteilung als Carbon-Leakage-Schutz, den Reduktionspfad und die Strompreiskompensation, was direkt unter die EU-Klimapolitik und den EU Green Deal der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002500",
@@ -123,7 +330,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt die Gasversorgungssicherheit, Speicherfüllstände und Gaspreise, was unmittelbare Auswirkungen auf die Strompreise (Gaskraftwerke im Merit-Order-Modell) und die energieintensive Industrie hat.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002297",
@@ -170,7 +377,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt detailliert den Entwurf zur Novellierung des WindSeeG und betrifft damit unmittelbar die EEG-Finanzierung, Ausschreibungsbedingungen, Netzanbindungen und den Erneuerbare-Energien-Ausbau im Bereich der Unterabteilung IIIA (BMWE).",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002297",
@@ -217,7 +424,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt die gesetzlichen Rahmenbedingungen für Ausschreibungen und Flächenentwicklung im Bereich der Windenergie auf See (WindSeeG), was direkt in den Zuständigkeitsbereich der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001306",
@@ -248,7 +455,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die nationale Versorgungssicherheit und Speichermarktregulierung im Gasbereich.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002500",
@@ -5218,33 +5425,35 @@
       "summary_quelle": "pdf_text"
     },
     {
-      "register_number": "R002184",
-      "org_name": "Allgemeiner Deutscher Automobil-Club e.V. (ADAC)",
-      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002184/90636",
-      "regulatory_project_title": "Der ADAC spricht sich für nachhaltige Biokraftstoffe im Verkehr aus inkl. verlässlicher Zertifizierung und Missbrauchsprävention",
-      "sending_date": "2026-12-09",
+      "register_number": "R000958",
+      "org_name": "Wirtschaftsverband der deutschen Kautschukindustrie e.V. (wdk)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000958/90772",
+      "regulatory_project_title": "Forderung nach politischen Maßnahmen zur Sicherung der Industriestandorte Deutschland und Europa",
+      "sending_date": "2026-10-09",
       "upload_date": "2026-12-21",
-      "pdf_url": "https://www.lobbyregister.bundestag.de/media/b2/a7/902079/Stellungnahme-Gutachten-SG2612210057.pdf",
-      "pdf_pages": 2,
-      "sg_number": "SG2612210057",
-      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612210057",
-      "summary": "Der ADAC spricht sich für die stärkere Nutzung von nachhaltigen Biokraftstoffen im Verkehr aus. Sie stellen einen wichtigen Baustein dar, um beim Klimaschutz in diesem Sektor rasch Fortschritte zu erzielen und zugleich die Mobilität bestmöglich zu erhalten.\r\nDer ADAC erachtet die Änderungen der Verordnung über Anforderungen an eine nachhaltige Herstellung von Biomasse zur Stromerzeugung (BioSt-NachV) und der Verordnung über Anforderungen an eine nachhaltige Herstellung von Biokraftstoffen (Biokraft-NachV) in Summe als notwendige Schritte, um die Nachhaltigkeit von Biokraftstoffen zukünftig besser zu gewährleisten sowie die Gefahr für Missbrauch durch falsche Zertifizierung einzudämmen.",
-      "register_description": "Der ADAC spricht sich für die stärkere Nutzung von nachhaltigen Biokraftstoffen im Verkehr aus. Sie stellen einen wichtigen Baustein dar, um beim Klimaschutz in diesem Sektor rasch Fortschritte zu erzielen und zugleich die Mobilität bestmöglich zu erhalten.\r\nDer ADAC erachtet die Änderungen der Verordnung über Anforderungen an eine nachhaltige Herstellung von Biomasse zur Stromerzeugung (BioSt-NachV) und der Verordnung über Anforderungen an eine nachhaltige Herstellung von Biokraftstoffen (Biokraft-NachV) in Summe als notwendige Schritte, um die Nachhaltigkeit von Biokraftstoffen zukünftig besser zu gewährleisten sowie die Gefahr für Missbrauch durch falsche Zertifizierung einzudämmen.",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/54/62/902484/Stellungnahme-Gutachten-SG2612210104.pdf",
+      "pdf_pages": 1,
+      "sg_number": "SG2612210104",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612210104",
+      "summary": "Der Wirtschaftsverband der deutschen Kautschukindustrie <b>fordert eine einheitliche europäische Industriepolitik</b>, um angesichts hoher Energiekosten und regulatorischer Anforderungen den Industriestandort zu sichern. Europa müsse ein wettbewerbsfähiger Forschungs- und Innovationsstandort mit besonderem Fokus auf industrielle Produktion bleiben. Der Verband warnt vor dem Verlust von Wertschöpfung, Arbeitsplätzen, technologischem Know-how und wirtschaftlicher Handlungsfähigkeit. Zudem fordert er <b>international wettbewerbsfähige Energiekosten</b>, einen wirksamen Bürokratieabbau sowie verlässliche Rahmenbedingungen für Investitionen. Neue europäische Vorschriften müssten auf ihre industrielle Praxistauglichkeit und die Auswirkungen auf die Wettbewerbsfähigkeit überprüft werden. Ergänzend beschreibt das Dokument die technischen Eigenschaften kautschukbasierter Klebstoffe wie Soforthaftung, Dauerflexibilität und ein breites Haftungsspektrum für industrielle Anwendungen.",
+      "register_description": "Der wdk setzt sich für den Erhalt eines global wettbewerbsfähigen Industriestandorts Deutschland ein - unter anderem durch Bürokratieabbau und Maßnahmen zur Senkung der Stromkosten. Der wdk setzt sich zudem für eine einheitliche europäische Industriepolitik ein, die Wettbewerbsfähigkeit, Forschung und Innovation sowie den Erhalt industrieller Produktionskapazitäten in den Mittelpunkt stellt. Neue europäische Vorschriften sollen auf ihre industrielle Praxistauglichkeit und ihre Auswirkungen auf die Wettbewerbsfähigkeit überprüft werden.",
       "recipients": [
-        "BMWE"
+        "Bundestag"
       ],
       "fields": [
         {
-          "code": "FOI_ENERGY_RENEWABLE",
-          "label": "Erneuerbare Energie"
+          "code": "FOI_EU_DOMESTIC_MARKET",
+          "label": "EU-Binnenmarkt"
         },
         {
-          "code": "FOI_ENVIRONMENT_CLIMATE",
-          "label": "Klimaschutz"
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
         }
       ],
-      "priority": 1,
-      "gemini_status": "pending"
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument behandelt energie- und industriepolitische Rahmenbedingungen sowie international wettbewerbsfähige Energiekosten, die unmittelbar die EU-Energiepolitik und die Wettbewerbsfähigkeit im EU-Binnenmarkt berühren.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
     },
     {
       "register_number": "R002999",
@@ -6195,6 +6404,102 @@
       "gemini_relevanz": "Das Dokument behandelt verkehrspolitische Themen wie Fahrschulreform, Autobahnfinanzierung, Kraftstoffpreise und Luftreinhaltung, welche nicht in die Zuständigkeit der Unterabteilung IIIA (Energiepolitik) fallen.",
       "summary_quelle": "pdf_text",
       "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R000958",
+      "org_name": "Wirtschaftsverband der deutschen Kautschukindustrie e.V. (wdk)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000958/90772",
+      "regulatory_project_title": "Abschaffung der Bevollmächtigtenpflicht nach der EU-Verpackungsverordnung (PPWR)",
+      "sending_date": "2026-12-11",
+      "upload_date": "2026-12-21",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/79/93/902496/Stellungnahme-Gutachten-SG2612210122.pdf",
+      "pdf_pages": 1,
+      "sg_number": "SG2612210122",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612210122",
+      "summary": "Der <b>Wirtschaftsverband der deutschen Kautschukindustrie</b> <b>fordert die vollständige Abschaffung der Bevollmächtigtenpflicht</b> nach der <b>EU-Verpackungsverordnung</b> für alle Unternehmen. Die angekündigte Aussetzung der Pflicht für geringe Verpackungsmengen wird als unzureichend kritisiert. Allein für das wdk-Unternehmensnetzwerk drohen europaweit mehr als 5.900 Bevollmächtigtenmandate. Unterschiedliche nationale Meldeverfahren verschärfen den bürokratischen Aufwand zusätzlich. Die EU wird aufgefordert, aus Fehlern der EUDR zu lernen und regulatorische Fehlentwicklungen rechtzeitig zu korrigieren. Zudem wird auf die Bedeutung von Elastomeren und Schwingungstilgern in Bereichen wie Bau, Mobilität und Energieversorgung hingewiesen.",
+      "register_description": "Der wdk setzt sich für die vollständige Abschaffung der Bevollmächtigtenpflicht nach der EU-Verpackungsverordnung (Verordnung (EU) 2025/40, Packaging and Packaging Waste Regulation – PPWR) unabhängig von den in Verkehr gebrachten Verpackungsmengen ein. Die Verpflichtung zur Bestellung von Bevollmächtigten in den einzelnen Mitgliedstaaten führt in Verbindung mit unterschiedlichen nationalen Meldeverfahren zu unverhältnismäßigen bürokratischen Belastungen und beeinträchtigt das Funktionieren des europäischen Binnenmarkts.",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_DOMESTIC_MARKET",
+          "label": "EU-Binnenmarkt"
+        },
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument behandelt ausschließlich abfallrechtliche Regelungen und Bürokratieabbau im Zusammenhang mit der EU-Verpackungsverordnung (PPWR). Es besteht kein Bezug zu den energiewirtschaftlichen Themenfeldern der Unterabteilung IIIA (wie EU-Energiepolitik, Strommarkt, Netze, Erneuerbare Energien oder Versorgungssicherheit).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R000958",
+      "org_name": "Wirtschaftsverband der deutschen Kautschukindustrie e.V. (wdk)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000958/90772",
+      "regulatory_project_title": "Stärkere Berücksichtigung von Kautschuk in der deutschen und europäischen Rohstoff-, Industrie- und Sicherheitspolitik",
+      "sending_date": "2026-11-06",
+      "upload_date": "2026-12-21",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/a9/71/902486/Stellungnahme-Gutachten-SG2612210113.pdf",
+      "pdf_pages": 1,
+      "sg_number": "SG2612210113",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612210113",
+      "summary": "Der <b>Wirtschaftsverband der deutschen Kautschukindustrie</b> <b>fordert</b> eine <b>stärkere Berücksichtigung</b> seines Werkstoffs in der deutschen sowie europäischen Industrie-, Sicherheits- und Rohstoffpolitik. Kautschukprodukte sind demnach für zahlreiche kritische Anwendungen in Industrie, Infrastruktur und Verteidigung unverzichtbar. Die Sicherung der Rohstoffversorgung, der Produktion und des technologischen Know-hows soll deshalb fester Bestandteil der zivilen und militärischen Krisenvorsorge werden. Hierfür sind laut Verband eine <b>eigenständige Kautschuk-Rohstoffstrategie</b>, diversifizierte Lieferketten und der Aufbau <b>strategischer Vorräte</b> notwendig. Zudem wird betont, dass sich die für Europas Versorgungssicherheit erforderlichen industriellen Fähigkeiten nur durch wettbewerbsfähige Standortbedingungen langfristig erhalten lassen. Als ein konkretes Anwendungsbeispiel werden Rotationsdichtungen genannt, die in Elektromotoren, Getrieben, Pumpen, Kompressoren oder Hydraulikaggregaten den Verschleiß beweglicher Bauteile verhindern. Diese Bauteile leisten damit einen unverzichtbaren Beitrag zum zuverlässigen Betrieb moderner Technik und sind ebenfalls systemrelevant.",
+      "register_description": "Die deutsche Kautschukindustrie tritt für eine breitere Rohstoffstrategie der Bundesregierung ein, bei der auch ein größeres Augenmerk auf organische Rohstoffe, namentlich auf Naturkautschuk, gelegt wird. Angesichts der strategischen Bedeutung von Kautschukprodukten für Industrie, Infrastruktur und Verteidigung fordert der wdk eine eigenständige Kautschuk-Rohstoffstrategie, diversifizierte Lieferketten und den Aufbau strategischer Vorräte. Die Sicherung der Rohstoffversorgung, der industriellen Produktionskapazitäten und des technologischen Know-hows soll Bestandteil der zivilen und militärischen Krisenvorsorge auf nationaler und europäischer Ebene werden.",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_DOMESTIC_MARKET",
+          "label": "EU-Binnenmarkt"
+        },
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument behandelt die Rohstoffversorgung, Krisenvorsorge und Industriebedingungen der Kautschukindustrie (u.a. Rotationsdichtungen). Dies betrifft keine energiepolitischen Themenfelder der Unterabteilung IIIA (keine EU-Energiepolitik, Strommarkt, Netze, Erneuerbare Energien im Sinne des EEG oder Versorgungssicherheit Strom).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R002184",
+      "org_name": "Allgemeiner Deutscher Automobil-Club e.V. (ADAC)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002184/90636",
+      "regulatory_project_title": "Der ADAC spricht sich für nachhaltige Biokraftstoffe im Verkehr aus inkl. verlässlicher Zertifizierung und Missbrauchsprävention",
+      "sending_date": "2026-12-09",
+      "upload_date": "2026-12-21",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/b2/a7/902079/Stellungnahme-Gutachten-SG2612210057.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612210057",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612210057",
+      "summary": "Der <b>Allgemeine Deutsche Automobil-Club e.V. (ADAC)</b> <b>schlägt vor</b>, den alternativen Kraftstoff <b>HVO 100 eigenständig im Ordnungsrahmen</b> und in der Kraftstoffpreiskrise zu berücksichtigen. Die Bundesregierung wird gebeten, HVO 100 nach der Norm DIN EN 15940 in die Kraftstoffhöchstpreisverordnung (KHPV) aufzunehmen. Der Kraftstoff soll zudem in der MTS-Kraftstoff-Verordnung für eine transparente Preiseröffentlichung ergänzt werden. Auch im Rahmen der geplanten Novelle des Gesetzes gegen Wettbewerbsbeschränkungen (GWB) wird eine entsprechende Ergänzung angeregt. Da HVO 100 oft teurer ist als fossiler Diesel B7, schränken Preiskopplungen die Verbraucherakzeptanz und den Markterfolg ein. Eine eigenständige Positionierung würde die Transformation im Kraftstoffmarkt erleichtern und Preisspitzen entgegenwirken.",
+      "register_description": "Der ADAC spricht sich für die stärkere Nutzung von nachhaltigen Biokraftstoffen im Verkehr aus. Sie stellen einen wichtigen Baustein dar, um beim Klimaschutz in diesem Sektor rasch Fortschritte zu erzielen und zugleich die Mobilität bestmöglich zu erhalten.\r\nDer ADAC erachtet die Änderungen der Verordnung über Anforderungen an eine nachhaltige Herstellung von Biomasse zur Stromerzeugung (BioSt-NachV) und der Verordnung über Anforderungen an eine nachhaltige Herstellung von Biokraftstoffen (Biokraft-NachV) in Summe als notwendige Schritte, um die Nachhaltigkeit von Biokraftstoffen zukünftig besser zu gewährleisten sowie die Gefahr für Missbrauch durch falsche Zertifizierung einzudämmen.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        }
+      ],
+      "priority": 1,
+      "gemini_status": "filtered",
+      "gemini_relevanz": "Das Dokument behandelt verkehrspolitische Kraftstoffmarktregulierung und Verbraucherschutz bei Kraftstoffpreisen (HVO 100, GWB, Kraftstoffhöchstpreisverordnung), was nicht zu den fachlichen Zuständigkeiten der Unterabteilung IIIA (EU-Energiepolitik, Strommarkt, Versorgungssicherheit, Erneuerbare Energien Strom/national) im BMWK gehört.",
+      "summary_quelle": "pdf_text",
+      "abweichung": true,
+      "abweichung_hinweis": "Das Dokument behandelt die Regulierung und Preiserfassung von HVO 100 im GWB und in Kraftstoffverordnungen statt der Nachhaltigkeit von Biokraftstoffen nach BioSt-NachV und Biokraft-NachV.",
+      "abweichung_thema": "HVO 100 Kraftstoffregulierung"
     },
     {
       "register_number": "R000793",
@@ -44058,6 +44363,37 @@
       "gemini_status": "cached"
     },
     {
+      "register_number": "R000958",
+      "org_name": "Wirtschaftsverband der deutschen Kautschukindustrie e.V. (wdk)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000958/90772",
+      "regulatory_project_title": "Forderung nach politischen Maßnahmen zur Sicherung der Industriestandorte Deutschland und Europa",
+      "sending_date": "2026-09-03",
+      "upload_date": "2026-09-30",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/23/06/852511/Stellungnahme-Gutachten-SG2609300064.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2609300064",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2609300064",
+      "summary": "Der Wirtschaftsverband der deutschen Kautschukindustrie (wdk) <b>warnt vor einer akuten Gefährdung des industriellen Fundaments</b> Deutschlands und der EU. Die mittelständischen Mitgliedsunternehmen stünden unter massivem Druck durch <b>international nicht konkurrenzfähige Energiekosten</b> und überbordende Bürokratie. Im ersten Halbjahr 2026 sei die Produktion um 5,4 Prozent gesunken und die Zahl der Beschäftigten habe sich um fünf Prozent verringert. Der Verband fordert von der Bundesregierung als <b>Sofortmaßnahmen den Abbau von Berichtspflichten</b> sowie eine Senkung der Energiekosten durch die <b>Abschaffung des nationalen Emissionshandelssystems</b>. Ohne ein Level Playing Field im internationalen Wettbewerb habe die Kautschukindustrie in Deutschland keine Perspektive.",
+      "register_description": "Der wdk setzt sich für den Erhalt eines global wettbewerbsfähigen Industriestandorts Deutschland ein - unter anderem durch Bürokratieabbau und Maßnahmen zur Senkung der Stromkosten. Der wdk setzt sich zudem für eine einheitliche europäische Industriepolitik ein, die Wettbewerbsfähigkeit, Forschung und Innovation sowie den Erhalt industrieller Produktionskapazitäten in den Mittelpunkt stellt. Neue europäische Vorschriften sollen auf ihre industrielle Praxistauglichkeit und ihre Auswirkungen auf die Wettbewerbsfähigkeit überprüft werden.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_DOMESTIC_MARKET",
+          "label": "EU-Binnenmarkt"
+        },
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument behandelt energiepolitische Rahmenbedingungen und international nicht konkurrenzfähige Energiekosten als Belastung für die deutsche Industrie im Rahmen des EU-Binnenmarkts.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
       "register_number": "R000098",
       "org_name": "VKU - Verband kommunaler Unternehmen e.V. ",
       "org_url": "https://www.lobbyregister.bundestag.de/suche/R000098/86829",
@@ -48883,6 +49219,37 @@
       "gemini_status": "cached"
     },
     {
+      "register_number": "R000958",
+      "org_name": "Wirtschaftsverband der deutschen Kautschukindustrie e.V. (wdk)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000958/90772",
+      "regulatory_project_title": "Forderung nach politischen Maßnahmen zur Sicherung der Industriestandorte Deutschland und Europa",
+      "sending_date": "2026-09-11",
+      "upload_date": "2026-09-29",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/c8/00/852507/Stellungnahme-Gutachten-SG2609290095.pdf",
+      "pdf_pages": 1,
+      "sg_number": "SG2609290095",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2609290095",
+      "summary": "Der Wirtschaftsverband der deutschen Kautschukindustrie e.V. <b>fordert</b> bessere Rahmenbedingungen, um massiven Produktions- und Arbeitsplatzverlusten entgegenzuwirken. Die deutsche Kautschukindustrie steht aufgrund hoher Kosten und bürokratischer Belastungen stark unter Druck. Zu den zentralen Forderungen gehört der <b>konsequente Bürokratieabbau</b> und eine spürbare Befreiung der Unternehmen von Berichtspflichten. Zudem müssen die <b>Energiekosten schnell gesenkt</b> werden, um der deutschen Industrie international wettbewerbsfähige Energiepreise zu sichern. Ein fairer Wettbewerb zur Stärkung einheimischer Märkte und zur Beseitigung globaler Wettbewerbsnachteile ist essenziell. Ohne ein <b>internationales Level Playing Field</b> hat die mittelständische industrielle Produktion in Deutschland nach Verbandsangaben keine Perspektive. Darüber hinaus verdeutlicht das Dokument am Beispiel von Gummistopfen für pharmazeutische Behältnisse die unverzichtbare Rolle von Elastomeren für die medizinische Versorgung.",
+      "register_description": "Der wdk setzt sich für den Erhalt eines global wettbewerbsfähigen Industriestandorts Deutschland ein - unter anderem durch Bürokratieabbau und Maßnahmen zur Senkung der Stromkosten. Der wdk setzt sich zudem für eine einheitliche europäische Industriepolitik ein, die Wettbewerbsfähigkeit, Forschung und Innovation sowie den Erhalt industrieller Produktionskapazitäten in den Mittelpunkt stellt. Neue europäische Vorschriften sollen auf ihre industrielle Praxistauglichkeit und ihre Auswirkungen auf die Wettbewerbsfähigkeit überprüft werden.",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_DOMESTIC_MARKET",
+          "label": "EU-Binnenmarkt"
+        },
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument behandelt energie- und wirtschaftspolitische Rahmenbedingungen für die energieintensive Industrie, insbesondere die Forderung nach international wettbewerbsfähigen Energiepreisen und Bürokratieabbau, was den Bereich EU-Energiepolitik und Energiepreise/Weg zur Dekarbonisierung berührt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
       "register_number": "R001459",
       "org_name": "Die Deutsche Kreditwirtschaft",
       "org_url": "https://www.lobbyregister.bundestag.de/suche/R001459/86681",
@@ -50048,6 +50415,37 @@
       ],
       "priority": 2,
       "gemini_relevanz": "Das Dokument betrifft internationale Klimaschutzfinanzierung und den Schutz tropischer Regenwälder. Diese Themen fallen nicht in die Zuständigkeit der Unterabteilung IIIA des BMWK, die sich auf nationale und europäische Energiepolitik, Strommarktregulierung und Versorgungssicherheit konzentriert.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R000958",
+      "org_name": "Wirtschaftsverband der deutschen Kautschukindustrie e.V. (wdk)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000958/90772",
+      "regulatory_project_title": "Forderung nach politischen Maßnahmen zur Sicherung der Industriestandorte Deutschland und Europa",
+      "sending_date": "2026-09-25",
+      "upload_date": "2026-09-29",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/94/16/852509/Stellungnahme-Gutachten-SG2609290097.pdf",
+      "pdf_pages": 1,
+      "sg_number": "SG2609290097",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2609290097",
+      "summary": "Der Wirtschaftsverband der deutschen Kautschukindustrie e.V. <b>fordert bessere Rahmenbedingungen</b> für den Erhalt des Industriestandorts und die Sicherung von Arbeitsplätzen. Die anhaltende Wirtschaftsschwäche <b>gefährdet Wertschöpfung</b> und gesellschaftliche Stabilität in Deutschland. Zur Stärkung der Wettbewerbsfähigkeit werden vor allem <b>wettbewerbsfähige Energiekosten</b>, ein signifikanter Bürokratieabbau sowie eine sorgfältigere Prüfung neuer Regulierung gefordert. Als mittelständische Branche ist die Kautschukindustrie regional stark vertreten und leistet einen Beitrag zu einer funktionierenden Demokratie. Zudem stellt die Branche essenzielle Produkte wie Dichtungsprofile für Fenster her, die für Witterungsschutz, Energieeffizienz und Schallschutz unerlässlich sind. Diese Produkte müssen extremen Temperaturen von minus 40 bis plus 80 Grad standhalten und UV- sowie ozonbeständig sein. Die Stellungnahme unterstreicht die volkswirtschaftliche Bedeutung der Kautschukprodukte für modernes und energieeffizientes Wohnen.",
+      "register_description": "Der wdk setzt sich für den Erhalt eines global wettbewerbsfähigen Industriestandorts Deutschland ein - unter anderem durch Bürokratieabbau und Maßnahmen zur Senkung der Stromkosten. Der wdk setzt sich zudem für eine einheitliche europäische Industriepolitik ein, die Wettbewerbsfähigkeit, Forschung und Innovation sowie den Erhalt industrieller Produktionskapazitäten in den Mittelpunkt stellt. Neue europäische Vorschriften sollen auf ihre industrielle Praxistauglichkeit und ihre Auswirkungen auf die Wettbewerbsfähigkeit überprüft werden.",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_DOMESTIC_MARKET",
+          "label": "EU-Binnenmarkt"
+        },
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument thematisiert die allgemeine Wettbewerbsfähigkeit und Bedeutung der Kautschukindustrie sowie deren Produkte (Fensterdichtungen) und weist keinen direkten Bezug zu den spezifischen energiepolitischen Zuständigkeitsbereichen der Unterabteilung IIIA (wie EU-Energiepolitik, Strommarkt, Kraftwerke oder nationales EEG) auf.",
       "summary_quelle": "pdf_text",
       "gemini_status": "filtered"
     },
@@ -78951,6 +79349,37 @@
       "summary_quelle": "pdf_text"
     },
     {
+      "register_number": "R000958",
+      "org_name": "Wirtschaftsverband der deutschen Kautschukindustrie e.V. (wdk)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000958/90772",
+      "regulatory_project_title": "Forderung nach politischen Maßnahmen zur Sicherung der Industriestandorte Deutschland und Europa",
+      "sending_date": "2026-06-12",
+      "upload_date": "2026-06-30",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/c1/db/792934/Stellungnahme-Gutachten-SG2606300106.pdf",
+      "pdf_pages": 1,
+      "sg_number": "SG2606300106",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2606300106",
+      "summary": "Der <b>Wirtschaftsverband der deutschen Kautschukindustrie e. V. (wdk)</b> <b>fordert</b> politische Maßnahmen zur <b>Stärkung des Industriestandorts</b> Deutschland. Die wachsende Wirtschaftsschwäche gefährde Wohlstand, Beschäftigung sowie gesellschaftliche Stabilität und stoße bei Unternehmen wie Bürgern auf Sorge. Als Kernmaßnahmen werden die <b>dauerhafte Senkung der Energiekosten</b>, der konsequente Bürokratieabbau sowie die Stärkung von Investitionen und industrieller Wertschöpfung genannt. Die deutsche Kautschukindustrie sei für zahlreiche Anwendungen wie Atemschutzmasken, Feuerwehrschläuche und Gummistiefel unverzichtbar. Diese Produkte müssten extremen Anforderungen an Hitzebeständigkeit, Druckfestigkeit und Chemikalienresistenz standhalten. Ohne Kautschukprodukte sei daher beispielsweise keine Brandbekämpfung möglich.",
+      "register_description": "Der wdk setzt sich für den Erhalt eines global wettbewerbsfähigen Industriestandorts Deutschland ein - unter anderem durch Bürokratieabbau und Maßnahmen zur Senkung der Stromkosten. Der wdk setzt sich zudem für eine einheitliche europäische Industriepolitik ein, die Wettbewerbsfähigkeit, Forschung und Innovation sowie den Erhalt industrieller Produktionskapazitäten in den Mittelpunkt stellt. Neue europäische Vorschriften sollen auf ihre industrielle Praxistauglichkeit und ihre Auswirkungen auf die Wettbewerbsfähigkeit überprüft werden.",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_DOMESTIC_MARKET",
+          "label": "EU-Binnenmarkt"
+        },
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument thematisiert energiepolitisch relevante Forderungen zur Senkung von Energiekosten und zum Erhalt der industriellen Wettbewerbsfähigkeit in Deutschland.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
       "register_number": "R006589",
       "org_name": "1komma5° GmbH",
       "org_url": "https://www.lobbyregister.bundestag.de/suche/R006589/81620",
@@ -80739,6 +81168,37 @@
       "register_description": "Das Setzen von relevanten Prämissen in den Bereichen Ökosystem um die Europäischen Digital Identity Wallets (EUDIW) für natürliche Personen, Modernisierung und Zusammenführung der öffentlichen Register, Klärung der Haftungsrisiken für Sicherheit und Verfügbarkeit, stabile Infrastruktur und klare Registrierungsprozesse soll die verschiedenen Herausforderungen verdeutlichen, vor denen die Einführung und eine hohe Adaptionsrate der Business Wallet stehen.",
       "gemini_relevanz": "Das Dokument befasst sich ausschließlich mit der regulatorischen Ausgestaltung digitaler Identitäten und Wallets im Finanzsektor. Es besteht kein inhaltlicher Bezug zu den Themenfeldern der Unterabteilung IIIA (Energiepolitik, Strommarkt, Klimaschutz).",
       "summary_quelle": "pdf_text"
+    },
+    {
+      "register_number": "R000958",
+      "org_name": "Wirtschaftsverband der deutschen Kautschukindustrie e.V. (wdk)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000958/90772",
+      "regulatory_project_title": "Forderung nach politischen Maßnahmen zur Sicherung der Industriestandorte Deutschland und Europa",
+      "sending_date": "2026-06-26",
+      "upload_date": "2026-06-30",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/2c/33/792936/Stellungnahme-Gutachten-SG2606300108.pdf",
+      "pdf_pages": 1,
+      "sg_number": "SG2606300108",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2606300108",
+      "summary": "Der Wirtschaftsverband der deutschen Kautschukindustrie <b>fordert</b> politische Maßnahmen zur <b>Sicherung der Industriestandorte</b> in Deutschland und Europa, um Arbeitsplätze und staatliche Einnahmen zu erhalten. Dabei kritisiert der Verband praxisferne Regulierungswellen in Brüssel und Berlin. Das Papier betont, dass Kautschukprodukte für den Betrieb von Windkraftanlagen unerlässlich sind. Spezielle Torsionskabel aus hochelastischen Kautschukmischungen müssen im Turm extremen mechanischen Belastungen standhalten. Zudem trotzen die Materialien Wetterextremen von -40 °C bis +90 °C Betriebstemperatur. Auch gegen chemische Substanzen wie Getriebeöle, Ozon und bei Offshore-Anlagen gegen Salzwasser sind die Bauteile beständig.",
+      "register_description": "Der wdk setzt sich für den Erhalt eines global wettbewerbsfähigen Industriestandorts Deutschland ein - unter anderem durch Bürokratieabbau und Maßnahmen zur Senkung der Stromkosten. Der wdk setzt sich zudem für eine einheitliche europäische Industriepolitik ein, die Wettbewerbsfähigkeit, Forschung und Innovation sowie den Erhalt industrieller Produktionskapazitäten in den Mittelpunkt stellt. Neue europäische Vorschriften sollen auf ihre industrielle Praxistauglichkeit und ihre Auswirkungen auf die Wettbewerbsfähigkeit überprüft werden.",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_DOMESTIC_MARKET",
+          "label": "EU-Binnenmarkt"
+        },
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument thematisiert die Bedeutung der Kautschukindustrie für Windkraftanlagen und allgemeine wirtschaftspolitische Forderungen zur Industriestandortsicherung, weist jedoch keinen direkten Bezug zu den spezifischen energiepolitischen Unterabteilungsthemen (wie Strommarkt, Netze, EU-Energiegesetzgebung oder konkrete EE-Förderung) auf.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
     },
     {
       "register_number": "R000885",
@@ -118550,7 +119010,7 @@
       "priority": 1,
       "gemini_status": "cached",
       "gemini_relevanz": "Das Dokument adressiert die Finanzierung von Netzentgelten und Energieumlagen, was direkt in den Bereich Energiepreise & -kosten sowie die Wettbewerbsfähigkeit im EU-Binnenmarkt der Unterabteilung IIIA fällt.",
-      "register_description": "Mindestens die transformationsbedingten Netzentgelte und Netzumlagen müssen aus dem Bundeshaushalt finanziert werden.",
+      "register_description": "Mindestens die transformationsbedingten Netzentgelte und Netzumlagen müssen aus dem Bundeshaushalt finanziert werden. Der wdk fordert auch im Rahmen des Bündnisses faire Energiewende die Einführung eines Bundeszuschusses zu den Verteilnetzkosten und den netzbezogenen Umlagen sowie die Stabilisierung des bestehenden Bundeszuschusses zu den Übertragungsnetzkosten.",
       "summary_quelle": "pdf_text"
     },
     {
@@ -119329,7 +119789,7 @@
       ],
       "priority": 2,
       "gemini_status": "filtered",
-      "register_description": "Befürwortung einer EU-seitigen Regulierung, die folgendes vorschreiben würde: eine Altersverifikation auf zentraler Ebene, wie etwa im Betriebssystem; Elternzustimmung für jüngere Jugendliche zum Download; und spezifischere dienstbezogene Schutzmaßnahmen auf Anbieterebene.",
+      "register_description": "Befürwortung einer Regulierung, die klare, branchenweite digitale Sicherheitsstandards für junge Menschen festlegt und gleiche Wettbewerbsbedingungen für alle Plattformen gewährleistet.",
       "gemini_relevanz": "Die behandelten Themen (Jugendschutz, Digital Fairness Act, Batterieverordnung) fallen nicht in die Zuständigkeit der Unterabteilung IIIA des BMWK, die sich auf Energiepolitik, Strommarkt und Klimaschutz konzentriert.",
       "summary_quelle": "pdf_text",
       "abweichung": true,
@@ -120418,7 +120878,7 @@
       ],
       "priority": 2,
       "gemini_status": "filtered",
-      "register_description": "Befürwortung einer EU-seitigen Regulierung, die folgendes vorschreiben würde: eine Altersverifikation auf zentraler Ebene, wie etwa im Betriebssystem; Elternzustimmung für jüngere Jugendliche zum Download; und spezifischere dienstbezogene Schutzmaßnahmen auf Anbieterebene.",
+      "register_description": "Befürwortung einer Regulierung, die klare, branchenweite digitale Sicherheitsstandards für junge Menschen festlegt und gleiche Wettbewerbsbedingungen für alle Plattformen gewährleistet.",
       "gemini_relevanz": "Das Dokument befasst sich ausschließlich mit jugendschutzrechtlichen Regulierungen für Online-Dienste und soziale Medien. Es besteht kein inhaltlicher Bezug zu den energiepolitischen Themenfeldern der Unterabteilung IIIA des BMWK.",
       "summary_quelle": "pdf_text"
     },
@@ -120899,6 +121359,37 @@
       "gemini_relevanz": "Das Dokument befasst sich ausschließlich mit der Kapitalmarktunion und der Finanzmarktregulierung (MISP). Es gibt keinen inhaltlichen Bezug zu den Themenfeldern der Unterabteilung IIIA (Energiepolitik, Strommarkt, Klimaschutz, etc.).",
       "register_description": "Die Mobilisierung privaten Kapitals ist unerlässlich für den Erfolg der wirtschaftlichen Transformation Europas. Die EU und ihre Mitgliedstaaten sollten sich auf Instrumente einigen, durch die das Rahmenwerk für eine gemeinsame Kapitalmarktunion geschaffen wird. Wichtig ist dafür eine Flexibilisierung des EU-Rechtsrahmens, eine stärkere Harmonisierung und eine Konsolidierung der EU-Marktinfrastruktur. Das Market Integration and Supervision Package (MISP) hat das Potenzial, als wegweisender Impulsgeber die europäische Wettbewerbsfähigkeit, das Wachstum und die wirtschaftliche Widerstandsfähigkeit nachhaltig zu stärken. ",
       "summary_quelle": "pdf_text"
+    },
+    {
+      "register_number": "R000958",
+      "org_name": "Wirtschaftsverband der deutschen Kautschukindustrie e.V. (wdk)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000958/90772",
+      "regulatory_project_title": "Stärkere Berücksichtigung von Kautschuk in der deutschen und europäischen Rohstoff-, Industrie- und Sicherheitspolitik",
+      "sending_date": "2026-03-05",
+      "upload_date": "2026-03-31",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/f1/ec/716960/Stellungnahme-Gutachten-SG2603310053.pdf",
+      "pdf_pages": 1,
+      "sg_number": "SG2603310053",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2603310053",
+      "summary": "Der Wirtschaftsverband der deutschen Kautschukindustrie e.V. <b>fordert eine breitere Rohstoffpolitik</b> der Bundesregierung mit einem <b>stärkeren Fokus auf organische Rohstoffe</b> wie Naturkautschuk. Die deutsche Rohstoffpolitik konzentriere sich seit Jahren einseitig auf mineralische Rohstoffe, obwohl Deutschland zu 100 Prozent von Naturkautschukimporten abhängig sei. Die EU habe Naturkautschuk zeitweise als kritischen Rohstoff gelistet. Trotz dieser Abhängigkeit liege der politische Schwerpunkt auf Regulierung statt auf Versorgungssicherheit. Die Regulierung auf deutscher und europäischer Ebene dürfe die <b>Versorgungssicherheit der Industrie nicht gefährden</b>. Zudem müsse die Bundesregierung in einen regelmäßigen Dialog mit allen rohstoffabhängigen Industrien treten. Exemplarisch verdeutlicht der Verband die Bedeutung von Kautschukprodukten am Beispiel von Gummikomponenten wie Zahnriemen in Waschmaschinen.",
+      "register_description": "Die deutsche Kautschukindustrie tritt für eine breitere Rohstoffstrategie der Bundesregierung ein, bei der auch ein größeres Augenmerk auf organische Rohstoffe, namentlich auf Naturkautschuk, gelegt wird. Angesichts der strategischen Bedeutung von Kautschukprodukten für Industrie, Infrastruktur und Verteidigung fordert der wdk eine eigenständige Kautschuk-Rohstoffstrategie, diversifizierte Lieferketten und den Aufbau strategischer Vorräte. Die Sicherung der Rohstoffversorgung, der industriellen Produktionskapazitäten und des technologischen Know-hows soll Bestandteil der zivilen und militärischen Krisenvorsorge auf nationaler und europäischer Ebene werden.",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_DOMESTIC_MARKET",
+          "label": "EU-Binnenmarkt"
+        },
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument behandelt die Rohstoffpolitik und die Versorgungssicherheit mit Naturkautschuk für die Kautschukindustrie. Dies fällt nicht in die Zuständigkeitsbereiche der Unterabteilung IIIA (EU-Energiepolitik, Versorgungssicherheit Strom, Strommarkt, Kraftwerke, Erneuerbare Energien, Klimaschutz, Energiepreise).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
     },
     {
       "register_number": "R000476",
@@ -139549,6 +140040,6 @@
       "abweichung_thema": "Gesetzliche Regelung der Berufsbezeichnungen Gutachter und…"
     }
   ],
-  "gemini_filtered_out": 1633,
+  "gemini_filtered_out": 1644,
   "gemini_legacy_open": 0
 }
