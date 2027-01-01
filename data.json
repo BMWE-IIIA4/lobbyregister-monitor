@@ -1,7 +1,1227 @@
 {
-  "generated_at": "2026-12-31T08:50:21.000851+01:00",
-  "newly_added": 15,
+  "generated_at": "2027-01-01T09:00:19.918475+01:00",
+  "newly_added": 42,
   "statements": [
+    {
+      "register_number": "R000098",
+      "org_name": "VKU - Verband kommunaler Unternehmen e.V. ",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000098/91080",
+      "regulatory_project_title": "Schutz kritischer Infrastrukturen bei Transparenzanforderungen",
+      "sending_date": "2026-11-17",
+      "upload_date": "2026-12-31",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/16/b8/904069/Stellungnahme-Gutachten-SG2612310057.pdf",
+      "pdf_pages": 9,
+      "sg_number": "SG2612310057",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612310057",
+      "summary": "Der Verband kommunale Unternehmen <b>begrüßt die Überarbeitung der Transparenzpflichten</b> zur Stärkung der Sicherheit kritischer Infrastrukturen vor neuer geopolitischer Bedrohung. Er fordert eine <b>zentrale Steuerung auf Bundesebene</b>, um widersprüchliche gesetzliche Regelungen zu vermeiden. Zudem soll der Schutz kritischer Anlagen gesetzlich als <b>überragendes öffentliches Interesse</b> verankert werden. Bereits veröffentlichte sicherheitsrelevante Infrastrukturdaten müssen auf Antrag der Betreiber entfernt oder anonymisiert werden. Für den Informationszugang nach dem Informationsfreiheitsgesetz wird ein <b>umfassender Ausschluss für kritische Infrastrukturen</b> gefordert. Abschließend wird die Neufassung des § 12f EnWG unterstützt, um sicherheitsrelevante Daten vor der Herausgabe durch die Regulierungsbehörde zu schützen.",
+      "register_description": "Die Überarbeitung der Transparenz-, Veröffentlichungs- und Informationspflich-ten ist zu begrüßen. Die Abwägung zwischen Offenheit und Sicherheit muss auf Grund der neuen Bedrohungslage neu bewertet werden.\r\nEs ist dringend eine zentrale Steuerung des Schutzes kritischer Infrastrukturen auf Bundesebene notwendig. Insbesondere dürfen die hier vorgeschlagenen Anpassungen von Transparenz-, Veröffentlichungs- und Informationspflichten nicht Stückwerk bleiben, sondern müssen konsequent und zentral gesteuert über eine Vielzahl von Gesetzen einheitlich umgesetzt werden.",
+      "recipients": [
+        "BMI",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument betrifft direkt die Versorgungssicherheit und Netzinfrastrukturen im Energiesektor, insbesondere durch Änderungen im EnWG und Schutzmaßnahmen für kritische Energieanlagen gegen Informationsabfluss.",
+      "summary_quelle": "pdf_scan",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R000098",
+      "org_name": "VKU - Verband kommunaler Unternehmen e.V. ",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000098/91080",
+      "regulatory_project_title": "ETS 2 verlässlich einführen: Planungssicherheit schaffen und sozialen Ausgleich sichern",
+      "sending_date": "2026-10-05",
+      "upload_date": "2026-12-31",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/0c/e7/904067/Stellungnahme-Gutachten-SG2612310056.pdf",
+      "pdf_pages": 3,
+      "sg_number": "SG2612310056",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612310056",
+      "summary": "Der Verband kommunale Unternehmen <b>fordert</b> die Bundesregierung in einem gemeinsamen Appell auf, sich entschlossen für die <b>Einführung des ETS 2</b> zum 1. Januar 2028 einzusetzen. Das europäische Handelssystem schaffe ein gemeinsames CO2-Preissignal sowie faire und einheitliche Wettbewerbsbedingungen im Binnenmarkt. Für Deutschland bedeute der Übergang vom nationalen BEHG zum ETS 2 eine Entlastung von nationalen Sonderlasten. Die Versteigerungen ab Anfang 2027 sollten wie vorgesehen frühzeitig umgesetzt werden, um transparente Preissignale zu erzeugen. Die Erlöse seien gezielt für Investitionen in die Transformation der Wärme- und Gebäudesektoren zu nutzen. Zudem müsse der nationale Klima-Sozialplan unverzüglich eingereicht werden, um die zugewiesenen Mittel abrufen zu können.",
+      "register_description": "Wir appellieren an die Bundesregierung, sich entschlossen für die Einführung des europäischen Emissionshandels für Gebäude, Verkehr sowie kleinere Energie- und Industrieanlagen (ETS 2) zum 1. Januar 2028 einzusetzen. Das ETS 2 schafft ein gemeinsames CO2-Preissignal und stärkt damit Klimaschutz, Wettbewerb und Planungssicherheit im europäischen Binnenmarkt. Nachdem der Start bereits auf 2028 verschoben wurde, muss die verbleibende Zeit konsequent für die reibungslose Umsetzung und sozialpolitische Flankierung genutzt werden.",
+      "recipients": [
+        "BKAmt",
+        "BMUKN",
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        },
+        {
+          "code": "FOI_EU_DOMESTIC_MARKET",
+          "label": "EU-Binnenmarkt"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument betrifft die europäische und nationale Energie- und Klimapolitik sowie die CO2-Bepreisung (ETS 2), die unmittelbar in den Zuständigkeitsbereich der Unterabteilung IIIA fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R000098",
+      "org_name": "VKU - Verband kommunaler Unternehmen e.V. ",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000098/91080",
+      "regulatory_project_title": "Verlängerung der Anwendung des KWK-Gesetzes",
+      "sending_date": "2026-12-09",
+      "upload_date": "2026-12-31",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/1f/e7/904063/Stellungnahme-Gutachten-SG2612310054.pdf",
+      "pdf_pages": 31,
+      "sg_number": "SG2612310054",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612310054",
+      "summary": "Der <b>Verband kommunaler Unternehmen e.V. (VKU) begrüßt</b> die grundsätzliche Weiterentwicklung des Kraft-Wärme-Kopplungsgesetzes (KWKG), <b>kritisiert</b> jedoch den Entwurf als wirtschaftlich unzureichend für notwendige Investitionen. Der Verband <b>fordert</b> eine <b>substanzielle Anhebung der Zuschlagssätze</b> in allen Leistungsklassen sowie eine <b>Verlängerung des Förderhorizonts</b> bis Ende 2038. Zudem wird moniert, dass die vorgesehenen Modernisierungshürden und die Begrenzung der förderfähigen Vollbenutzungsstunden praxisfern sind. Die geplante Erhöhung der Strompreisschwelle auf sechs bis sieben Cent je Kilowattstunde wird abgelehnt, da sie die Betriebszeitfenster massiv einschränkt. Gleichzeitig plädiert der Verband für die Beibehaltung der Kleinanlagenförderung unter 25 Kilowatt und fordert passgenaue Sonderregelungen für Abfallheizkraftwerke.",
+      "register_description": "Der VKU teilt grundsätzlich das mit der Novelle verfolgte Ziel, die KWK stärker auf die\r\nkünftigen Anforderungen des Energiesystems auszurichten. Insbesondere eine zunehmend\r\nflexible und strommarktorientierte Fahrweise von KWK-Anlagen ist angesichts des\r\nsteigenden Anteils fluktuierender erneuerbarer Energien von großer Bedeutung. \r\nDer vorliegende Referentenentwurf bleibt  hinter den im Eckpunktepapier\r\nformulierten Ansätzen zurück. Insbesondere das Zusammenwirken zahlreicher Förderrestriktionen,\r\ndie unzureichende Berücksichtigung der gestiegenen Investitions- und\r\nFinanzierungskosten sowie die Verkürzung des Förderhorizonts beeinträchtigen die Wirtschaftlichkeit\r\nund Kalkulierbarkeit künftiger Investitionen erheblich. ",
+      "recipients": [
+        "BKAmt",
+        "BMUKN",
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument behandelt unmittelbar die Novellierung des Kraft-Wärme-Kopplungsgesetzes (KWKG) und betrifft damit die nationale Erzeugung, Strommarktregulierung und dezentrale KWK-Förderung im Zuständigkeitsbereich der Unterabteilung IIIA.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R000098",
+      "org_name": "VKU - Verband kommunaler Unternehmen e.V. ",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000098/91080",
+      "regulatory_project_title": "Klarstellung der Anrechnung strombasierter Kraftstoffe auf die Treibhausquote",
+      "sending_date": "2026-11-19",
+      "upload_date": "2026-12-31",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/ae/3b/904061/Stellungnahme-Gutachten-SG2612310053.pdf",
+      "pdf_pages": 4,
+      "sg_number": "SG2612310053",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612310053",
+      "summary": "Der Verband kommunaler Unternehmen <b>schlaegt vor</b>, in § 6 Absatz 5 der 37. BImSchV eine <b>ausdrückliche Klarstellung</b> zur Anrechnung strombasierten Wasserstoffs zu verankern. Unternehmen benötigen für Investitionen in Elektrolyseure <b>absolute Rechtssicherheit</b> hinsichtlich der Anrechnungskriterien. Nach der Regelung sollen Anlagen zur Erzeugung von RFNBOs, die bis zum 31.12.2027 in Betrieb genommen wurden, im Übergangszeitraum bis 2037 geförderten <b>Strom aus Bestandsanlagen</b> nutzen dürfen. Die Bundesregierung und die EU-Kommission sehen diese Auslegung als unstreitig an, weshalb sie nun auch im Wortlaut der Verordnung rechtssicher abgebildet werden muss. Die Nutzung von gefördertem EE-Strom für diese Übergangs-Elektrolyseure darf nach Auffassung des Verbandes <b>keine Doppelvermarktung</b> nach dem EEG darstellen. Dadurch soll die <b>Wirtschaftlichkeit und Investitionssicherheit</b> für grünen Wasserstoff zur Minderung von Treibhausgasemissionen gewährleistet werden.",
+      "register_description": "Der VKU sieht die Notwendigkeit einer Klarstellung des § 6 Absatz 5 der Verordnung zur\r\nAnrechnung von strombasierten Kraftstoffen und mitverarbeiteten biogenen Rohstoffen\r\nauf die Treibhausgasquote und zur Anrechnung auf die Verpflichtung nach Artikel 4 in\r\nVerbindung mit Anhang I der Verordnung (EU) 2023/2405 (37. BImSchV).",
+      "recipients": [
+        "BMUKN",
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument betrifft den EU-Wasserstoffmarkt, die Rahmenbedingungen für erneuerbaren Wasserstoff (RFNBO) und Stromerzeugung sowie nationale Umsetzungsschritte der Treibhausgasquote, welche in den Zuständigkeitsbereich der Unterabteilung IIIA fallen.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R000098",
+      "org_name": "VKU - Verband kommunaler Unternehmen e.V. ",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000098/91080",
+      "regulatory_project_title": "Beschleunigung des Verteilnetzausbaus",
+      "sending_date": "2026-11-26",
+      "upload_date": "2026-12-31",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/fd/c0/904057/Stellungnahme-Gutachten-SG2612310051.pdf",
+      "pdf_pages": 10,
+      "sg_number": "SG2612310051",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612310051",
+      "summary": "Der Verband kommunale Unternehmen <b>fordert ein umfassendes Verteilnetzpaket</b>, das gleichzeitig Genehmigungsverfahren, Anschluss- und Marktprozesse sowie die regulatorische Refinanzierung von Investitionen adressiert. Für den baulichen Ersatzneubau wird ein vereinfachtes Verfahrensregime mit dem Anzeigeverfahren als Regelfall vorgeschlagen. Zudem soll der Verteilnetzausbau als überragendes öffentliches Interesse eingestuft und durch eine überörtliche Entscheidungsinstanz bei Zielkonflikten gestärkt werden. Im Bereich der Netzanschlüsse fordert die Organisation bundeseinheitliche Musterverträge für die Mittel- und Hochspannung sowie standardisierte, maschinenlesbare Nachweise. Die Marktkommunikation soll durch dauerhafte Governance-Strukturen, verbindliche Fristen und den Einsatz von Datenräumen handlungsfähig gemacht werden. Schließlich wird eine kohärente Abstimmung aller parallelen regulatorischen Vorhaben zur Vermeidung von Widersprüchen angemahnt.",
+      "register_description": "Ein wirksames Verteilnetzpaket muss zwei Engpässe zugleich lösen:\r\ndie Dauer von Planung und Genehmigung und die Dauer der Anschluss-\r\nund Marktprozesse. Beide bestimmen, wie schnell Erzeugung,\r\nSpeicherung und Verbrauch ans Netz kommen. Wer nur einen\r\nder beiden adressiert, verschiebt den Engpass, statt ihn zu beseitigen.\r\nHinzu kommt eine dritte Bedingung. Beschleunigung wirkt nur,\r\nwenn die dafür notwendigen Investitionen regulatorisch refinanzierbar\r\nsind",
+      "recipients": [
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument befasst sich umfassend mit der Beschleunigung des Verteilnetzausbaus, der Netzausbauplanung, Standardisierungen im Netzanschluss sowie der Marktkommunikation und betrifft damit zentrale Aufgabenfelder der Abteilung III (Energienetze und Netzausbau).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R000098",
+      "org_name": "VKU - Verband kommunaler Unternehmen e.V. ",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000098/91080",
+      "regulatory_project_title": "Fortentwicklung der Regelungen zur Biomethaneinspeisung",
+      "sending_date": "2026-10-02",
+      "upload_date": "2026-12-31",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/7b/6e/904055/Stellungnahme-Gutachten-SG2612310050.pdf",
+      "pdf_pages": 7,
+      "sg_number": "SG2612310050",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612310050",
+      "summary": "Der Verband kommunaler Unternehmen <b>unterstützt den Ausbau der Biomethanwirtschaft</b> als zentralen Baustein eines klimaneutralen und resilienten Energiesystems. Zur Schaffung von Investitionssicherheit fordert die Organisation die Erarbeitung einer <b>nationalen Biomethanstrategie</b> für Erzeugung, Import, Nutzung und Infrastruktur. Zudem wird die Ausweisung verbindlicher <b>Biomethan-Regionen</b> empfohlen, um Investitionen gezielt auf Standorte mit hohem Systemnutzen zu lenken. Die bisherigen Netzanschlussregeln sollen durch eine <b>Neuausrichtung am Prinzip der Systemeffizienz</b> abgelöst werden. Dafür bringt der Verband einen Matrix-Ansatz sowie ein relatives Schwellenwertmodell zur <b>gerechten Kostenaufteilung</b> zwischen Netz- und Anlagenbetreibern ein. Ergänzend wird eine vertragliche Zusicherung der tatsächlichen Einspeisemengen gefordert, um die langfristige Auslastung der Infrastruktur sicherzustellen.",
+      "register_description": "Der VKU unterstützt den Ausbau der Biomethanwirtschaft als wichtigen Bestandteil eines klimaneutralen und resilienten Energiesystems. Voraussetzung hierfür ist ein konsistenter Regulierungsrahmen, der Systemeffizienz, Versorgungssicherheit und Investitionssicherheit miteinander verbindet. Im Zentrum stehen eine nationale Biomethanstrategie, die Ausweisung geeigneter Biomethan-Regionen, wirtschaftlich effiziente Netzanschlussregeln sowie verlässliche Rahmenbedingungen für Investitionen. Durch einen systemorientierten Ansatz kann Biomethan einen dauerhaften Beitrag zur Dekarbonisierung und Versorgungssicherheit leisten.",
+      "recipients": [
+        "BMUKN",
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        },
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument befasst sich mit der Fortentwicklung der Regelungen zur Biomethaneinspeisung, insbesondere mit Netzanbindungen, Systemeffizienz und der nationalen Biomethanstrategie, was den Themenfeldern Erneuerbare Energien und Klimaschutz zuzuordnen ist.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R000098",
+      "org_name": "VKU - Verband kommunaler Unternehmen e.V. ",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000098/91080",
+      "regulatory_project_title": "Verlängerung der Anwendung des Kraft-Wärme-Kopplungsgesetz",
+      "sending_date": "2026-11-24",
+      "upload_date": "2026-12-31",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/84/76/904051/Stellungnahme-Gutachten-SG2612310046.pdf",
+      "pdf_pages": 3,
+      "sg_number": "SG2612310046",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612310046",
+      "summary": "Der Verband kommunale Unternehmen e.V. <b>fordert</b> den zügigen <b>Abschluss der Ressortabstimmung</b> sowie die Einleitung der Länder- und Verbändeanhörung für die <b>Novelle des Kraft-Wärme-Kopplungsgesetzes</b>. Die anhaltenden Verzögerungen würden bereits bestehende Investitionen bremsen, da neue KWK-Anlagen für eine Förderung grundsätzlich bis Ende 2026 genehmigt sein müssen und seit Anfang 2026 keine entsprechenden Ausschreibungen stattfinden. Um eine kritische Lücke zwischen kommunaler Wärmeplanung und Umsetzung zu verhindern, wird ein nahtloser Anschluss des Förderrahmens zum 1. Januar 2027 <b>gefordert</b>. Als Eckpfeiler der Verlängerung werden Inbetriebnahmen bis mindestens 2035 genannt, da KWK-Anlagen erneuerbare Energien in winterlichen Knappheitssituationen ergänzen. Der Verband spricht sich gegen zusätzliche, über das Gebäudeenergiegesetz oder den europäischen Emissionshandel hinausgehende Dekarbonisierungsvorgaben im KWKG aus. Die Finanzierung der Förderung erfolgt nach Verbandsangaben vollständig über die <b>KWKG-Umlage</b> und beansprucht keine Haushaltsmittel.",
+      "register_description": "Verlängerung der Anwendung des KWK-Gesetzes über 2026 hinaus. Neben der BEW stellt das KWKG die zweite Fördersäule für die Fernwärme dar. Als umlagebasierter Finanzierungsmechanismus, ermöglicht das KWKG die Transformation der Fernwärme, ohne Haushaltsmittel zu beanspruchen. Allerdings sind die einzelnen Förderinstrumente für KWK-Anlagen, Wärmenetze und -speicher aufgrund eines beihilferechtlichen Vorbehalts der EUKommission bis zum 31.12.2026 begrenzt. Im ersten Schritt muss daher kurzfristig eine Verlängerung des Gesetzes bis zum 31.12.2029 auf den Weg gebracht werden; im zweiten Schritt ist das Gesetz inhaltlich weiterzuentwickeln.",
+      "recipients": [
+        "BKAmt",
+        "BMUKN",
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_FOSSILE",
+          "label": "Fossile Energie"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument betrifft die Kraftwerksstrategie, steuerbare Erzeugungskapazitäten, die Versorgungssicherheit im Strombereich und die Reform des KWKG, welche in den Zuständigkeitsbereich der Unterabteilung IIIA des BMWK fallen.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R003033",
+      "org_name": "TransnetBW GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R003033/91066",
+      "regulatory_project_title": "Investitionsfreundlicher Regulierungsrahmen für die Investitionen in das Strom-Übertragungsnetz",
+      "sending_date": "2026-12-18",
+      "upload_date": "2026-12-31",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/23/a0/903785/Stellungnahme-Gutachten-SG2612310027.pdf",
+      "pdf_pages": 3,
+      "sg_number": "SG2612310027",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612310027",
+      "summary": "Mehrere europäische Verbände und Organisationen der Strom- und Gasnetzbetreiber <b>begrüßen</b> den Vorschlag der Europäischen Kommission für ein Public Procurement Act, <b>fordern</b> jedoch branchenspezifische Sonderregelungen für Energieversorger. Sie betonen, dass der rasche Ausbau der Netze flexiblere und längerfristige Beschaffungsverfahren erfordert als im allgemeinen Vergaberecht vorgesehen. Insbesondere wird gefordert, <b>Rahmenverträge</b> von mindestens acht Jahren zu ermöglichen, Beschränkungen für Vertragsverlängerungen aufzuheben und bewährte Instrumente wie die direkten Vergabeoptionen beizubehalten. Zudem sprechen sich die Organisationen dafür aus, <b>kritische Infrastrukturen</b> vor übermäßigen Veröffentlichungspflichten zu schützen und die Kohärenz mit bestehenden EU-Rahmenwerken zu sichern.",
+      "register_description": "Sicherstellung einer ausreichenden Eigenkapitalverzinsung sowie weiterer Rahmenbedingungen im Rahmen der Anreizregulierung zur Durchführung der im Rahmen der Energiewende erforderlichen Investitionen in den Um- und Ausbau des Strom-Übertragungsnetzes.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument betrifft die EU-Energiepolitik und Regulierung von Netzbetreibern, insbesondere die Beschaffungsrahmenbedingungen für den Netzausbau, und fällt damit in den Zuständigkeitsbereich der Unterabteilung IIIA.",
+      "summary_quelle": "pdf_text",
+      "abweichung": true,
+      "abweichung_hinweis": "Das Dokument behandelt den Vorschlag der EU-Kommission für ein Public Procurement Act und dessen Auswirkungen auf Beschaffungsprozesse von Netzbetreibern, während das zugeordnete Vorhaben den investitionsfreundlichen Regulierungsrahmen für das Strom-Übertragungsnetz betrifft.",
+      "abweichung_thema": "EU-Vergaberecht für Netze",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R003033",
+      "org_name": "TransnetBW GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R003033/91066",
+      "regulatory_project_title": "Network Codes",
+      "sending_date": "2026-12-07",
+      "upload_date": "2026-12-31",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/27/48/903817/Stellungnahme-Gutachten-SG2612310025.pdf",
+      "pdf_pages": 21,
+      "sg_number": "SG2612310025",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612310025",
+      "summary": "Das Übertragungsnetzunternehmen <b>TransnetBW</b> legt über ENTSO-E konkrete <b>Wortvorschläge und Begründungen</b> für Änderungen der Systembetriebsverordnung (SOGL) im Zusammenhang mit den CACM-Anpassungen vor. Dabei wird gefordert, die Anwendbarkeit auf Regional Coordination Centres (RCCs) klarzustellen und notwendige Begriffsbestimmungen wie den 'scheduled exchange calculator' aus CACM in die SOGL zu übertragen. Zudem wird kritisiert, dass bestimmte vom EU-Kommissionsvorschlag geplante Änderungen nicht zum aktuellen Überarbeitungsumfang passen oder bestehende Querverweise und Datenflüsse unklar machen. Mehrere Anpassungen betreffen die Konsistenz von Zeitrahmen für Common Grid Models (CGM), die Einbeziehung optionaler monatlicher Modelle sowie die Beibehaltung spezifischer Datenbereitstellungspflichten für Verteilernetzbetreiber und Dritte. Schließlich wird angeregt, Unklarheiten bei Kostenaufteilungen und strukturellen Engpässen durch klare europäische Vorgaben zu lösen.",
+      "register_description": "Optimierung der einheitlichen EU-Mindestanforderungen für den Netzzugang und Netzbetrieb. Diese europäischen Netzkodizes und Leitlinien bilden die technischen Voraussetzungen für einen effizienten und offenen EU-Binnenmarkt im Stromsektor\r\nKonkrete Regelungsvorhaben: Network Codes - europäische Netzkodizes und Leitlinien\r\nBetroffenes geltendes Recht:\r\nConnection: Demand Connection Code, High Voltage Direct Current Connections, Requirements for Generators",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument behandelt konkrete Änderungsvorschläge zu europäischen Netzkodizes und Leitlinien (insbesondere CACM und SOGL) im Bereich der Netzintegration, Datenaustausch und Netzsicherheit.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R003033",
+      "org_name": "TransnetBW GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R003033/91066",
+      "regulatory_project_title": "Network Codes",
+      "sending_date": "2026-12-07",
+      "upload_date": "2026-12-31",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/2d/8b/903815/Stellungnahme-Gutachten-SG2612310024.pdf",
+      "pdf_pages": 202,
+      "sg_number": "SG2612310024",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612310024",
+      "summary": "Die TransnetBW GmbH <b>schlägt konkrete Textänderungen</b> zu den CACM-Änderungen (Capacity Allocation and Congestion Management) vor. Es wird gefordert, dass die Ausweisung expliziter Kapazitäten für Drittlandgrenzen nur dort erfolgt, wo kein völkerrechtliches Abkommen vorliegt. Bezüglich der Definition von Allokationsbeschränkungen wird angeregt, den Verweis auf die Erhöhung des ökonomischen Surplus zu streichen, um Fehlinterpretationen zu vermeiden. Hinsichtlich der Einbindung von Drittstaaten wird kritisiert, dass ACER keine Kompetenz zur Beurteilung der nationalen Rechtsumsetzung in Drittländern besitzt. Zudem wird angemerkt, dass eine automatische Standardfrist von zwölf Monaten für die Umsetzung von Methoden realistische Zeitpläne gefährden kann.",
+      "register_description": "Optimierung der einheitlichen EU-Mindestanforderungen für den Netzzugang und Netzbetrieb. Diese europäischen Netzkodizes und Leitlinien bilden die technischen Voraussetzungen für einen effizienten und offenen EU-Binnenmarkt im Stromsektor\r\nKonkrete Regelungsvorhaben: Network Codes - europäische Netzkodizes und Leitlinien\r\nBetroffenes geltendes Recht:\r\nConnection: Demand Connection Code, High Voltage Direct Current Connections, Requirements for Generators",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument betrifft europäische Netzkodizes und Leitlinien (Network Codes) im Rahmen der EU-Elektrizitätsbinnenmarktregulierung und der Kapazitätszuweisung (CACM).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R003033",
+      "org_name": "TransnetBW GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R003033/91066",
+      "regulatory_project_title": "Network Codes",
+      "sending_date": "2026-11-25",
+      "upload_date": "2026-12-31",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/fe/e6/903813/Stellungnahme-Gutachten-SG2612310023.pdf",
+      "pdf_pages": 8,
+      "sg_number": "SG2612310023",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612310023",
+      "summary": "Das Unternehmen TransnetBW <b>lehnt</b> in seiner Stellungnahme zu europäischen Netzkodizes die Ausweitung des Network Code on Demand Response auf <b>nicht-marktbasierte Beschaffung</b> ab. Die Ausweitung gefährdet bestehende Redispatch-Prozesse und führt zu ineffizienten Mehrkosten. Zudem wird eine Reduzierung der Mindestangebotstranche für Standard-Regelenergieprodukte auf 0,1 MW <b>kritisiert</b>, da dies die Komplexität und die Systemrisiken für Übertragungsnetzbetreiber unzulässig erhöht. Hinsichtlich begrenzter Energiespeicher wird gefordert, die Änderungen bei der FCR-Vorhaltung und Aktivierungsdauer zu <b>revidieren</b>. Schließlich wird die Beibehaltung etablierter Standards beim Echtzeit-Datenaustausch zur Vermeidung von Cyber-Sicherheitsrisiken <b>unterstützt</b>.",
+      "register_description": "Optimierung der einheitlichen EU-Mindestanforderungen für den Netzzugang und Netzbetrieb. Diese europäischen Netzkodizes und Leitlinien bilden die technischen Voraussetzungen für einen effizienten und offenen EU-Binnenmarkt im Stromsektor\r\nKonkrete Regelungsvorhaben: Network Codes - europäische Netzkodizes und Leitlinien\r\nBetroffenes geltendes Recht:\r\nConnection: Demand Connection Code, High Voltage Direct Current Connections, Requirements for Generators",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument behandelt europäische Netzkodizes und Leitlinien (Network Codes, SOGL, EBGL) zu Netzzugang, Demand Response, Regelenergie und Systembetrieb, welche unmittelbar unter die EU-Energiegesetzgebung und Strommarktregulierung der Unterabteilung IIIA fallen.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R003033",
+      "org_name": "TransnetBW GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R003033/91066",
+      "regulatory_project_title": "Beschleunigung von Planung und Genehmigung",
+      "sending_date": "2026-10-21",
+      "upload_date": "2026-12-31",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/bc/b1/903807/Stellungnahme-Gutachten-SG2612310022.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612310022",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612310022",
+      "summary": "Die Übertragungsnetzbetreiber 50Hertz, Amprion, TenneT und TransnetBW <b>schlagen vor</b>, eine im Zuge der Verschiebung der BBPIG-Novelle entstandene Fristenlücke für die Gleichstrom-Vorhaben DC42 und DC42plus zu korrigieren. Durch die aktuelle Gesetzesfassung fehle für diese Vorhaben die erforderliche Infrastrukturgebietsausweisung, da die Fristen für den Planfeststellungsantrag nach § 12j Abs. 10 Satz 6 EnWG bereits verstrichen seien. Die Bundesnetzagentur habe darauf aufmerksam gemacht, dass ohne gesetzliche Anpassung statt der gewünschten Beschleunigung eine aufwändigere Bundesfachplanung durchlaufen werden müsse. Um dies zu verhindern, soll der letzte Halbsatz in § 12j Abs. 10 Satz 6 EnWG ersatzlos gestrichen werden. Alternativ wird hilfsweise eine redaktionelle Neufassung vorgeschlagen, wonach die Fristen nach Satz 1 und Absatz 9 Satz 1 und 3 am 23. Dezember 2025 beginnen sollen. Durch diese <b>Klarstellung</b> soll die Anwendung des gewünschten Genehmigungsregimes für die betroffenen Vorhaben sichergestellt werden. Die Übertragungsnetzbetreiber und die Bundesnetzagentur bitten daher um eine <b>kurzfristige Übernahme</b> der Änderung im laufenden parlamentarischen Verfahren.",
+      "register_description": "Für die Umsetzung der Energiewende ist die Beschleunigung von Planung und Genehmigung von zentraler Bedeutung. Dies kann sowohl zu Kosteneinsparungen, als auch zur schnelleren Umsetzungszeiten führen. ",
+      "recipients": [
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument betrifft die Netzinfrastruktur, Genehmigungsverfahren für Stromnetze (Gleichstrom-Vorhaben SuedWestLink) und die Beschleunigung von Planungsverfahren nach dem Energiewirtschaftsgesetz (EnWG).",
+      "summary_quelle": "pdf_scan",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R003033",
+      "org_name": "TransnetBW GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R003033/91066",
+      "regulatory_project_title": "Beschleunigung von Planung und Genehmigung",
+      "sending_date": "2026-10-27",
+      "upload_date": "2026-12-31",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/cb/65/903805/Stellungnahme-Gutachten-SG2612310021.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612310021",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612310021",
+      "summary": "Die vier deutschen Übertragungsnetzbetreiber <b>begrüßen</b> das Ziel des FlexBG-Entwurfs, Planungs- und Genehmigungsverfahren zu beschleunigen und Flexibilitäten im Stromsystem zu stärken. Die Unternehmen verweisen darauf, dass eine stetige Erweiterung von Schutzgütern im überragenden öffentlichen Interesse den Abwägungsvorrang verwässern und den Stromnetzausbau belasten kann. Aus Sicht der Netzbetreiber ist daher eine klare Kollisionsregelung zur Auflösung von Konkurrenzsituationen erforderlich. Die Erleichterungen beim vorzeitigen Baubeginn nach § 44c EnWG werden ausdrücklich <b>befürwortet</b>. Erste Gespräche mit Planfeststellungsbehörden zeigen jedoch, dass die Streichung der Reversibilität als Voraussetzung nicht ausreicht, um eine Prüfung durch die Behörden zu verhindern. Die ÜNB <b>schlagen vor</b>, ausdrücklich im Gesetz zu normieren, dass die Reversibilität beantragter Maßnahmen keine Voraussetzung für deren Zulassung und Umsetzung ist.",
+      "register_description": "Für die Umsetzung der Energiewende ist die Beschleunigung von Planung und Genehmigung von zentraler Bedeutung. Dies kann sowohl zu Kosteneinsparungen, als auch zur schnelleren Umsetzungszeiten führen. ",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument betrifft das Strommarktdesign, die Versorgungssicherheit sowie den Netzausbau und greift den Referentenentwurf des FlexBG direkt auf.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R003033",
+      "org_name": "TransnetBW GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R003033/91066",
+      "regulatory_project_title": "Ausreichende Haushaltsfinanzierung des EEG-Kontos, Optimierung der Wälzungs- und Abrechnungsprozesse",
+      "sending_date": "2026-12-10",
+      "upload_date": "2026-12-31",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/37/90/903795/Stellungnahme-Gutachten-SG2612310020.pdf",
+      "pdf_pages": 4,
+      "sg_number": "SG2612310020",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612310020",
+      "summary": "Die <b>Übertragungsnetzbetreiber</b> <b>begrüßen weite Teile der Anpassungsvorschläge</b> zur KWKG-Novelle vom 03.12.2026, weisen jedoch auf finanzielle und administrative Hürden hin. Zum Schutz der Liquidität auf dem KWKG-Konto wird gefordert, bei großen Förderbescheiden für Wärme- und Kältenetze eine gestreckte Auszahlung vorzusehen und eine <b>Liquiditätsreserve für den KWKG-Finanzierungsbedarf</b> nach dem Vorbild des EEG einzuführen. Bezüglich der Förderung wird eine Klarstellung zum KWK-Leistungsanteil sowie zur Anrechnung von Strommengen bei unentgeltlicher Abnahme angemahnt. Die Regelungen zur Berücksichtigung von Null- oder Negativpreisen sollten nach Ansicht der Netzbetreiber auch rückwirkend Geltung erlangen. Des Weiteren wird eine erweiterte Informationspflicht der Bundesnetzagentur bezüglich der Gebotszuschläge gefordert, um Jahresmeldungen und Prognosen plausibilisieren zu können. Die <b>Verlängerung und Weiterentwicklung</b> von <b>„Nutzen statt Abregeln“</b> nach § 13 Abs. 6a EnWG bis Ende 2033 wird ausdrücklich unterstützt.",
+      "register_description": "Sicherstellung einer ausreichenden, jährlich wiederkehrenden Finanzierung der von den ÜNB zu verantwortenden Auszahlungen über das EEG-Konto an Betreiber von Anlagen zur Stromerzeugung aus erneuerbaren Energien mit EEG-Vergütungsanspruch durch den Bundeshaushalt sowie Anpassung der damit verbundenen Abwicklungs- und Meldeprozesse; Optimierung der Wälzungs- und Abwicklungsprozesse für EEG, KWK-G und Offshore-Netzumlage sowie der Marktprozesse im Strommarkt",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument betrifft wesentliche Teile der Energieregulierungen, darunter das Kraft-Wärme-Kopplungsgesetz (KWKG) sowie das Energiewirtschaftsgesetz (EnWG) und das Energiefinanzierungsgesetz (EnFG), welche in den Zuständigkeitsbereich der Unterabteilung IIIA fallen.",
+      "summary_quelle": "pdf_text",
+      "abweichung": true,
+      "abweichung_hinweis": "Das Dokument behandelt: Entwurf eines Gesetzes zur Änderung des Kraft-Wärme-Kopplungsgesetzes und zur Änderung weiterer energierechtlicher Vorschriften (KWKG-Novelle)",
+      "abweichung_thema": "KWKG-Novelle und Energierecht",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R003033",
+      "org_name": "TransnetBW GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R003033/91066",
+      "regulatory_project_title": "Sicherstellung von Maßnahmen zur Gewährleistung von Versorgungssicherheit und Systemstabilität",
+      "sending_date": "2026-12-04",
+      "upload_date": "2026-12-31",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/ff/75/903775/Stellungnahme-Gutachten-SG2612310019.pdf",
+      "pdf_pages": 16,
+      "sg_number": "SG2612310019",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612310019",
+      "summary": "Die <b>TransnetBW GmbH fordert</b> im Rahmen von operativen Erfahrungswerten aus Sicht der Übertragungsnetzbetreiber umfassende <b>Anpassungen für das StromVKG-Nachfolgegesetz</b> ab 2032. Das Unternehmen plädiert für eine <b>Komplexitätsreduktion bei der Präqualifizierung</b>, insbesondere durch einheitliche Nachweise für Kleinanlagenpools und den Ersatz des Attributs der installierten Leistung durch die nominale Leistung. Zudem werden konsistentere Prozesse bei Indikativgeboten, eine <b>Vereinfachung des Sicherheitenprozesses</b> einschließlich der Wälzbarkeit von Kontoführungsgebühren auf die Umlage sowie die Schließung von Deckungslücken bei Bürgschaften gefordert. Hinsichtlich des Monitorings wird auf die notwendige <b>Einheitenkonsistenz bei Verrechnungspreisen</b> und die verbindliche Datenübermittlung durch Messstellenbetreiber hingewiesen. Abschließend wird eine Klärung bezüglich der grenzüberschreitenden Teilnahme von Luxemburg angemahnt.",
+      "register_description": "Sicherstellung ausreichender Kraftwerkskapazitäten zur Gewährleistung von Systemstabilität im Rahmen der aktuell laufenden Diskussionen zur Kraftwerksstrategie und der Einführung eines Kapazitätsmechanismus in Deutschland. Neben der ausreichenden gesicherten Erzeugungskapazität zur Sicherstellung von Systemstabilität und Versorgungssicherheit geht es auch um die Verortung der Kraftwerkskapazität, z.B. zur Sicherstellung ausreichender Redispatch-Kapazitäten.). Maßnahmen zur Erfüllung von nichtfrequenzgebunden Systemdienstleistungen zur Sicherstellung der Systemstabilität. ",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument befasst sich direkt mit der Ausgestaltung, Präqualifizierung, Sicherheiten und dem Monitoring des Stromverfügbarkeits- und Kapazitätsmarktgesetzes (StromVKG) und betrifft somit unmittelbar das Strommarktdesign und die Versorgungssicherheit.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R003033",
+      "org_name": "TransnetBW GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R003033/91066",
+      "regulatory_project_title": "Beschleunigung von Planung und Genehmigung",
+      "sending_date": "2026-12-01",
+      "upload_date": "2026-12-31",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/59/7b/903803/Stellungnahme-Gutachten-SG2612310017.pdf",
+      "pdf_pages": 8,
+      "sg_number": "SG2612310017",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612310017",
+      "summary": "Die <b>Übertragungsnetzbetreiber</b> <b>unterstützen</b> die allgemeine Modernisierung des Verwaltungsverfahrensrechts sowie den Einsatz von Automatisierung und Künstlicher Intelligenz, kritisieren jedoch die weitreichenden fachrechtlichen Ausnahmen für Netzausbauvorhaben. Regelungsvorschläge zur Genehmigungs- und Vollständigkeitsfiktion sowie zum Sicherungsbescheid laufen nach Ansicht des Unternehmens wegen zahlreicher Ausnahmen im Immissionsschutz-, Naturschutz- und Wasserrecht weitgehend ins Leere. Die <b>ÜNB fordern</b> daher eine <b>Beschränkung der Ausnahmen</b> auf zwingend erforderliche Fälle und eine uneingeschränkte Anwendung der Vollständigkeitsfiktion für Planfeststellungs-, Plangenehmigungs- und BImSchG-Verfahren. Zudem wird kritisiert, dass die geplante Ergänzung beim Geheimnisschutz für sicherheitsrelevante Infrastrukturinformationen zu kurz greift. Das Unternehmen bittet den Gesetzgeber, bestehende Rechtsunsicherheiten im Bereich des Geheimnisschutzes und bei energiewirtschaftsrechtlichen Anzeigeverfahren zeitnah zu beheben.",
+      "register_description": "Für die Umsetzung der Energiewende ist die Beschleunigung von Planung und Genehmigung von zentraler Bedeutung. Dies kann sowohl zu Kosteneinsparungen, als auch zur schnelleren Umsetzungszeiten führen. ",
+      "recipients": [
+        "BMI",
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument betrifft die Genehmigung und Beschleunigung von Netzausbauvorhaben im Kontext des Verwaltungsverfahrensrechts und berührt damit unmittelbar die Versorgungssicherheit Strom und Netzinfrastruktur.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R003033",
+      "org_name": "TransnetBW GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R003033/91066",
+      "regulatory_project_title": "Investitionsfreundlicher Regulierungsrahmen für die Investitionen in das Strom-Übertragungsnetz",
+      "sending_date": "2026-10-20",
+      "upload_date": "2026-12-31",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/c1/74/903781/Stellungnahme-Gutachten-SG2612310016.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612310016",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612310016",
+      "summary": "Die <b>ENTSO-E begrüßt</b> in ihrer Stellungnahme zur Ratsrevision (REV2) der Verordnung über Netzgebühren wichtige Aspekte zur Unterstützung der Dekarbonisierung und der Netzinvestitionen, sieht jedoch bei zentralen Punkten Nachbesserungsbedarf. Der Verband <b>befürwortet</b> die Anerkennung von netzgebührenbasierten Anreizen für eine kosteneffiziente Netzführung sowie die gleichberechtigte Berücksichtigung von Infrastruktur- und Nicht-Draht-Lösungen. Dennoch <b>fordert</b> ENTSO-E explizite Bestimmungen für einen adäquaten und risikoreduzierten <b>Vergütungsrahmen</b> mit international wettbewerbsfähigen Renditen für Systembetreiber. Zudem <b>warnt</b> das Unternehmen vor operationellen Herausforderungen und unzureichenden Umsetzungsfristen bei den neuen Vorgaben zum netzbezogenen Datenaustausch nach Artikel 18a. Bezüglich Artikel 18(7) wird <b>gefordert</b>, den geplanten Top-down-Kosten-Effizienz-Vergleich durch ACER durch performancebasierte Anreizsysteme der nationalen Regulierungsbehörden zu ersetzen. Schließlich <b>kritisiert</b> ENTSO-E zu starre Vorgaben bei der Tarifflexibilität und <b>plädiert</b> für mehr Verhältnismäßigkeit sowie eine engere zeitliche und inhaltliche Begrenzung der Kommissionsexpansion bei bindenden Leitlinien.",
+      "register_description": "Sicherstellung einer ausreichenden Eigenkapitalverzinsung sowie weiterer Rahmenbedingungen im Rahmen der Anreizregulierung zur Durchführung der im Rahmen der Energiewende erforderlichen Investitionen in den Um- und Ausbau des Strom-Übertragungsnetzes.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument betrifft die EU-Elektrizitätsbinnenmarkt-Verordnung sowie netzregulatorische Rahmenbedingungen für Übertragungsnetzbetreiber, was unmittelbar in die Zuständigkeit der Unterabteilung IIIA (Strommarktdesign, Netze) fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R003033",
+      "org_name": "TransnetBW GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R003033/91066",
+      "regulatory_project_title": "Investitionsfreundlicher Regulierungsrahmen für die Investitionen in das Strom-Übertragungsnetz",
+      "sending_date": "2026-10-19",
+      "upload_date": "2026-12-31",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/5a/3d/903779/Stellungnahme-Gutachten-SG2612310015.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612310015",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612310015",
+      "summary": "Die TransnetBW GmbH <b>begrüßt</b> in Namen der vier Übertragungsnetzbetreiber die <b>Streichung delegierter Rechtsakte</b> zu Tarifmethoden im Rahmen von Rev3/Network Charges. Kritisch bewertet das Unternehmen hingegen das geplante <b>ACER-Template zu Transparenzanforderungen</b> wegen zusätzlicher Bürokratie und unzureichender Berücksichtigung nationaler Besonderheiten. Zudem wird der EU-weite Effizienzvergleich der ÜNB trotz methodischer Verbesserungen bei der Einbindung des Board of Regulators weiterhin kritisch gesehen. Bezüglich der Smart-Grid-Indikatoren und des Datenaustauschs wird gefordert, unverhältnismäßige Zusatzpflichten zu vermeiden und sensible betriebliche Daten zu schützen. Schließlich wird angeregt, eine <b>angemessene Eigenkapitalverzinsung</b> für die Finanzierung von Netzinvestitionen im weiteren Verfahren zu berücksichtigen.",
+      "register_description": "Sicherstellung einer ausreichenden Eigenkapitalverzinsung sowie weiterer Rahmenbedingungen im Rahmen der Anreizregulierung zur Durchführung der im Rahmen der Energiewende erforderlichen Investitionen in den Um- und Ausbau des Strom-Übertragungsnetzes.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument behandelt europäische Vorgaben zum Stromnetz, Netzentgelten und Regulierungsrahmen für Übertragungsnetzbetreiber (ÜNB), was in den Bereich der EU-Energiepolitik und Netzregulierung der Unterabteilung fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R003033",
+      "org_name": "TransnetBW GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R003033/91066",
+      "regulatory_project_title": "Sicherstellung von Maßnahmen zur Gewährleistung von Versorgungssicherheit und Systemstabilität",
+      "sending_date": "2026-11-25",
+      "upload_date": "2026-12-31",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/04/88/903773/Stellungnahme-Gutachten-SG2612310014.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612310014",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612310014",
+      "summary": "Die vier Übertragungsnetzbetreiber <b>lehnen</b> die geplante <b>Ausweitung der Steuerung am Netzverknüpfungspunkt</b> ab und warnen vor einer Gefährdung der Stabilität des Stromsystems. Eine solche Maßnahme würde zu einem Wegfall dringend benötigter Redispatch-Potenziale führen und die Umsetzung von Redispatch 2.0 um Jahre verzögern. Anlagenbetreiber könnten bereits im heutigen Redispatch-Prozess ihre Selbstversorgung melden und schützen lassen, weshalb keine Änderung der Steuerlogik notwendig sei. Durch die Umstellung könnten heute steuerbare Potenziale für Netzbetreiber unerreichbar werden, was im Ernstfall zu Abschaltungen ganzer Netzbereiche führen könnte. Zudem würden bewährte Steuerungsmöglichkeiten schlagartig verloren gehen und die Prognostizierbarkeit der Steuerungswirkung sich verschlechtern. Das Dokument warnt außerdem vor Fehlern in der Systembilanz, neuen unklaren Verantwortlichkeiten sowie deutlich schwierigeren Abrechnungen und Entschädigungsverfahren.",
+      "register_description": "Sicherstellung ausreichender Kraftwerkskapazitäten zur Gewährleistung von Systemstabilität im Rahmen der aktuell laufenden Diskussionen zur Kraftwerksstrategie und der Einführung eines Kapazitätsmechanismus in Deutschland. Neben der ausreichenden gesicherten Erzeugungskapazität zur Sicherstellung von Systemstabilität und Versorgungssicherheit geht es auch um die Verortung der Kraftwerkskapazität, z.B. zur Sicherstellung ausreichender Redispatch-Kapazitäten.). Maßnahmen zur Erfüllung von nichtfrequenzgebunden Systemdienstleistungen zur Sicherstellung der Systemstabilität. ",
+      "recipients": [
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument behandelt Regelungen zum Redispatch und zur Systemsicherheit nach § 13a EnWG, was direkt in den Zuständigkeitsbereich der Unterabteilung IIIA (Strommarktdesign & -regulierung) fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R003033",
+      "org_name": "TransnetBW GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R003033/91066",
+      "regulatory_project_title": "Investitionsfreundlicher Regulierungsrahmen für die Investitionen in das Strom-Übertragungsnetz",
+      "sending_date": "2026-10-19",
+      "upload_date": "2026-12-31",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/31/e2/903777/Stellungnahme-Gutachten-SG2612310013.pdf",
+      "pdf_pages": 4,
+      "sg_number": "SG2612310013",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612310013",
+      "summary": "Die vier deutschen Übertragungsnetzbetreiber <b>lehnen</b> ein europäisches TSO-<b>Kosten-Effizienzbenchmarking</b> ab, da dieses die tatsächlichen Kostentreiber der Energiewende nicht abbildet. Steigende Netzkosten resultieren primär aus dem ungedeckten Infrastrukturbedarf, Materialkosten, Lieferkettenengpässen sowie langen Genehmigungsverfahren. Die Unternehmen betonen, dass bestehende Regulierungen wie Artikel 18 der Verordnung (EU) 2019/943 bereits ausreichende Effizienzanforderungen und das NOVA-Prinzip vorsehen. Vergangene Benchmarking-Ansätze erwiesen sich in der Praxis aufgrund mangelnder Vergleichbarkeit und technischer Unterschiede als ungeeignet und realitätsfern. Unzuverlässige Effizienzvergleiche gefährden nach Ansicht der Netzbetreiber den Zugang zu internationalen Kapitalmärkten und erhöhen das Gesamtrisikoprofil. Statt verpflichtender europäischer Benchmarks wird ein kontinuierlicher Verbesserungsprozess auf Basis bewährter Verfahren empfohlen. Zudem fordern die Übertragungsnetzbetreiber Rahmenbedingungen, die eine adäquate Eigenkapitalverzinsung zur Sicherung der Netzinvestitionen garantieren.",
+      "register_description": "Sicherstellung einer ausreichenden Eigenkapitalverzinsung sowie weiterer Rahmenbedingungen im Rahmen der Anreizregulierung zur Durchführung der im Rahmen der Energiewende erforderlichen Investitionen in den Um- und Ausbau des Strom-Übertragungsnetzes.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument betrifft die Regulierung von Uebertragungsnetzbetreibern, Netzwerkkosten, Investitionsbedingungen und regulatorische Rahmenbedingungen für Netzinvestitionen.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R003033",
+      "org_name": "TransnetBW GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R003033/91066",
+      "regulatory_project_title": "Effektiven Schutz kritischer Infrastrukturen gewährleisen",
+      "sending_date": "2026-10-01",
+      "upload_date": "2026-12-31",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/cd/64/903797/Stellungnahme-Gutachten-SG2612310011.pdf",
+      "pdf_pages": 4,
+      "sg_number": "SG2612310011",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612310011",
+      "summary": "Die vier Übertragungsnetzbetreiber <b>begrüßen</b> die geplante Anpassung von Effizienzanforderungen für Rechenzentren im Energieeffizienzgesetz, sehen darin jedoch einen <b>Zielkonflikt</b> mit den KRITIS-Anforderungen zur Hochverfügbarkeit und Redundanz. Die Einhaltung der gesetzlichen PUE-Werte führt zu massiven zusätzlichen Investitionskosten und bleibt technisch ungewiss, weshalb eine <b>Ausnahme für KRITIS-Rechenzentren</b> analog zum Militär gefordert wird. Alternativ schlagen die ÜNB eine Anhebung der Schwellenwerte, eine Anpassung der PUE-Werte an die Verfügbarkeit oder eine modifizierte Definition vor. Zudem erfordern die im Gesetzentwurf vorgesehenen Informationspflichten eine Ausnahme bei den <b>Veröffentlichungspflichten</b>, um Sicherheitsinteressen und den Schutz von Betriebsgeheimnissen zu wahren. Die ÜNB betonen die Notwendigkeit von <b>Planungssicherheit</b> und befürworten eine zeitnahe Verabschiedung des Gesetzes ohne weitere Verzögerungen.",
+      "register_description": "Die sich verändernde Sicherheitslage macht eine effektive Cybersicherheit insbesondere der kritischen Infrastruktur unabdingbar. Hierbei braucht es ein Gleichgewicht zwischen neuen Anforderungen und einem bürokratiesparsamen Rahmen. ",
+      "recipients": [
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        },
+        {
+          "code": "FOI_ENERGY_OTHER",
+          "label": "Energie (sonstige)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument betrifft die Energieeffizienz- und Transparenzanforderungen für Rechenzentren von Übertragungsnetzbetreibern im Rahmen des EnEfG-Änderungsgesetzes und berührt direkt den sicheren Systembetrieb und die Versorgungssicherheit im Strombereich.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R003033",
+      "org_name": "TransnetBW GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R003033/91066",
+      "regulatory_project_title": "Integration neuer Verbraucher wie Elektrolyseure, Industrie und Kleinstflexibilitäten ins Stromnetz",
+      "sending_date": "2026-12-05",
+      "upload_date": "2026-12-31",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/db/34/903793/Stellungnahme-Gutachten-SG2612310010.pdf",
+      "pdf_pages": 3,
+      "sg_number": "SG2612310010",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612310010",
+      "summary": "Die <b>TransnetBW GmbH</b> <b>schlägt Anpassungen</b> im Gesetzentwurf zur Änderung des Energiewirtschaftsrechts vor, um den zeitlichen Ablauf mit dem tatsächlichen Gesetzgebungsverfahren zu synchronisieren. Dabei wird eine Klarstellung bei § 17a Absatz 3 gefordert, wonach auch bereits vor Inkrafttreten erteilte Netzanschlussreservierungen für Batteriespeicher und andere Anlagen rechtssicher vom Abschluss einer <b>flexiblen Netzanschlussvereinbarung</b> (FCA) abhängig gemacht werden können. Ziel dieser Maßnahme ist es, drohende Netzüberlastungen und hohe Kosten für das Redispatch frühzeitig zu vermeiden. Zudem soll die Frist für die Vorlage eines neuen Netzanschlussverfahrens durch die Übertragungsnetzbetreiber bei der Bundesnetzagentur auf drei Monate nach Inkrafttreten des Gesetzes verkürzt werden. Schließlich wird angeregt, die Konsultation der Anschlussnehmer organisatorisch bei der Regulierungsbehörde anzusiedeln und eine <b>Genehmigungsfiktion</b> nach drei Monaten einzuführen, um Verzögerungen im Prozess zu verhindern.",
+      "register_description": "Schaffung gesetzlicher Rahmenbedingungen für die effiziente Integration neuer Verbraucher wie Elektrolyseure, Industrie und Kleinstflexibilitäten (Wärmepumpen, Elektrofahrzeuge) in das Stromnetz sowie deren Steuerung in Absprache mit Verteil- und Übertragungsnetzbetreibern; Ziel ist die Nutzung des Potenzials der vorhandenen (Kleinst-)Flexibilitäten für den Strommarkt, um die Kosten des zukünftig weitgehend auf fluktuierenden erneuerbaren Energien basierenden Stromsystems möglichst gering zu halten und z.B. Kosten für Engpassmanagement wie Redispatch vermeiden bzw. reduzieren zu können.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument betrifft das Strommarktdesign und die Regulierung (Netzanschluss, flexible Netzanschlussvereinbarungen) im Rahmen des Energiewirtschaftsgesetzes.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R003033",
+      "org_name": "TransnetBW GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R003033/91066",
+      "regulatory_project_title": "Network Codes",
+      "sending_date": "2026-12-07",
+      "upload_date": "2026-12-31",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/df/ad/903811/Stellungnahme-Gutachten-SG2612310009.pdf",
+      "pdf_pages": 5,
+      "sg_number": "SG2612310009",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612310009",
+      "summary": "Das Unternehmen <b>Swissgrid warnt vor</b> einer Einschränkung der operativen Zusammenarbeit mit Übertragungsnetzbetreibern aus Drittstaaten durch Artikel 4.3 des Entwurfs zu CACM 2.0. Der Entwurf <b>schließt Drittstaaten-TSO</b> von der frühzeitigen Entwicklung von Implementierungsmaßnahmen aus und reduziert ihre Beteiligung auf eine späte Konsultation. Nach Ansicht von Swissgrid gefährdet dies die Versorgungssicherheit und widerspricht bisheriger Praxis sowie Kommissionsempfehlungen. Am Beispiel der Kapazitätsberechnung in Zentraleuropa wird verdeutlicht, dass die frühzeitige Einbeziehung des Schweizer Netzes für den EU-Binnenmarkt unerlässlich ist. Das Unternehmen fordert daher die <b>Überarbeitung des Artikels</b>, um eine aktive technische Mitwirkung von Drittstaaten-TSOs bei relevanten grenzüberschreitenden Methoden zu gewährleisten.",
+      "register_description": "Optimierung der einheitlichen EU-Mindestanforderungen für den Netzzugang und Netzbetrieb. Diese europäischen Netzkodizes und Leitlinien bilden die technischen Voraussetzungen für einen effizienten und offenen EU-Binnenmarkt im Stromsektor\r\nKonkrete Regelungsvorhaben: Network Codes - europäische Netzkodizes und Leitlinien\r\nBetroffenes geltendes Recht:\r\nConnection: Demand Connection Code, High Voltage Direct Current Connections, Requirements for Generators",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument betrifft europäische Netzkodizes und Leitlinien (Network Codes) im Stromsektor, konkret die operationelle Zusammenarbeit mit Übertragungsnetzbetreibern aus Drittstaaten im Rahmen von CACM 2.0.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R003033",
+      "org_name": "TransnetBW GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R003033/91066",
+      "regulatory_project_title": "Network Codes",
+      "sending_date": "2026-11-05",
+      "upload_date": "2026-12-31",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/19/df/903809/Stellungnahme-Gutachten-SG2612310008.pdf",
+      "pdf_pages": 3,
+      "sg_number": "SG2612310008",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612310008",
+      "summary": "Die <b>TransnetBW GmbH</b> <b>unterstützt</b> das Anliegen der Swissgrid, künftig bereits bei der Ausarbeitung von CACM TCMs frühzeitig mit am Tisch zu sitzen und nicht erst im Rahmen von Konsultationen beteiligt zu werden. Ein entsprechender Konsens bestand bereits in der ENTSO-E-Positionierung. Handelsflüsse innerhalb der EU wirken sich physikalisch auf das Schweizer Netz aus, weshalb potenzielle Probleme frühzeitig erkannt werden müssen. Auch ohne Stimmrecht kann Swissgrid während der Methodenerarbeitung wichtige technische Hinweise geben, etwa zur Berücksichtigung von Netzrestriktionen. Zudem entwickeln und betreiben benachbarte ÜNB gemeinsame operative Prozesse und IT-Systeme. Eine Beteiligung erst über die öffentliche Konsultation greift für eine sichere und effiziente Zusammenarbeit unmittelbar gekoppelter ÜNB zu kurz. Zusätzlich wurden Wording Proposals zum CACM 2.0 November-Entwurf und zu SO GL Amendments an die EU-Kommission übermittelt.",
+      "register_description": "Optimierung der einheitlichen EU-Mindestanforderungen für den Netzzugang und Netzbetrieb. Diese europäischen Netzkodizes und Leitlinien bilden die technischen Voraussetzungen für einen effizienten und offenen EU-Binnenmarkt im Stromsektor\r\nKonkrete Regelungsvorhaben: Network Codes - europäische Netzkodizes und Leitlinien\r\nBetroffenes geltendes Recht:\r\nConnection: Demand Connection Code, High Voltage Direct Current Connections, Requirements for Generators",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument betrifft europäische Netzkodizes (Network Codes) wie CACM 2.0 sowie grenzüberschreitende Aspekte des Netzbetriebs und der Systemsicherheit im Stromsektor.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R003033",
+      "org_name": "TransnetBW GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R003033/91066",
+      "regulatory_project_title": "Integration neuer Verbraucher wie Elektrolyseure, Industrie und Kleinstflexibilitäten ins Stromnetz",
+      "sending_date": "2026-11-05",
+      "upload_date": "2026-12-31",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/e8/29/903791/Stellungnahme-Gutachten-SG2612310007.pdf",
+      "pdf_pages": 19,
+      "sg_number": "SG2612310007",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612310007",
+      "summary": "Die <b>TransnetBW GmbH</b> <b>schlägt vor</b>, das Instrument <b>Redispatch 3.0</b> als marktbasierte Ergänzung zu Redispatch 2.0 in <b>§ 13 Abs. 1 S. 1 Nr. 2 EnWG</b> zu verankern. In dem Projekt DataFleX wurde untersucht, wie Kleinstflexibilitäten wie Elektrofahrzeuge, Wärmepumpen und Heimspeicher zur Entlastung des Stromnetzes und Reduzierung der Engpassmanagement-Kosten beitragen können. Die Analysen zeigen ein jährliches Einsparpotenzial im dreistelligen Millionenbereich bei gleichzeitiger Begrenzung des strategischen Inc-Dec-Gamings durch ein LeistungspreisPlus-Marktdesign. Prozesse wurden erfolgreich mit über 3.400 Kundenanlagen und rund 30 MW Leistung erprobt. Eine Netzbetreiberkoordination stellt dabei die gemeinsame Nutzung dezentraler Flexibilitäten durch Übertragungs- und Verteilnetzbetreiber sicher. Um diese Potenziale über Forschungsprojekte hinaus zu heben, ist eine gesetzliche Verankerung des Rahmens notwendig.",
+      "register_description": "Schaffung gesetzlicher Rahmenbedingungen für die effiziente Integration neuer Verbraucher wie Elektrolyseure, Industrie und Kleinstflexibilitäten (Wärmepumpen, Elektrofahrzeuge) in das Stromnetz sowie deren Steuerung in Absprache mit Verteil- und Übertragungsnetzbetreibern; Ziel ist die Nutzung des Potenzials der vorhandenen (Kleinst-)Flexibilitäten für den Strommarkt, um die Kosten des zukünftig weitgehend auf fluktuierenden erneuerbaren Energien basierenden Stromsystems möglichst gering zu halten und z.B. Kosten für Engpassmanagement wie Redispatch vermeiden bzw. reduzieren zu können.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument behandelt die netzdienliche Integration dezentraler Kleinstflexibilitäten (Elektrofahrzeuge, Wärmepumpen, Heimspeicher) über ein neues Marktdesign (Redispatch 3.0) zur Reduzierung von Redispatch-Kosten im Stromnetz, was unmittelbar in den Bereich Strommarktregulierung und Versorgungssicherheit fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R003210",
+      "org_name": "EFET Deutschland - Verband Deutscher Energiehändler",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R003210/91064",
+      "regulatory_project_title": "Branchendialog Systembetrieb 2030 des BMWE",
+      "sending_date": "2026-11-11",
+      "upload_date": "2026-12-31",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/f7/47/903720/Stellungnahme-Gutachten-SG2612310006.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612310006",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612310006",
+      "summary": "Mehrere Wirtschafts- und Energieverbände sowie Börsen <b>unterstützen die Ziele des Branchendialogs</b> „Systembetrieb 2030“ zur Analyse von Herausforderungen im Stromsystem, <b>kritisieren jedoch eine einseitige Fokussierung auf Markteinschränkungen</b>. Die unterzeichnenden Organisationen bemängeln, dass bisher weder die Ursachen noch der Umfang der Probleme ausreichend transparent analysiert wurden. Sie <b>fordern eine Reduzierung der Problemgrößen durch netzseitige Optimierung</b>, bevor pauschale Markteinschränkungen und eine Reduzierung von Flexibilität erwogen werden. Zudem wird betont, dass marktliche Mechanismen aktiv als Teil der Lösung verstanden werden müssen. Die Verbände <b>begrüßen die Einbindung einer externen Studie</b> zur Untersuchung der tatsächlichen Problemlage und möglicher Lösungsoptionen. Abschließend wird an das Bundesministerium appelliert, den <b>Prozess ergebnisoffen und unter Einbeziehung aller Stakeholder</b> zu gestalten sowie vorschnelle Entscheidungen zu vermeiden.",
+      "register_description": "Das BMWE hat zum Thema kurzfristig auftretender Engpässe im Übertragungsnetz im Mai 2026 einen Branchendialog gestartet. Im Rahmen mehrerer Fachgespräche stellten die ÜNB die Herausforderungen sowie Lösungsoptionen aus ÜNB-Sicht vor. EFET Deutschland nahm an diesen Gesprächen teil. In seiner Stellungnahme fordert der Verband, eine vollständige Offenlegung der ÜNB-Analyse, eine ergebnisoffene Diskussion des Lösungsraums mit allen Stakeholdern sowie die Synchronisation mit anderen Prozessen, anstatt vorschnell eine oder mehrere Optionen zu implementieren. Die aktualisierte Stellungnahme vom November 2026 enthält einen konkreten Produktvorschlag. In einem gemeinsamen Brief mit anderen Verbänden appelliert EFET D an das BMWE den Prozess ergebnisoffen und partizipativ zu gestalten.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument betrifft das Strommarktデザイン und die Regulierung (insb. netzseitige Prozesse und Markteinschränkungen zur Vermeidung von Netzengpässen), was direkt in den Verantwortungsbereich der Unterabteilung IIIA fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R003033",
+      "org_name": "TransnetBW GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R003033/91066",
+      "regulatory_project_title": "Integration neuer Verbraucher wie Elektrolyseure, Industrie und Kleinstflexibilitäten ins Stromnetz",
+      "sending_date": "2026-11-04",
+      "upload_date": "2026-12-31",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/08/a7/903789/Stellungnahme-Gutachten-SG2612310005.pdf",
+      "pdf_pages": 14,
+      "sg_number": "SG2612310005",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612310005",
+      "summary": "Die <b>TransnetBW GmbH</b> <b>schlägt vor</b>, das Konzept des <b>Redispatch 3.0</b> als marktbasierte Ergänzung zu Redispatch 2.0 in § 13 Abs. 1 S. 1 Nr. 2 EnWG zu verankern. Zur Netzstabilisierung und Kostensenkung sollen dabei dezentrale <b>Kleinstflexibilitäten</b> von Haushalten wie Elektrofahrzeuge, Wärmepumpen und Heimspeicher unter 100 kW über Aggregatoren eingebunden werden. Die steigenden Kosten und Volumina des Redispatch-Managements erfordern nach Ansicht der Initiatoren dringend neue marktorientierte Potenziale. In praktischen Pilotprojekten wie DataFleX und OctoFlexBW wurde die steuerbare Einbindung dezentraler Anlagen bereits erfolgreich erprobt. Für eine sichere lokale Einbindung ohne Netzüberlastung im Ortsnetz wird ein netzbetreiberseitiges <b>Flex-Band</b> vorgeschlagen. Begleitend werden ein beschleunigter Smart-Meter-Rollout sowie die unbürokratische Refinanzierung der Abruf- und Koordinationskosten gefordert.",
+      "register_description": "Schaffung gesetzlicher Rahmenbedingungen für die effiziente Integration neuer Verbraucher wie Elektrolyseure, Industrie und Kleinstflexibilitäten (Wärmepumpen, Elektrofahrzeuge) in das Stromnetz sowie deren Steuerung in Absprache mit Verteil- und Übertragungsnetzbetreibern; Ziel ist die Nutzung des Potenzials der vorhandenen (Kleinst-)Flexibilitäten für den Strommarkt, um die Kosten des zukünftig weitgehend auf fluktuierenden erneuerbaren Energien basierenden Stromsystems möglichst gering zu halten und z.B. Kosten für Engpassmanagement wie Redispatch vermeiden bzw. reduzieren zu können.",
+      "recipients": [
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument behandelt die gesetzliche Verankerung von Redispatch 3.0 im Energiewirtschaftsgesetz zur Integration von Kleinstflexibilitäten wie E-Autos und Wärmepumpen, was direkt das Strommarktendesign und die Versorgungssicherheit betrifft.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R003210",
+      "org_name": "EFET Deutschland - Verband Deutscher Energiehändler",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R003210/91064",
+      "regulatory_project_title": "Branchendialog Systembetrieb 2030 des BMWE",
+      "sending_date": "2026-11-16",
+      "upload_date": "2026-12-31",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/3c/6b/903718/Stellungnahme-Gutachten-SG2612310004.pdf",
+      "pdf_pages": 8,
+      "sg_number": "SG2612310004",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612310004",
+      "summary": "Der <b>Verband Deutscher Energiehändler EFET Deutschland</b> <b>lehnt die im Branchendialog diskutierten regulatorischen Eingriffe</b> zur Einschränkung der marktlichen Flexibilität ab. Der Verband fordert eine <b>ergebnisoffene Diskussion</b> und warnt vor den negativen Folgen von Fahrplan-Freezes, flexiblen Netzanschlussverträgen und regionalen Intraday-Marktgebieten für die Systemeffizienz und Ausgleichsenergie. Stattdessen schlägt EFET die <b>Einführung eines marktbasierten Flexibilitätsprodukts</b> als Ergänzung zum kostenbasierten Redispatch vor, um Speicher und flexible Lasten regional wirksam einzubinden. Zudem sollen netzbezogene Prozesse digitalisiert und der Informationsaustausch mit den Netzbetreibern verbessert werden. Der Netzausbau bleibt nach Auffassung des Verbands unverzichtbar, und laufende Initiativen müssen eng mit dem Prozess synchronisiert werden.",
+      "register_description": "Das BMWE hat zum Thema kurzfristig auftretender Engpässe im Übertragungsnetz im Mai 2026 einen Branchendialog gestartet. Im Rahmen mehrerer Fachgespräche stellten die ÜNB die Herausforderungen sowie Lösungsoptionen aus ÜNB-Sicht vor. EFET Deutschland nahm an diesen Gesprächen teil. In seiner Stellungnahme fordert der Verband, eine vollständige Offenlegung der ÜNB-Analyse, eine ergebnisoffene Diskussion des Lösungsraums mit allen Stakeholdern sowie die Synchronisation mit anderen Prozessen, anstatt vorschnell eine oder mehrere Optionen zu implementieren. Die aktualisierte Stellungnahme vom November 2026 enthält einen konkreten Produktvorschlag. In einem gemeinsamen Brief mit anderen Verbänden appelliert EFET D an das BMWE den Prozess ergebnisoffen und partizipativ zu gestalten.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument behandelt den Branchendialog Systembetrieb 2030 des Bundesministeriums und diskutiert marktliche Loesungen, Redispatch-Optionen sowie die Vermeidung von Eingriffen in die Flexibilisierung des Strommarktes, was direkt unter das Themenfeld Strommarktdesign & -regulierung faellt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R003033",
+      "org_name": "TransnetBW GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R003033/91066",
+      "regulatory_project_title": "Integration neuer Verbraucher wie Elektrolyseure, Industrie und Kleinstflexibilitäten ins Stromnetz",
+      "sending_date": "2026-10-01",
+      "upload_date": "2026-12-31",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/91/ee/903787/Stellungnahme-Gutachten-SG2612310003.pdf",
+      "pdf_pages": 4,
+      "sg_number": "SG2612310003",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612310003",
+      "summary": "Die <b>TransnetBW GmbH schlägt vor</b>, das Engpassmanagement durch <b>Redispatch 3.0</b> zu erweitern, um dezentrale Flexibilitäten aus Privathaushalten netzdienlich einzubinden. Bislang ungenutzte Potenziale von Elektrofahrzeugen, Heimspeichern und Wärmepumpen sollen freiwillig und anreizbasiert aktiviert werden, um die zunehmende Volatilität auszugleichen und Netzentgelte zu stabilisieren. Zur praktischen Umsetzung wurde gemeinsam mit TenneT das <b>Leistungspreis-Plus-Modell</b> entwickelt, welches strategisches Bieterverhalten wirksam unterbindet und eine leistungspreisbasierte Vergütung vorsieht. Piloten wie DataFleX belegen die technische Machbarkeit der aggregierten und netzebenenübergreifenden Steuerung ohne Komfortverlust für die Verbraucher. Für eine flächendeckende Skalierung fordert das Unternehmen eine gesetzliche Verankerung von Redispatch 3.0 als marktbasierte Ergänzung in <b>§ 13 Abs. 1 S. 1 Nr. 2 EnWG</b> für Anlagen unter 100 kW. Dadurch werden die Refinanzierung für Netzbetreiber gesichert und zusätzliche volkswirtschaftliche Einsparpotenziale bei den Redispatch-Kosten realisiert.",
+      "register_description": "Schaffung gesetzlicher Rahmenbedingungen für die effiziente Integration neuer Verbraucher wie Elektrolyseure, Industrie und Kleinstflexibilitäten (Wärmepumpen, Elektrofahrzeuge) in das Stromnetz sowie deren Steuerung in Absprache mit Verteil- und Übertragungsnetzbetreibern; Ziel ist die Nutzung des Potenzials der vorhandenen (Kleinst-)Flexibilitäten für den Strommarkt, um die Kosten des zukünftig weitgehend auf fluktuierenden erneuerbaren Energien basierenden Stromsystems möglichst gering zu halten und z.B. Kosten für Engpassmanagement wie Redispatch vermeiden bzw. reduzieren zu können.",
+      "recipients": [
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument behandelt die gesetzliche Verankerung und marktbasierte Einbindung von kleinteiligen Flexibilitäten (Elektrofahrzeuge, Wärmepumpen, Heimspeicher) in das Redispatch-System und betrifft damit direkt das Strommarktendesign, die Versorgungssicherheit und netzbezogene Regulierung im Zuständigkeitsbereich der Unterabteilung IIIA.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R003210",
+      "org_name": "EFET Deutschland - Verband Deutscher Energiehändler",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R003210/91064",
+      "regulatory_project_title": "Gesetz zur Einführung einer Gasreserve zur Krisenvorsorge",
+      "sending_date": "2026-10-19",
+      "upload_date": "2026-12-31",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/98/06/903722/Stellungnahme-Gutachten-SG2612310001.pdf",
+      "pdf_pages": 8,
+      "sg_number": "SG2612310001",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612310001",
+      "summary": "Energy Traders Deutschland <b>unterstützt</b> das Ziel einer Resilienzstärkung, lehnt Markteingriffe jedoch ab und <b>fordert</b>, dass eine <b>nationale Gasreserve</b> ausschließlich als eng begrenztes Last-Resort-Instrument dient. Die Marktfunktion und die kommerzielle Wintervorsorge müssten uneingeschränkt erhalten bleiben, und staatliche Instrumente dürften diese nicht verdrängen. Ein Einsatz der Reserve soll erst nach Ausschöpfung aller marktlichen Angebote bei Ausrufung der Notfallstufe erfolgen. Für die Beschaffung der physischen Gasmengen wird ein marktbasiertes, transparentes und diskriminierungsfreies öffentliches Ausschreibungsverfahren gefordert. Die <b>Finanzierung</b> der Reserve sollte über den Staatshaushalt und nicht durch eine Umlage erfolgen, um den europäischen Binnenmarkt nicht zu belasten. Zudem werden klar definierte Governance-Regeln, eine engmaschigere Evaluierung sowie die Einbeziehung der Wirtschaftskreise bei der Ausgestaltung angemahnt.",
+      "register_description": "Energy Traders Deutschland fordert, dass eine nationale Gasreserve ausschließlich als letztes Mittel für unvorhersehbare physische Versorgungskrisen eingesetzt wird. Marktmechanismen, kommerzielle Speicherbewirtschaftung und grenzüberschreitender Gashandel dürfen nicht beeinträchtigt werden. Die Reserve soll auf das notwendige Minimum begrenzt sowie transparent, wettbewerblich und kosteneffizient ausgestaltet werden. In seiner Stellungnahme fordert der Verband Anpassungen und Präzisierungen im Gesetzentwurf u.a. hinsichtlich der Beteiligung der betroffenen Unternehmen an der Ausgestaltung, bei der Finanzierung sowie klare Regeln für Einsatz, Wiederauffüllung und Beendigung der Reserve. Auch die Nutzung der Reserve sollte regelmäßig evaluiert werden.",
+      "recipients": [
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ENERGY_FOSSILE",
+          "label": "Fossile Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument betrifft die Strom- und Energieversorgungssicherheit, Marktmechanismen und regulatorische Eingriffe, die in den Verantwortungsbereich der Unterabteilung IIIA fallen.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R001757",
+      "org_name": "Verband der Fleischwirtschaft e. V. (VDF)",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001757/91081",
+      "regulatory_project_title": "Verordnung zum Bürokratierückbau (TierGesRegRüV)",
+      "sending_date": "2026-11-22",
+      "upload_date": "2026-12-31",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/d1/de/904093/Stellungnahme-Gutachten-SG2612310060.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612310060",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612310060",
+      "summary": "Der <b>Verband der Fleischwirtschaft</b> begrüßt den Entwurf einer <b>Verordnung zum Bürokratierückbau</b> im Geschäftsbereich des zuständigen Ministeriums. Er hebt als besonders hilfreich den Wegfall überobligatorischer Rückstandsuntersuchungen bei Kälbern und Huftieren, den Verzicht auf Doppelkontrollen in der Tier-LMHV sowie Praxiserleichterungen bei der Tierschutz-Schlachtverordnung hervor. Darüber hinaus fordert der Verband die <b>Streichung der nationalen Salmonellenverordnung</b> wegen stark gesunkener Prävalenz. Zudem soll beim <b>Tierhaltungskennzeichnungsgesetz</b> keine zusätzliche staatliche Registrierungspflicht geschaffen werden, wenn Daten bereits in privatwirtschaftlichen Systemen vorliegen. Schließlich wird die Einführung einer <b>Exportlistung ohne Zwischenstufe der Länder</b> vorgeschlagen, um den behördlichen Aufwand durch mehrstufige Prüfungen zu verringern.",
+      "register_description": "Die Land- und Ernährungswirtschaft ist stark von überbordender Bürokratie betroffen, wes-\r\nhalb kontinuierliche Entlastungen dieses Sektors erforderlich sind und strukturelle Verein-\r\nfachungen beziehungsweise Bündelungen von behördlichen Verwaltungsabläufen vorge-\r\nnommen werden sollen.\r\nDer VDF begrüßt das Ziel des Entwurfs regt daüber hinaus ergänzt an, die nationale Salmonellenverordnung zu streichen, keine zusätzlichen Registrierungspflicht beim Tierhaltungskennzeichnungsgesetz zu schaffen und eine Exportlistung ohne Beteiligung der Länder einzuführen.",
+      "recipients": [
+        "BMLEH"
+      ],
+      "fields": [
+        {
+          "code": "FOI_OTHER",
+          "label": "Sonstige Interessenbereiche"
+        }
+      ],
+      "priority": 3,
+      "gemini_relevanz": "Das Dokument behandelt ausschließlich Maßnahmen zum Bürokratierückbau in der Land- und Ernährungswirtschaft (Fleischwirtschaft, Schlachtbetriebe, Tierschutz- und Salmonellenverordnungen). Es gibt keinerlei Bezüge zu den Themenfeldern der Unterabteilung IIIA (EU-Energiepolitik, Strommarkt, Versorgungssicherheit, Erneuerbare Energien etc.).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R000098",
+      "org_name": "VKU - Verband kommunaler Unternehmen e.V. ",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000098/91080",
+      "regulatory_project_title": "Sicherung des physischen Gasversorgung",
+      "sending_date": "2026-10-19",
+      "upload_date": "2026-12-31",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/80/04/904071/Stellungnahme-Gutachten-SG2612310058.pdf",
+      "pdf_pages": 5,
+      "sg_number": "SG2612310058",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612310058",
+      "summary": "Der <b>Verband kommunaler Unternehmen</b> <b>begrüßt</b> den Aufbau einer strategischen Gasreserve zur Absicherung gegen ungeplante Angebotsausfälle, <b>lehnt</b> jedoch jegliche Finanzierung über Umlagen oder marktliche Belastungen <b>ab</b>. Die Reserve soll ausschließlich der physischen Krisenvorsorge dienen und vollständig aus dem Bundeshaushalt finanziert werden. Der Marktgebietsverantwortliche darf zu keinem Zeitpunkt Gewinne oder Verluste erzielen, und die entstehenden Kosten für Speicherkapazitäten und Beschaffung sind dem Bund zuzuordnen. Zudem <b>warnt</b> der Verband vor bürokratischem Zusatzaufwand durch Umlagen und <b>fordert</b>, dass die Auswahl von Speicherkapazitäten ausschreibungsbasiert und wettbewerblich erfolgt. Eine Vergrößerung der Reserve im Rahmen von Evaluierungen soll zwingend an die Bereitstellung der erforderlichen Haushaltsmittel gekoppelt sein.",
+      "register_description": "Der VKU begrüßt, dass die strategische Gasreserve ausschließlich der Sicherung\r\nder physischen Gasversorgung in nicht vorhersehbaren Extremereignissen\r\ndient. Eine Nutzung zur jährlichen Vorsorge, Preisglättung oder marktpolitischen\r\nSteuerung ist auszuschließen.\r\nKeine neue Umlage! Die strategische Gasreserve als staatliche\r\nVersicherungsleistung sollte aus dem Bundeshaushalt finanziert werden.\r\nVorhaltung, Befüllung, Bewirtschaftung sowie mögliche wirtschaftliche\r\nNachteile für Speicherbetreiber sind vollständig und transparent aus dem\r\nBundeshaushalt zu tragen.\r\nEine (auch teilweise) Finanzierung über Umlagen oder marktliche Belastungen\r\nlehnt der VKU ab.",
+      "recipients": [
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ENERGY_FOSSILE",
+          "label": "Fossile Energie"
+        },
+        {
+          "code": "FOI_ENERGY_OTHER",
+          "label": "Energie (sonstige)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument behandelt ausschließlich Fragen der Gasspeicherung und der strategischen Gasreserve, die gemäß den Ausschlusskriterien der Unterabteilung IIIA (Gasspeicher) explizit als nicht relevant eingestuft sind.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R000098",
+      "org_name": "VKU - Verband kommunaler Unternehmen e.V. ",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000098/91080",
+      "regulatory_project_title": "Haustürvertrieb: Verbraucher schützen, pauschale Verbote verhindern",
+      "sending_date": "2026-11-27",
+      "upload_date": "2026-12-31",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/c8/da/904065/Stellungnahme-Gutachten-SG2612310055.pdf",
+      "pdf_pages": 7,
+      "sg_number": "SG2612310055",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612310055",
+      "summary": "Der Verband kommunaler Unternehmen <b>kritisiert</b> den spanischen Gesetzentwurf in Asturien zum <b>Haustürvertrieb</b> als gefährlichen Präzedenzfall für den Binnenmarkt. Die Organisation <b>warnt</b> vor einem de-facto-Verbot unangekündigter Hausbesuche durch allgemeine <b>Einwilligungsvorbehalte</b>. Dies gefährde insbesondere den eigenwirtschaftlichen <b>Glasfaserausbau</b> und den Telekommunikationsmarkt. Aggressive Praktiken müssten verfolgt werden, jedoch ohne seriöse Direktvertriebskanäle pauschal einzuschränken. Die Verbände <b>fordern</b> die Europäische Kommission auf, im Rahmen des <b>Digital Fairness Act</b> die grundsätzliche Zulässigkeit des Direktvertriebs klarzustellen. Dabei sollen nicht nur ausdrückliche, sondern auch faktische De-facto-Verbote ausdrücklich ausgeschlossen werden.",
+      "register_description": "Die unterzeichnenden Verbände setzen sich für einen Haustürvertrieb ein, der Verbraucherinnen und Verbraucher schützt und fairen Wettbewerb ermöglicht. Aggressive und irreführende Vertriebspraktiken müssen konsequent verfolgt werden. Pauschale Vertriebsbeschränkungen treffen jedoch auch seriöse Anbieter und können Wettbewerb sowie Glasfaserausbau erschweren.",
+      "recipients": [
+        "BMJV",
+        "BMDS",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ECONOMY_COMPETITION_LAW",
+          "label": "Wettbewerbsrecht"
+        },
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        },
+        {
+          "code": "FOI_EU_DOMESTIC_MARKET",
+          "label": "EU-Binnenmarkt"
+        }
+      ],
+      "priority": 2,
+      "gemini_relevanz": "Das Dokument behandelt den Haustürvertrieb im Telekommunikations- und Energibereich, fokussiert sich jedoch primär auf den Verbraucherschutz, wettbewerbsrechtliche Aspekte des Direktvertriebs und den Glasfaserausbau im Kontext von EU-Verfahren (TRIS) und dem Digital Fairness Act. Es fällt damit nicht in die klassischen Energierechts-Zuständigkeiten der Unterabteilung IIIA (keine Strommarktregulierung, Netze oder Erneuerbare im engeren Sinne).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R000098",
+      "org_name": "VKU - Verband kommunaler Unternehmen e.V. ",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000098/91080",
+      "regulatory_project_title": "Klarstellung der öffentlichen Einrichtung im Energieeffizienzgesetz",
+      "sending_date": "2026-10-19",
+      "upload_date": "2026-12-31",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/f3/7d/904059/Stellungnahme-Gutachten-SG2612310052.pdf",
+      "pdf_pages": 5,
+      "sg_number": "SG2612310052",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612310052",
+      "summary": "Der <b>Verband kommunaler Unternehmen</b> <b>fordert</b> eine <b>eindeutige Abgrenzung</b> zwischen öffentlichen Einrichtungen und Unternehmen im Gesetzentwurf. Die Definition in § 2 Nr. 9 ÖffEGSanG-E sei insbesondere für Betriebe der kommunalen Abfall- und Abwasserentsorgung nicht ausreichend. Zur Klarstellung wird vorgeschlagen, unmittelbar im Gesetz oder in der Begründung auf die europäische <b>Empfehlung (EU) 2024/1716</b> zu verweisen. Zudem sollten kommunale Abwasserbetriebe aufgrund anderweitiger Effizienzverpflichtungen von den Vorgaben ausgenommen werden. Die in § 20 Nr. 3 ÖffEGSanG-E vorgesehene Ausnahme von der Eintragungspflicht für Betreiber kritischer Infrastrukturen wird ausdrücklich unterstützt.",
+      "register_description": "Der VKU fordert vom Gesetzgeber eine eindeutige Abgrenzung zwischen öffentlichen Einrichtungen\r\nund Unternehmen. Die Definition in § 2 Nr. 9 ÖffEGSanG-E zu öffentlichen Einrichtungen\r\nmit Verweis auf Artikel 2 Nummer 12 der EED ist insbesondere für Betriebe\r\nder kommunalen Abfall- und Abwasserentsorgung nicht ausreichend.\r\nDer VKU schlägt vor, unmittelbar in § 2 Nr. 9 oder mindestens in der Gesetzesbegründung\r\nzu § 2 Nr. 9 des Entwurfs zusätzlich auf die Empfehlung (EU) 2024/1716 zu verweisen. In\r\ndieser Empfehlung erläutert die Kommission u. a., welche Anforderungen an den Begriff\r\nder öffentlichen Einrichtung im Detail gestellt werden. Der Hinweis auf die vorgenannte\r\nEmpfehlung würde den betroffenen Stellen die Prüfung deutlich erleichtern.",
+      "recipients": [
+        "BMWE",
+        "BMWSB",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument betrifft rein gebäudebezogene Regelungen zur energetischen Sanierung und Erfassung im Gebäudebestand öffentlicher Einrichtungen (ÖffEGSanG), was gemäß Ausschlusskriterien (Gebäudeenergie ohne Energiemarktbezug) für die Unterabteilung IIIA nicht relevant ist.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R000098",
+      "org_name": "VKU - Verband kommunaler Unternehmen e.V. ",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R000098/91080",
+      "regulatory_project_title": "Verringerung der Bürokratie und Sicherung der Beschaffung im Vergabetransformationspaket",
+      "sending_date": "2026-11-16",
+      "upload_date": "2026-12-31",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/b8/77/904053/Stellungnahme-Gutachten-SG2612310047.pdf",
+      "pdf_pages": 32,
+      "sg_number": "SG2612310047",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612310047",
+      "summary": "Der <b>Verband kommunaler Unternehmen</b> <b>lehnt</b> den Vorschlag der EU-Kommission für eine unmittelbar geltende <b>Verordnung über öffentliche Aufträge</b> ab und <b>fordert stattdessen</b> die Beibehaltung der Rechtsform einer Richtlinie. Zudem wird eine deutliche Ausweitung und rechtssichere Ausgestaltung von Ausnahmen für die <b>interkommunale Zusammenarbeit</b> sowie für <b>Inhouse-Vergabetreffs</b> verlangt. Die Verbände plädieren dafür, dass ökologische und soziale Vergabekriterien (ESG) weiterhin im optionalen Ermessen der Auftraggeber verbleiben müssen. <b>Kritisiert</b> wird zudem eine mögliche konzernweite Umsatzbetrachtung bei Inhouse-Vergaben im Nachgang eines EuGH-Urteils, weshalb eine klarstellende Ergänzung vorgeschlagen wird. Schließlich wird die Beibehaltung bewährter Sonderregelungen für Strom-, Gas- und Wasserkonzessionen angemahnt.",
+      "register_description": "Vereinfachung sowie stärkere Berücksichtigung von sozialen und ökologischen Aspekten im Vergabeverfahren muss so ausgestaltet werden, dass die Beschaffung von kommunalen Unternehmen nicht weiter bürokratisch erschwert wird. ",
+      "recipients": [
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ECONOMY_COMPETITION_LAW",
+          "label": "Wettbewerbsrecht"
+        }
+      ],
+      "priority": 3,
+      "gemini_relevanz": "Das Dokument betrifft das allgemeine EU-Vergaberecht sowie kommunale Daseinsvorsorge, Inhouse-Vergaben und Konzessionen (Sektoren), weist jedoch keinen unmittelbaren Bezug zu den spezifischen energiepolitischen Themenfeldern der Unterabteilung IIIA (wie EU-Energiepolitik, Versorgungssicherheit Strom, Strommarktdesign, Erneuerbare Energien oder Klimaschutz) auf.",
+      "summary_quelle": "pdf_text",
+      "abweichung": true,
+      "abweichung_hinweis": "Das Dokument behandelt die geplante EU-Verordnung über öffentliche Aufträge und Konzessionen, während das zugeordnete Vorhaben das nationale Vergabetransformationspaket betrifft.",
+      "abweichung_thema": "EU-Vergaberechtsreform",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R002709",
+      "org_name": "Verband der Anbieter im Digital- und Telekommunikationsmarkt (VATM) e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R002709/91070",
+      "regulatory_project_title": "Richtfunk",
+      "sending_date": "2026-10-13",
+      "upload_date": "2026-12-31",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/cb/b7/903884/Stellungnahme-Gutachten-SG2612310036.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612310036",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612310036",
+      "summary": "Der Verband der Anbieter im Digital- und Telekommunikationsmarkt (VATM) e.V. <b>informiert</b> in seinem Positionspapier über die <b>Bedeutung der Richtfunktechnologie</b> für eine moderne und <b>resiliente digitale Infrastruktur</b>. Richtfunk sei kein Ersatz für andere Technologien, sondern eine unverzichtbare Ergänzung zu Glasfaser, Mobilfunk und Satellitenkommunikation an technischen oder wirtschaftlichen Grenzen. Die Technologie sorge im Hintergrund für die Anbindung von Mobilfunkstandorten, Behörden und Krankenhäusern sowie die Absicherung kritischer Infrastrukturen. Zu den wesentlichen Vorteilen zählen eine schnelle Realisierung neuer Verbindungen im Gigabit-Bereich, wirtschaftliche Erschließungen und die Unabhängigkeit von Tiefbaukapazitäten. Zudem erhöhe Richtfunk die Resilienz durch unabhängige Übertragungswege bei technischen Störungen und ermögliche auch bei Stromausfällen eine <b>aufrechterhaltende Kommunikationsinfrastruktur</b>. Der Verband plädiert daher für einen technologieoffenen Ansatz zur Bewältigung der künftigen Herausforderungen bei der digitalen Transformation.",
+      "register_description": "Das Positionspapier dient der Information der Bedeutung der Richtfunktechnologie für eine moderne und resiliente digitale Infrastruktur. Richtfunk ergänzt Glasfaser, Mobilfunk und Satellitenkommunikation dort, wo diese allein an technische, wirtschaftliche oder zeitliche Grenzen stoßen.",
+      "recipients": [
+        "BMDS",
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_OTHER",
+          "label": "Sonstige Interessenbereiche"
+        }
+      ],
+      "priority": 3,
+      "gemini_relevanz": "Das Dokument behandelt die technologische Bedeutung von Richtfunk für die digitale Infrastruktur und Telekommunikation. Dies berührt keines der in der Zuständigkeit der Unterabteilung IIIA liegenden energiewirtschaftlichen Themenfelder wie EU-Energiepolitik, Versorgungssicherheit Strom, Strommarktdesign, Erneuerbare Energien (national) oder Klimaschutz.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R003033",
+      "org_name": "TransnetBW GmbH",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R003033/91066",
+      "regulatory_project_title": "Investitionsfreundlicher Regulierungsrahmen für die Investitionen in das Strom-Übertragungsnetz",
+      "sending_date": "2026-12-18",
+      "upload_date": "2026-12-31",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/5f/67/903783/Stellungnahme-Gutachten-SG2612310026.pdf",
+      "pdf_pages": 6,
+      "sg_number": "SG2612310026",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612310026",
+      "summary": "Die <b>TranspenetBW GmbH begrüßt</b> in ihrer Stellungnahme grundsätzlich die Reformbestrebungen der Europäischen Kommission für einen vereinfachten <b>Public Procurement Act (PPA-E)</b>, sieht jedoch an zahlreichen Stellen erheblichen Nachbesserungsbedarf für die Beschaffungspraxis von Netzbetreibern. Das Unternehmen <b>fordert</b> insbesondere die Einführung eines regulären zweistufigen Vergabeverfahrens für Sektorenauftraggeber und kritische Infrastrukturen, um den Schutz sensibler technischer und sicherheitsrelevanter Informationen zu gewährleisten. Zudem werden eine Beibehaltung der bisherigen Regellaufzeiten von Rahmenvereinbarungen von mindestens acht Jahren sowie praxisgerechte und flexible Vertragsänderungsmöglichkeiten für langfristige Netzinfrastrukturverträge angemahnt. Die vorgesehenen starren Mindestgewichtungen von Qualitätskriterien und der restriktive Vorrang funktionaler Leistungsbeschreibungen werden als ungeeignet abgelehnt, da sie die Betriebssicherheit, Kompatibilität und den wirtschaftlichen Beschaffungsalltag beeinträchtigen können. Hinsichtlich der strategischen Beschaffungsziele wird betont, dass Vorgaben zur europäischen Präferenz praktikabel und marktspezifisch umzusetzen sind und bei mangelnden europäischen Alternativen der Zugang zu internationalen Lieferanten für kritische Infrastrukturen gewahrt bleiben muss. Kritisch bewertet werden auch umfassende Daten- und Veröffentlichungspflichten sowie zentrale Datenräume, da diese die Informationssicherheit gefährden und Rückschlüsse auf Netztopologien ermöglichen können. Abschließend fordert das Unternehmen eine Verlängerung der Umsetzungsfrist auf mindestens vier Jahre sowie die Vermeidung von Haftungsrisiken im Zusammenhang mit automatisierten Prüfergebnissen elektronischer Eignungsdienste.",
+      "register_description": "Sicherstellung einer ausreichenden Eigenkapitalverzinsung sowie weiterer Rahmenbedingungen im Rahmen der Anreizregulierung zur Durchführung der im Rahmen der Energiewende erforderlichen Investitionen in den Um- und Ausbau des Strom-Übertragungsnetzes.",
+      "recipients": [
+        "BMWE"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument behandelt den Entwurf des EU-Vergaberechts (Public Procurement Act), welcher dem Themenfeld EU-Binnenmarkt/Vergaberecht zuzuordnen ist und keinen direkten Bezug zu den in Unterabteilung IIIA relevanten Bereichen wie EU-Energiepolitik, Strommarkt, Netzausbau-Investitionsrahmen (Anreizregulierung) oder Versorgungssicherheit aufweist.",
+      "summary_quelle": "pdf_text",
+      "abweichung": true,
+      "abweichung_hinweis": "Das Dokument behandelt den Entwurf des europäischen Public Procurement Act (PPA-E) für öffentliche Aufträge und Konzessionen, während das zugeordnete Vorhaben den regulatorischen Rahmen für Investitionen in das Strom-Übertragungsnetz betrifft.",
+      "abweichung_thema": "Europäisches Vergaberecht PPA-E",
+      "gemini_status": "filtered"
+    },
+    {
+      "register_number": "R003210",
+      "org_name": "EFET Deutschland - Verband Deutscher Energiehändler",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R003210/91064",
+      "regulatory_project_title": "EU -Methanverordnung: Voraussetzungen für Einhaltung der Importpflichten schaffen ",
+      "sending_date": "2026-11-13",
+      "upload_date": "2026-12-31",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/61/45/903724/Stellungnahme-Gutachten-SG2612310002.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612310002",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612310002",
+      "summary": "Der <b>Verband Deutscher Energiehändler</b> <b>unterstützt</b> das Ziel der <b>EU-Methanverordnung</b>, bemängelt jedoch, dass Importeure die vorgesehenen <b>Nachweispflichten</b> mangels ausreichender Infrastruktur derzeit nicht erfüllen können. Daher wird eine <b>Verschiebung der Importpflichten</b> über ein Jahr hinaus gefordert, um sich der Position des Europäischen Parlaments anzunähern. Zudem plädiert der Verband für eine frühzeitige <b>Planungssicherheit</b> vor Beginn des ersten Erfüllungsjahres. Weitere Verschiebungen sollen strikt an die tatsächliche <b>Umsetzbarkeit</b> und das Vorhandensein akkreditierter Prüfstellen sowie anerkannter Compliance-Lösungen geknüpft werden. Eine effizientere Prüfung durch die EU-Kommission anstelle der Mitgliedstaaten wird zur Beschleunigung des Prozesses vorgeschlagen. Eine praxistaugliche Umsetzung sei essenziell zur Gewährleistung der <b>Versorgungssicherheit</b> und wettbewerbsfähiger Energiepreise.",
+      "register_description": "Wir unterstützen das Ziel der EU -Methanverordnung. Allerdings können Importeure \r\ndie vorgesehenen Nachweispflichten unter den derzeitigen Bedingungen nicht erfüllen. Wir begrüßen wir die sowohl vom Rat als auch vom Parlament unterstützte Verknüpfung \r\nder Einhaltung von Nachweispflichten mit einer Prüfung des Vorliegens der oben genannten Voraussetzungen. Wir wollen eine Einigung, die folgendes unterstützt:\r\nEinen realistischen Zeitrahmen schaffen, bei der die Verschiebung über ein Jahr hinausgehen soll. Eine frühzeitige Planungssicherheit gewährleisten, damit Unternehmen rechtzeitig vor Beginn des ersten Erfüllungsjahres Klarheit über ihre Verpflichtungen haben und dass weitere Verschiebungen an die tatsächliche Umsetzbarkeit knüpfen.",
+      "recipients": [
+        "BKAmt"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_EU_DOMESTIC_MARKET",
+          "label": "EU-Binnenmarkt"
+        },
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        },
+        {
+          "code": "FOI_ENERGY_FOSSILE",
+          "label": "Fossile Energie"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument behandelt ausschließlich die EU-Methanverordnung und Importpflichten für Gas/LNG. Dies fällt nicht in die spezifischen Themenfelder der Unterabteilung IIIA (BMWE), die auf Strommarkt, erneuerbare Energien, Netze und europäische Strommarktregulierung fokussiert sind (keine Zuständigkeit für Gassektor/Methanverordnung).",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "filtered"
+    },
     {
       "register_number": "R000958",
       "org_name": "Wirtschaftsverband der deutschen Kautschukindustrie e.V. (wdk)",
@@ -51,7 +1271,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt energiepolitische Maßnahmen wie die Senkung von Netzentgelten und die Förderung von Transformationskosten für energieintensive Unternehmen, was unmittelbar die Themenfelder Strommarkt, Netzentgelte und Klimaschutz/Energiepreise der Unterabteilung IIIA berührt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002716",
@@ -3004,6 +4224,121 @@
       "gemini_status": "cached"
     },
     {
+      "register_number": "R001103",
+      "org_name": "Deutscher Naturschutzring, Dachverband der deutschen Natur-, Tier- und Umweltschutzorganisationen (DNR) e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001103/90832",
+      "regulatory_project_title": "Verteilnetzpaket: Modernisierung der Stromverteilnetze und Sicherung von Umwelt- und Naturschutzstandards",
+      "sending_date": "2026-11-18",
+      "upload_date": "2026-12-22",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/05/3f/904018/Stellungnahme-Gutachten-SG2612220065.pdf",
+      "pdf_pages": 7,
+      "sg_number": "SG2612220065",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612220065",
+      "summary": "Der Deutsche Naturschutzring (DNR) und weitere Umweltverbände <b>fordern</b> in einer gemeinsamen Stellungnahme ein wirksames <b>Verteilnetzpaket</b> zur beschleunigten Energiewende. Dabei soll die bestehende Infrastruktur durch <b>Digitalisierung</b> und intelligente Steuerung priorisiert und optimiert werden. Flexibilitätsdienstleistungen wie Speicher und Elektrofahrzeuge müssen netzdienlich und diskriminierungsfrei am Markt eingebunden werden. Die <b>regionale Netzplanung</b> ist vorausschauend, verbindlich und sektorübergreifend zu gestalten, einschließlich der Anwendung der Spitzenkappung. Netzanschlüsse müssen durch transparente Kapazitätsdaten, standardisierte Verfahren und <b>Verbindliche Fristen</b> beschleunigt werden. Zugleich wird gefordert, materielle Umwelt- und Naturschutzstandards bei Planungs- und Genehmigungsverfahren nicht abzusenken, sondern Behörden stattdessen personell zu stärken. Die <b>Regulierung</b> soll Investitionen in Non-Wire-Alternativen honorieren und Netzbetreiber zur Kooperation verpflichten.",
+      "register_description": "Die Interessenvertretung bezieht sich auf die Ausgestaltung des geplanten Verteilnetzpakets und die Weiterentwicklung der energiewirtschaftlichen Rahmenbedingungen, insbesondere des Energiewirtschaftsgesetzes (EnWG). Ziel ist eine effizientere und zukunftsfähige Nutzung der Verteilnetze durch Digitalisierung, Flexibilität und Speicher sowie eine verbindliche, integrierte Netzplanung. Weitere Forderungen betreffen transparente, diskriminierungsfreie Netzanschlussverfahren, die Stärkung der Bundesnetzagentur und wirksame Pflichten für Netzbetreiber. Planungs- und Genehmigungsverfahren sollen durch Digitalisierung, Standardisierung und ausreichende Behördenkapazitäten beschleunigt werden, ohne bestehende Umwelt- und Naturschutzstandards abzusenken.",
+      "recipients": [
+        "BMF",
+        "BMUKN"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument behandelt die Ausgestaltung des Verteilnetzpakets und energiewirtschaftliche Rahmenbedingungen des Energiewirtschaftsgesetzes (EnWG), insbesondere Flexibilität, Netzoptimierung, Netzplanung und Netzanschlüsse.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R001349",
+      "org_name": "DGRV - Deutscher Genossenschafts- und Raiffeisenverband e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001349/90805",
+      "regulatory_project_title": "Einführung von Energy Sharing",
+      "sending_date": "2026-11-20",
+      "upload_date": "2026-12-22",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/7b/3e/903996/Stellungnahme-Gutachten-SG2612220034.pdf",
+      "pdf_pages": 4,
+      "sg_number": "SG2612220034",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612220034",
+      "summary": "Mehrere Wirtschafts- und Umweltverbände, darunter der <b>DGRV</b>, kritisieren in einem gemeinsamen Schreiben an den Beirat der Bundesnetzagentur die <b>Mitteilung Nr. 73</b> zur Umsetzung des <b>Energy Sharing</b> nach § 42c EnWG. Sie <b>fordern</b> eine <b>unverzügliche Überprüfung</b> und Aussetzung dieser Mitteilung, da sie den gesetzlichen Anspruch auf gemeinschaftliche Stromnutzung gefährde. Die Behörde verlagere die Umsetzungsverantwortung zu Unrecht auf die Lieferanten und setze ein sogenanntes Dienstleistungsmodell voraus, welches das gesetzlich geschützte Recht auf eine Teilversorgung mit freier Wahl des Reststromlieferanten praktisch aushebele. Dadurch werde die gesetzliche Sicherstellungspflicht der Verteilnetzbetreiber unzulässig eingeschränkt. Die Verbände verlangen stattdessen, dass die Netzbetreiber in die Pflicht genommen und die Marktkommunikation über EDI@Energy zur massengeschäftstauglichen Umsetzung wieder aufgenommen wird.",
+      "register_description": "Mit der Einführung von Energy Sharing soll zum einen ermöglicht werden, sich zu einer Bürgerenergiegesellschaft zusammenzuschließen, um gemeinsam Erneuerbare-Energien-Anlagen zu betreiben und den selbsterzeugten Strom aus diesen Anlagen über das öffentliche Stromnetz gemeinsam zu nutzen. Zum anderen sollen Betreiber von Erneuerbare-Energien-Anlagen ihren Überschussstrom im regionalen Umkreis mit anderen Verbraucherinnen und Verbrauchern gemeinsam nutzen können.",
+      "recipients": [
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument betrifft direkt das Strommarktendesign, die Flexibilisierung und die gesetzliche Ausgestaltung von Energy Sharing im Rahmen des Energiewirtschaftsgesetzes (EnWG), was in den Zuständigkeitsbereich der Unterabteilung IIIA fällt.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
+      "register_number": "R001349",
+      "org_name": "DGRV - Deutscher Genossenschafts- und Raiffeisenverband e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001349/90805",
+      "regulatory_project_title": "Einführung von Energy Sharing",
+      "sending_date": "2026-12-21",
+      "upload_date": "2026-12-22",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/80/ba/903994/Stellungnahme-Gutachten-SG2612220032.pdf",
+      "pdf_pages": 3,
+      "sg_number": "SG2612220032",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612220032",
+      "summary": "Der Deutsche Genossenschafts- und Raiffeisenverband e.V. <b>schlägt vor</b>, Energy Sharing durch elf konkrete Maßnahmen in der Praxis <b>massengeschäftstauglich</b> zu machen. Seit Juni 2026 ist Energy Sharing rechtlich möglich, wird in der Praxis jedoch durch fehlende Prozesse, unvollständigen Smart-Meter-Rollout sowie hohe Kosten behindert. Kurzfristig sollten unter anderem Reststromversorgung, flexible Bilanzierungsmodelle und die digitale Infrastruktur verbessert werden. Zudem wird gefordert, Netzbetreiber zu einer schnelleren und verlässlichen Umsetzung zu <b>verpflichten</b> sowie Bearbeitungsfristen einzuführen. Mittelfristig müssen die Vorteile von Energy Sharing durch reduzierte Netzentgelte wirtschaftlich bei den Kunden ankommen. Langfristig sollten Messdaten und Smart Meter kostenfrei zur Verfügung gestellt sowie die Abrechnung kleiner Überschussmengen vereinfacht werden.",
+      "register_description": "Mit der Einführung von Energy Sharing soll zum einen ermöglicht werden, sich zu einer Bürgerenergiegesellschaft zusammenzuschließen, um gemeinsam Erneuerbare-Energien-Anlagen zu betreiben und den selbsterzeugten Strom aus diesen Anlagen über das öffentliche Stromnetz gemeinsam zu nutzen. Zum anderen sollen Betreiber von Erneuerbare-Energien-Anlagen ihren Überschussstrom im regionalen Umkreis mit anderen Verbraucherinnen und Verbrauchern gemeinsam nutzen können.",
+      "recipients": [
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_EU_LAWS",
+          "label": "EU-Gesetzgebung"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument betrifft unmittelbar die Ausgestaltung von Energy Sharing und damit verbundene strommarktregulatorische und netztechnische Rahmenbedingungen.",
+      "summary_quelle": "pdf_text",
+      "gemini_status": "processed"
+    },
+    {
       "register_number": "R001281",
       "org_name": "Greenpeace e.V.",
       "org_url": "https://www.lobbyregister.bundestag.de/suche/R001281/90872",
@@ -4275,6 +5610,49 @@
       "gemini_status": "filtered"
     },
     {
+      "register_number": "R001349",
+      "org_name": "DGRV - Deutscher Genossenschafts- und Raiffeisenverband e.V.",
+      "org_url": "https://www.lobbyregister.bundestag.de/suche/R001349/90805",
+      "regulatory_project_title": "Regelungen zur Nutzung von Bioenergie für Genossenschaften",
+      "sending_date": "2026-12-02",
+      "upload_date": "2026-12-22",
+      "pdf_url": "https://www.lobbyregister.bundestag.de/media/c8/98/903998/Stellungnahme-Gutachten-SG2612220046.pdf",
+      "pdf_pages": 2,
+      "sg_number": "SG2612220046",
+      "statement_url": "https://www.lobbyregister.bundestag.de/inhalte-der-interessenvertretung/stellungnahmengutachtensuche/SG2612220046",
+      "summary": "Der Fachverband Holzenergie im BBE <b>kritisiert anhaltende Probleme</b> bei der Bundesförderung für effiziente Wärmenetze. Nach wie vor würden Antragsteller durch <b>lange Bearbeitungszeiten</b>, späte Auszahlungen sowie Nachforderungen belastet. Dies führe zu erheblichen Planungsunsicherheiten und hohen Vorfinanzierungskosten für die Projekte. Zudem wird die ungeklärte Zuständigkeit beim <b>vorzeitigen Maßnahmenbeginn</b> zwischen den Ministerien bemängelt. Weitere genannte Hürden betreffen unzureichende Ersatzinvestitionen und Schnittstellenprobleme zu anderen Förderprogrammen. Der Verband fordert daher einen zeitnahen <b>fachlichen Austausch</b>, um Lösungsansätze für die Weiterentwicklung der Förderung zu besprechen.",
+      "register_description": "Viele genossenschaftliche Wärmenetze werden nachhaltig mit Biomasse betrieben und nutzen diese effizient. Ziel ist es, dass auch zukünftig keine Einschränkungen bei der Nutzung von Biomasse in kleinen, genossenschaftlichen Wärmenetzen bestehen.",
+      "recipients": [
+        "BMWE",
+        "Bundestag"
+      ],
+      "fields": [
+        {
+          "code": "FOI_ENERGY_OVERALL",
+          "label": "Energie (allgemein)"
+        },
+        {
+          "code": "FOI_ENERGY_NET",
+          "label": "Energienetze"
+        },
+        {
+          "code": "FOI_ENERGY_RENEWABLE",
+          "label": "Erneuerbare Energie"
+        },
+        {
+          "code": "FOI_ENVIRONMENT_CLIMATE",
+          "label": "Klimaschutz"
+        }
+      ],
+      "priority": 1,
+      "gemini_relevanz": "Das Dokument befasst sich mit der Bundesförderung für effiziente Wärmenetze (BEW), was laut Kriterienkatalog unter die nicht relevanten Themenbereiche Wärme/Wärmenetze fällt.",
+      "summary_quelle": "pdf_text",
+      "abweichung": true,
+      "abweichung_hinweis": "Das Dokument behandelt Förderprobleme und Verbesserungsvorschläge zur Bundesförderung für effiziente Wärmenetze (BEW) anstelle spezifischer Regelungen zur Biomasse genutzt in genossenschaftlichen Wärmenetzen.",
+      "abweichung_thema": "Bundesförderung effiziente Wärmenetze",
+      "gemini_status": "filtered"
+    },
+    {
       "register_number": "R001655",
       "org_name": "RWE",
       "org_url": "https://www.lobbyregister.bundestag.de/suche/R001655/90608",
@@ -5453,7 +6831,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument behandelt energie- und industriepolitische Rahmenbedingungen sowie international wettbewerbsfähige Energiekosten, die unmittelbar die EU-Energiepolitik und die Wettbewerbsfähigkeit im EU-Binnenmarkt berühren.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R002999",
@@ -40373,7 +41751,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument befasst sich direkt mit dem Branchendialog Systembetrieb 2030 des BMWE und den dort diskutierten Optionen zur Bewältigung von Netzengpässen, was unter die Themenfelder Strommarktdesign und Versorgungssicherheit fällt.",
       "gemini_status": "cached",
-      "register_description": "Das BMWE befasst sich seit Anfang des Jahres mit der zunehmenden Herausforderung der ÜNB durch kurzfristig auftretende Engpässe im Übertragungsnetz und eröffnete im Mai 2026 hierzu einen Branchendialog. Im Rahmen mehrerer Termine und Fachgespräche stellten die ÜNB die Herausforderungen auf Basis ihrer Analysen sowie Lösungsoptionen aus ÜNB-Sicht vor. EFET Deutschland war als Teilnehmer zu diesen Gesprächen eingeladen und folgte der Einladung des BMWE, zu den vorgestellten Optionen Stellung zu nehmen. In seiner Stellungnahme fordert der Verband, eine vollständige Offenlegung der ÜNB-Analyse, eine ergebnisoffene Diskussion des Lösungsraums mit allen Stakeholdern sowie die Synchronisation mit anderen Prozessen, anstatt vorschnell eine oder mehrere Optionen zu implementieren. ",
+      "register_description": "Das BMWE hat zum Thema kurzfristig auftretender Engpässe im Übertragungsnetz im Mai 2026 einen Branchendialog gestartet. Im Rahmen mehrerer Fachgespräche stellten die ÜNB die Herausforderungen sowie Lösungsoptionen aus ÜNB-Sicht vor. EFET Deutschland nahm an diesen Gesprächen teil. In seiner Stellungnahme fordert der Verband, eine vollständige Offenlegung der ÜNB-Analyse, eine ergebnisoffene Diskussion des Lösungsraums mit allen Stakeholdern sowie die Synchronisation mit anderen Prozessen, anstatt vorschnell eine oder mehrere Optionen zu implementieren. Die aktualisierte Stellungnahme vom November 2026 enthält einen konkreten Produktvorschlag. In einem gemeinsamen Brief mit anderen Verbänden appelliert EFET D an das BMWE den Prozess ergebnisoffen und partizipativ zu gestalten.",
       "summary_quelle": "pdf_text"
     },
     {
@@ -40540,7 +41918,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument nimmt direkt Stellung zum Referentenentwurf des EEG 2027 und betrifft damit zentrale Themen der Unterabteilung IIIA, insbesondere Erneuerbare Energien und Strommarktregulierung.",
       "gemini_status": "cached",
-      "register_description": "Wir fordern in der von der Bundesregierung vorgelegten EEG-Novelle Nachbesserungen, die eine marktbasierte, risikoangemessene und investitionsfreundliche Weiterentwicklung des Rechtsrahmens sicherstellen. Es sollte das Ziel sein, möglichst viel Flexibilität zu wahren und Anreize derart zu setzen, dass Investitionen für das gesamte Stromsystem maximiert und die staatlichen Förderkosten minimiert werden. Vorrangig zu Contracts for Difference (CfDs) sollten Maßnahmen geprüft werden, die den PPA-getriebenen Ausbau erneuerbarer Energien aktiv fördern. Insbesondere müssen Förderregelungen im EEG so gestaltet sein, dass sie der Entwicklung marktbasierter Langfristverträge nicht entgegenwirken.",
+      "register_description": "Wir fordern in der von der Bundesregierung vorgelegten EEG-Novelle Nachbesserungen, die eine marktbasierte, risikoangemessene und investitionsfreundliche Weiterentwicklung des EEG sicherstellen. Ziel sollte sein, möglichst viel Flexibilität zu wahren und Anreize derart zu setzen, dass Investitionen für das Stromsystem maximiert und staatliche Förderkosten minimiert werden. Vorrangig zu CfDs sollten Maßnahmen geprüft werden, die den PPA-getriebenen Ausbau erneuerbarer Energien aktiv fördern. Insbesondere müssen Förderregelungen im EEG so gestaltet sein, dass sie der Entwicklung marktbasierter Langfristverträge nicht entgegenwirken. Am 20.10.2026 beteiligte sich Energy Traders Deutschland mit einer weiteren Stellungnahme an der öffentlichen beihilferechtlichen Konsultation.",
       "summary_quelle": "pdf_text"
     },
     {
@@ -44391,7 +45769,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument behandelt energiepolitische Rahmenbedingungen und international nicht konkurrenzfähige Energiekosten als Belastung für die deutsche Industrie im Rahmen des EU-Binnenmarkts.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000098",
@@ -49247,7 +50625,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument behandelt energie- und wirtschaftspolitische Rahmenbedingungen für die energieintensive Industrie, insbesondere die Forderung nach international wettbewerbsfähigen Energiepreisen und Bürokratieabbau, was den Bereich EU-Energiepolitik und Energiepreise/Weg zur Dekarbonisierung berührt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001459",
@@ -79377,7 +80755,7 @@
       "priority": 2,
       "gemini_relevanz": "Das Dokument thematisiert energiepolitisch relevante Forderungen zur Senkung von Energiekosten und zum Erhalt der industriellen Wettbewerbsfähigkeit in Deutschland.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R006589",
@@ -140040,6 +141418,6 @@
       "abweichung_thema": "Gesetzliche Regelung der Berufsbezeichnungen Gutachter und…"
     }
   ],
-  "gemini_filtered_out": 1644,
+  "gemini_filtered_out": 1653,
   "gemini_legacy_open": 0
 }
