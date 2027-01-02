@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T09:00:19.918475+01:00",
-  "newly_added": 42,
+  "generated_at": "2027-01-02T08:39:06.408184+01:00",
+  "newly_added": 0,
   "statements": [
     {
       "register_number": "R000098",
@@ -32,7 +32,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft direkt die Versorgungssicherheit und Netzinfrastrukturen im Energiesektor, insbesondere durch Änderungen im EnWG und Schutzmaßnahmen für kritische Energieanlagen gegen Informationsabfluss.",
       "summary_quelle": "pdf_scan",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000098",
@@ -74,7 +74,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die europäische und nationale Energie- und Klimapolitik sowie die CO2-Bepreisung (ETS 2), die unmittelbar in den Zuständigkeitsbereich der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000098",
@@ -108,7 +108,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt unmittelbar die Novellierung des Kraft-Wärme-Kopplungsgesetzes (KWKG) und betrifft damit die nationale Erzeugung, Strommarktregulierung und dezentrale KWK-Förderung im Zuständigkeitsbereich der Unterabteilung IIIA.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000098",
@@ -145,7 +145,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft den EU-Wasserstoffmarkt, die Rahmenbedingungen für erneuerbaren Wasserstoff (RFNBO) und Stromerzeugung sowie nationale Umsetzungsschritte der Treibhausgasquote, welche in den Zuständigkeitsbereich der Unterabteilung IIIA fallen.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000098",
@@ -177,7 +177,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument befasst sich umfassend mit der Beschleunigung des Verteilnetzausbaus, der Netzausbauplanung, Standardisierungen im Netzanschluss sowie der Marktkommunikation und betrifft damit zentrale Aufgabenfelder der Abteilung III (Energienetze und Netzausbau).",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000098",
@@ -214,7 +214,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument befasst sich mit der Fortentwicklung der Regelungen zur Biomethaneinspeisung, insbesondere mit Netzanbindungen, Systemeffizienz und der nationalen Biomethanstrategie, was den Themenfeldern Erneuerbare Energien und Klimaschutz zuzuordnen ist.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R000098",
@@ -248,7 +248,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die Kraftwerksstrategie, steuerbare Erzeugungskapazitäten, die Versorgungssicherheit im Strombereich und die Reform des KWKG, welche in den Zuständigkeitsbereich der Unterabteilung IIIA des BMWK fallen.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R003033",
@@ -278,7 +278,7 @@
       "abweichung": true,
       "abweichung_hinweis": "Das Dokument behandelt den Vorschlag der EU-Kommission für ein Public Procurement Act und dessen Auswirkungen auf Beschaffungsprozesse von Netzbetreibern, während das zugeordnete Vorhaben den investitionsfreundlichen Regulierungsrahmen für das Strom-Übertragungsnetz betrifft.",
       "abweichung_thema": "EU-Vergaberecht für Netze",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R003033",
@@ -305,7 +305,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt konkrete Änderungsvorschläge zu europäischen Netzkodizes und Leitlinien (insbesondere CACM und SOGL) im Bereich der Netzintegration, Datenaustausch und Netzsicherheit.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R003033",
@@ -332,7 +332,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft europäische Netzkodizes und Leitlinien (Network Codes) im Rahmen der EU-Elektrizitätsbinnenmarktregulierung und der Kapazitätszuweisung (CACM).",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R003033",
@@ -359,7 +359,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt europäische Netzkodizes und Leitlinien (Network Codes, SOGL, EBGL) zu Netzzugang, Demand Response, Regelenergie und Systembetrieb, welche unmittelbar unter die EU-Energiegesetzgebung und Strommarktregulierung der Unterabteilung IIIA fallen.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R003033",
@@ -391,7 +391,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die Netzinfrastruktur, Genehmigungsverfahren für Stromnetze (Gleichstrom-Vorhaben SuedWestLink) und die Beschleunigung von Planungsverfahren nach dem Energiewirtschaftsgesetz (EnWG).",
       "summary_quelle": "pdf_scan",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R003033",
@@ -422,7 +422,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft das Strommarktdesign, die Versorgungssicherheit sowie den Netzausbau und greift den Referentenentwurf des FlexBG direkt auf.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R003033",
@@ -456,7 +456,7 @@
       "abweichung": true,
       "abweichung_hinweis": "Das Dokument behandelt: Entwurf eines Gesetzes zur Änderung des Kraft-Wärme-Kopplungsgesetzes und zur Änderung weiterer energierechtlicher Vorschriften (KWKG-Novelle)",
       "abweichung_thema": "KWKG-Novelle und Energierecht",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R003033",
@@ -491,7 +491,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument befasst sich direkt mit der Ausgestaltung, Präqualifizierung, Sicherheiten und dem Monitoring des Stromverfügbarkeits- und Kapazitätsmarktgesetzes (StromVKG) und betrifft somit unmittelbar das Strommarktdesign und die Versorgungssicherheit.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R003033",
@@ -523,7 +523,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die Genehmigung und Beschleunigung von Netzausbauvorhaben im Kontext des Verwaltungsverfahrensrechts und berührt damit unmittelbar die Versorgungssicherheit Strom und Netzinfrastruktur.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R003033",
@@ -550,7 +550,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die EU-Elektrizitätsbinnenmarkt-Verordnung sowie netzregulatorische Rahmenbedingungen für Übertragungsnetzbetreiber, was unmittelbar in die Zuständigkeit der Unterabteilung IIIA (Strommarktdesign, Netze) fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R003033",
@@ -577,7 +577,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt europäische Vorgaben zum Stromnetz, Netzentgelten und Regulierungsrahmen für Übertragungsnetzbetreiber (ÜNB), was in den Bereich der EU-Energiepolitik und Netzregulierung der Unterabteilung fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R003033",
@@ -613,7 +613,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt Regelungen zum Redispatch und zur Systemsicherheit nach § 13a EnWG, was direkt in den Zuständigkeitsbereich der Unterabteilung IIIA (Strommarktdesign & -regulierung) fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R003033",
@@ -640,7 +640,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die Regulierung von Uebertragungsnetzbetreibern, Netzwerkkosten, Investitionsbedingungen und regulatorische Rahmenbedingungen für Netzinvestitionen.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R003033",
@@ -672,7 +672,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die Energieeffizienz- und Transparenzanforderungen für Rechenzentren von Übertragungsnetzbetreibern im Rahmen des EnEfG-Änderungsgesetzes und berührt direkt den sicheren Systembetrieb und die Versorgungssicherheit im Strombereich.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R003033",
@@ -707,7 +707,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft das Strommarktdesign und die Regulierung (Netzanschluss, flexible Netzanschlussvereinbarungen) im Rahmen des Energiewirtschaftsgesetzes.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R003033",
@@ -734,7 +734,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft europäische Netzkodizes und Leitlinien (Network Codes) im Stromsektor, konkret die operationelle Zusammenarbeit mit Übertragungsnetzbetreibern aus Drittstaaten im Rahmen von CACM 2.0.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R003033",
@@ -761,7 +761,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft europäische Netzkodizes (Network Codes) wie CACM 2.0 sowie grenzüberschreitende Aspekte des Netzbetriebs und der Systemsicherheit im Stromsektor.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R003033",
@@ -796,7 +796,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt die netzdienliche Integration dezentraler Kleinstflexibilitäten (Elektrofahrzeuge, Wärmepumpen, Heimspeicher) über ein neues Marktdesign (Redispatch 3.0) zur Reduzierung von Redispatch-Kosten im Stromnetz, was unmittelbar in den Bereich Strommarktregulierung und Versorgungssicherheit fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R003210",
@@ -827,7 +827,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft das Strommarktデザイン und die Regulierung (insb. netzseitige Prozesse und Markteinschränkungen zur Vermeidung von Netzengpässen), was direkt in den Verantwortungsbereich der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R003033",
@@ -863,7 +863,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt die gesetzliche Verankerung von Redispatch 3.0 im Energiewirtschaftsgesetz zur Integration von Kleinstflexibilitäten wie E-Autos und Wärmepumpen, was direkt das Strommarktendesign und die Versorgungssicherheit betrifft.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R003210",
@@ -894,7 +894,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt den Branchendialog Systembetrieb 2030 des Bundesministeriums und diskutiert marktliche Loesungen, Redispatch-Optionen sowie die Vermeidung von Eingriffen in die Flexibilisierung des Strommarktes, was direkt unter das Themenfeld Strommarktdesign & -regulierung faellt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R003033",
@@ -930,7 +930,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt die gesetzliche Verankerung und marktbasierte Einbindung von kleinteiligen Flexibilitäten (Elektrofahrzeuge, Wärmepumpen, Heimspeicher) in das Redispatch-System und betrifft damit direkt das Strommarktendesign, die Versorgungssicherheit und netzbezogene Regulierung im Zuständigkeitsbereich der Unterabteilung IIIA.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R003210",
@@ -962,7 +962,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft die Strom- und Energieversorgungssicherheit, Marktmechanismen und regulatorische Eingriffe, die in den Verantwortungsbereich der Unterabteilung IIIA fallen.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001757",
@@ -4257,7 +4257,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument behandelt die Ausgestaltung des Verteilnetzpakets und energiewirtschaftliche Rahmenbedingungen des Energiewirtschaftsgesetzes (EnWG), insbesondere Flexibilität, Netzoptimierung, Netzplanung und Netzanschlüsse.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001349",
@@ -4296,7 +4296,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft direkt das Strommarktendesign, die Flexibilisierung und die gesetzliche Ausgestaltung von Energy Sharing im Rahmen des Energiewirtschaftsgesetzes (EnWG), was in den Zuständigkeitsbereich der Unterabteilung IIIA fällt.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001349",
@@ -4336,7 +4336,7 @@
       "priority": 1,
       "gemini_relevanz": "Das Dokument betrifft unmittelbar die Ausgestaltung von Energy Sharing und damit verbundene strommarktregulatorische und netztechnische Rahmenbedingungen.",
       "summary_quelle": "pdf_text",
-      "gemini_status": "processed"
+      "gemini_status": "cached"
     },
     {
       "register_number": "R001281",
